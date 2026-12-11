@@ -2,4 +2,4 @@
 title: Resume
 ---
 
-Selected roles, projects, teaching, exhibitions, publications, and education. Filter by company, category, or search across all bullets.
+Design work, teaching, exhibitions and writing since 2010. Each entry can be read short or long.
