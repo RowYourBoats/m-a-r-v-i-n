@@ -22,6 +22,8 @@ export function videoFrontmatter(z) {
     // Skipped at build time when absent (build-manifest), so optional here.
     url: z.string().optional(),
     featured: z.boolean().optional(),
+    // In the editorial "selected" cut on Work/Practice (see filter-counts.ts).
+    selected: z.boolean().optional(),
     // "background" (default) = no chrome, autoplay-muted-loop.
     // "ui" = player controls, autoplay muted looped. The URL query is rebuilt
     // from this flag at build time, so the flag is the single source of truth.
@@ -50,6 +52,8 @@ export function sharedDocFields(z) {
     cover: z.string().optional(),
     order: z.array(z.string()).optional(),
     pinned: z.boolean().optional(),
+    // Essays: in the editorial "selected" cut on Practice (filter-counts.ts).
+    selected: z.boolean().optional(),
     // Render variant. "standard"/"gallery" are essay layouts; "doc" is a
     // markdown-bodied project page. The route picks the renderer; the data is
     // uniform underneath.

@@ -1,6 +1,7 @@
 ---
 title: "Controlled Instability: Real-time Systems"
 date: "2026-02-06"
+selected: true
 tags:
   - essay
   - real-time

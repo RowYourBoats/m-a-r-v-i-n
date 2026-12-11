@@ -25,6 +25,7 @@ videos:
       - 3d
     content:
       - study
+    selected: true
   - title: Smoke Test 2
     url: https://player.vimeo.com/video/1185305534
     characteristics:
@@ -39,6 +40,7 @@ videos:
       - 3d
     content:
       - study
+    selected: true
   - title: Smoke Test 4
     url: https://player.vimeo.com/video/1185305661
     characteristics:

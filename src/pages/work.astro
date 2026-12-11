@@ -2,10 +2,11 @@
 import { Image } from "astro:assets";
 import Base from "@/layouts/Base.astro";
 import PortfolioPageScript from "@/components/PortfolioPageScript.astro";
+import FilterBar from "@/components/FilterBar.astro";
 import manifest from "@/data/manifest.json";
 import filters from "@/data/filters.json";
 import { pinnedFirst } from "@/lib/feed-sort";
-import { visibleFilters } from "@/lib/filter-counts";
+import { visibleFilters, cardTags, selectedIsDefault } from "@/lib/filter-counts";
 import { getEntry, render } from "astro:content";
 
 const intro = await getEntry("pages", "work");
@@ -39,7 +40,15 @@ const { pinned: pinnedFilters, expanded: expandedFilters } = visibleFilters(
   workFilters,
   workItems.map((item: any) => item.tags || []),
 );
-const showFilterBar = pinnedFilters.length + expandedFilters.length >= 2;
+
+// Selected is the landing view once enough items are picked (see
+// src/lib/filter-counts.ts). Unselected cards are hidden at render time so
+// a bare /work paints the editorial cut with no flash and no wasted fetches.
+const selectedDefault = selectedIsDefault(workItems.filter((item: any) => item.selected).length);
+const hiddenByDefault = (item: any) => selectedDefault && !item.selected;
+// Eager-load the first 8 cards that are actually visible on first paint.
+const eagerIds = new Set(workItems.filter((item: any) => !hiddenByDefault(item)).slice(0, 8).map((item: any) => item.id));
+const firstId = [...eagerIds][0];
 
 // SSR-seed `grid-row: span N` so masonry is roughly distributed before the
 // JS layout pass in Base.astro runs. Without it, every grid item starts as
@@ -61,24 +70,10 @@ function seedSpan(item: { width?: number; height?: number }) {
     <IntroContent />
   </div>
 
-  {showFilterBar && (
-    <div class="filter-bar" id="filters">
-      <button class="filter-trigger" id="filter-trigger">Filter</button>
-      <button data-filter="all" aria-pressed="true">All</button>
-      {pinnedFilters.map((f) => (
-        <button data-tag={f.label} data-matches={f.matches.join(",")} aria-pressed="false">{f.label}</button>
-      ))}
-      {expandedFilters.map((f) => (
-        <button data-tag={f.label} data-matches={f.matches.join(",")} aria-pressed="false" class="filter-extra">{f.label}</button>
-      ))}
-      {expandedFilters.length > 0 && (
-        <button class="filter-more" id="filter-more">+</button>
-      )}
-    </div>
-  )}
+  <FilterBar pinned={pinnedFilters} expanded={expandedFilters} selectedDefault={selectedDefault} />
 
   <div class="grid" id="grid">
-    {workItems.map((item, i) => {
+    {workItems.map((item) => {
       // Items routed to FALLBACK_SLUG ("snapshot") or to a snapshot_only project
       // have no project page (projects/[slug] redirects them away). Render them
       // as a plain <div> so the card isn't a dead link.
@@ -89,8 +84,11 @@ function seedSpan(item: { width?: number; height?: number }) {
       <Element
         class="grid-item"
         href={linked ? `/projects/${item.project}` : undefined}
-        data-tags={(item.tags || []).join(",")}
-        style={seedSpan(item) ? `grid-row-end: span ${seedSpan(item)}` : undefined}
+        data-tags={cardTags(item.tags, item.selected).join(",")}
+        style={[
+          seedSpan(item) && `grid-row-end: span ${seedSpan(item)}`,
+          hiddenByDefault(item) && "display: none",
+        ].filter(Boolean).join("; ") || undefined}
       >
         {item.type === "video" ? (
           <div
@@ -112,18 +110,18 @@ function seedSpan(item: { width?: number; height?: number }) {
             widths={[480, 768, 1200, 1800]}
             sizes="(max-width: 680px) 100vw, 50vw"
             alt={item.description || item.title}
-            loading={i < 8 ? "eager" : "lazy"}
+            loading={eagerIds.has(item.id) ? "eager" : "lazy"}
             decoding="async"
-            fetchpriority={i === 0 ? "high" : undefined}
+            fetchpriority={item.id === firstId ? "high" : undefined}
             class="thumb thumb--portrait"
           />
         ) : (
           <img
             src={item.src}
             alt={item.description || item.title}
-            loading={i < 8 ? "eager" : "lazy"}
+            loading={eagerIds.has(item.id) ? "eager" : "lazy"}
             decoding="async"
-            fetchpriority={i === 0 ? "high" : undefined}
+            fetchpriority={item.id === firstId ? "high" : undefined}
             class="thumb thumb--portrait"
           />
         )}
@@ -137,72 +135,5 @@ function seedSpan(item: { width?: number; height?: number }) {
 
 <PortfolioPageScript />
 <script is:inline>
-  // Filter state lives in the URL (?tag=X) only. Clicking the "Work" nav
-  // link lands on bare /work and resets; browser-back from a project page
-  // restores the prior filter because it's in the URL. Grid items are <a>
-  // elements — click navigates directly to /projects/[slug].
-  (function () {
-    var filters = document.getElementById("filters");
-    var trigger = document.getElementById("filter-trigger");
-    var more = document.getElementById("filter-more");
-    var grid = document.getElementById("grid");
-
-    window.__portfolio.initFilterTrigger();
-
-    // activeMatches = the underlying data-tags values that count as hits for
-    // the currently selected filter button (OR semantics). null = "show all".
-    var activeMatches = null;
-
-    filters?.addEventListener("click", function (e) {
-      var btn = e.target;
-      if (btn.tagName !== "BUTTON" || btn === trigger || btn === more) return;
-      filters.querySelectorAll("button").forEach(function (b) {
-        b.setAttribute("aria-pressed", "false");
-      });
-      btn.setAttribute("aria-pressed", "true");
-      var filterAll = btn.dataset.filter === "all";
-      if (filterAll) {
-        activeMatches = null;
-        trigger.textContent = "Filter";
-      } else {
-        var raw = btn.dataset.matches || btn.dataset.tag || "";
-        activeMatches = raw.split(",").filter(Boolean);
-        trigger.textContent = btn.textContent;
-      }
-      filters.classList.remove("filter-open");
-      // replaceState so chip clicks don't pile up history entries; a future
-      // click on a grid item is what pushes the filtered URL onto the stack
-      // so back returns here.
-      var nextUrl = filterAll
-        ? location.pathname
-        : location.pathname + "?tag=" + encodeURIComponent(btn.dataset.tag);
-      history.replaceState(null, "", nextUrl);
-      applyFilter();
-      window.scrollTo(0, 0);
-    });
-
-    function applyFilter() {
-      grid.querySelectorAll(".grid-item").forEach(function (el) {
-        var tags = (el.dataset.tags || "").split(",");
-        var show = !activeMatches || activeMatches.some(function (m) { return tags.includes(m); });
-        el.style.display = show ? "" : "none";
-      });
-      window.relayoutMasonry && window.relayoutMasonry();
-    }
-
-    // ?tag=X deep linking: first try a curated filter button (e.g. ?tag=identity
-    // clicks the `identity` button). If no curated button matches the label,
-    // fall back to a synthetic single-tag filter so legacy links still work.
-    var urlTag = new URLSearchParams(window.location.search).get("tag");
-    if (urlTag) {
-      var initBtn = filters?.querySelector('button[data-tag="' + urlTag + '"]');
-      if (initBtn) {
-        initBtn.click();
-      } else {
-        activeMatches = [urlTag];
-        trigger && (trigger.textContent = urlTag);
-        applyFilter();
-      }
-    }
-  })();
+  window.__portfolio.initFilters();
 </script>

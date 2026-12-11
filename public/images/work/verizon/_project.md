@@ -92,6 +92,7 @@ projects:
           - interactive
         content:
           - interface
+        selected: true
       - title: 5G Home Overview
         url: >-
           https://player.vimeo.com/video/537128023?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1
@@ -134,7 +135,7 @@ projects:
   chicago:
     name: Chicago
     description: >-
-      Ground-up creative for Verizon's Chicago 5G flagship: journey mapping, on-device UI, motion design and storytelling. Driving a spatial narrative through passive displays, motion-activated moments, directional audio, hands-on devices, and textural slow-motion lifestyle footage at the end of the store. 
+      Verizon's Chicago 5G flagship, made from the ground up at 140, Verizon's in-house agency. The store was sequenced like a story: passive displays at the door, motion-triggered moments and directional audio mid-floor, devices to hold, and slow-motion lifestyle footage at the back.
     image_tags:
       - campaign
       - documentation
@@ -221,6 +222,7 @@ projects:
           - interactive
         content:
           - documentation
+        selected: true
     order:
       - verizon-cover.png
       - ChicagoEntrance.jpg

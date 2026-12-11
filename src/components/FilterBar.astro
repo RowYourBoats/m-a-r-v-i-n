@@ -1,0 +1,51 @@
+---
+// Filter bar shared by Work and Practice.
+//
+// Order: [selected] all | curated chips … [+]
+// When `selectedDefault` is true, Selected sits first and is pressed on a
+// bare URL, and All moves to ?tag=all. Otherwise this is the old bar
+// (All pressed by default, no Selected chip). The curated chips always
+// filter the full archive, not just the selected cut. See
+// PortfolioPageScript.astro for the URL contract.
+import { SELECTED_TAG, type CountedFilter } from "@/lib/filter-counts";
+
+interface Props {
+  pinned: CountedFilter[];
+  expanded: CountedFilter[];
+  selectedDefault: boolean;
+}
+const { pinned, expanded, selectedDefault } = Astro.props;
+const show = selectedDefault || pinned.length + expanded.length >= 2;
+---
+
+{show && (
+  <div class="filter-bar" id="filters">
+    <button class="filter-trigger" id="filter-trigger">Filter</button>
+    {selectedDefault && (
+      <button
+        data-tag={SELECTED_TAG}
+        data-matches={SELECTED_TAG}
+        data-default="true"
+        aria-pressed="true"
+      >selected</button>
+    )}
+    <button
+      data-filter="all"
+      data-tag="all"
+      data-default={selectedDefault ? undefined : "true"}
+      aria-pressed={selectedDefault ? "false" : "true"}
+    >all</button>
+    {pinned.length + expanded.length > 0 && (
+      <span class="filter-divider" aria-hidden="true">|</span>
+    )}
+    {pinned.map((f) => (
+      <button data-tag={f.label} data-matches={f.matches.join(",")} aria-pressed="false">{f.label}</button>
+    ))}
+    {expanded.map((f) => (
+      <button data-tag={f.label} data-matches={f.matches.join(",")} aria-pressed="false" class="filter-extra">{f.label}</button>
+    ))}
+    {expanded.length > 0 && (
+      <button class="filter-more" id="filter-more">+</button>
+    )}
+  </div>
+)}

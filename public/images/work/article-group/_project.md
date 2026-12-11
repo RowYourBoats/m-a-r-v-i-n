@@ -17,14 +17,8 @@ project_type:
 sector: tech
 characteristic: []
 personal: false
-description: >
-  Freelance Designer for Amazon AWS: Reinvent Keynote for Dr. Swami Sivasubramanian focusing on motion and data
-  visualization. Working across the full deck, with a concentration on data visualization and technical diagram work. 
-
-
-  The keynote reached a live audience of 10,000+ and has been viewed over 4.7 million times on YouTube. Visualizing the
-  stories of Dr. Swami Sivasubramanian — VP of AWS Agentic AI; Byron Cook — Vice President and Distinguished Scientist,
-  Automated Reasoning Group; and Colleen Aubrey — AWS SVP Applied AI Solutions.
+description: >-
+  Through Article Group, diagrams and animated data visualisation for Swami Sivasubramanian's 2025 re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Reinforcement-learning gyms, agent comparisons and fine-tuning each had to read on a stage screen in the seconds a speaker gives them.
 credits:
   - role: Designer
     name: Marvin de Jong
@@ -45,6 +39,7 @@ videos:
       - diagram
       - motion-graphics
       - illustration
+    selected: true
   - title: Agent Core Comparison
     year: 2025
     format:
@@ -63,6 +58,7 @@ videos:
     content:
       - diagram
       - motion-graphics
+    selected: true
   - title: Model Distillation
     featured: true
     video_mode: background
@@ -123,6 +119,7 @@ videos:
     content:
       - diagram
       - motion-graphics
+    selected: true
   - title: Neurosymbolic AI and Verification
     year: 2025
     format:
@@ -132,6 +129,7 @@ videos:
     content:
       - diagram
       - motion-graphics
+    selected: true
 image_tags:
   - data-visualization
   - experiential

@@ -2,10 +2,11 @@
 import { Image } from "astro:assets";
 import Base from "@/layouts/Base.astro";
 import PortfolioPageScript from "@/components/PortfolioPageScript.astro";
+import FilterBar from "@/components/FilterBar.astro";
 import manifest from "@/data/manifest.json";
 import filters from "@/data/filters.json";
 import { pinnedFirst } from "@/lib/feed-sort";
-import { visibleFilters } from "@/lib/filter-counts";
+import { visibleFilters, cardTags, selectedIsDefault } from "@/lib/filter-counts";
 import { getCollection, getEntry, render } from "astro:content";
 
 const intro = await getEntry("pages", "practice");
@@ -52,8 +53,8 @@ const sortKey = (iso: string | null | undefined, year: number | null | undefined
 // Pinned essays/projects float to the top, then the rest in date order — the
 // pin holds the position regardless of date. See src/lib/feed-sort.ts.
 type Feed =
-  | { kind: "writing"; entry: (typeof writingEntries)[number]; sort: number; pinned: boolean }
-  | { kind: "item"; item: any; sort: number; pinned: boolean };
+  | { kind: "writing"; entry: (typeof writingEntries)[number]; sort: number; pinned: boolean; selected: boolean }
+  | { kind: "item"; item: any; sort: number; pinned: boolean; selected: boolean };
 const feed = pinnedFirst<Feed>(
   [
     ...writingEntries.map((entry): Feed => ({
@@ -61,12 +62,14 @@ const feed = pinnedFirst<Feed>(
       entry,
       sort: sortKey(entry.data.date, null),
       pinned: !!entry.data.pinned,
+      selected: !!entry.data.selected,
     })),
     ...personalItems.map((item: any): Feed => ({
       kind: "item",
       item,
       sort: sortKey(item.created, item.year),
       pinned: !!item.pinned,
+      selected: !!item.selected,
     })),
   ],
   (f) => f.pinned,
@@ -83,7 +86,15 @@ const { pinned: pinnedFilters, expanded: expandedFilters } = visibleFilters(
   practiceFilters,
   feed.map((f) => (f.kind === "writing" ? f.entry.data.tags || [] : f.item.tags || [])),
 );
-const showFilterBar = pinnedFilters.length + expandedFilters.length >= 2;
+// Selected is the landing view once enough cards are picked (essays count
+// too); unselected cards are hidden at render time. See
+// src/lib/filter-counts.ts.
+const selectedDefault = selectedIsDefault(feed.filter((f) => f.selected).length);
+const tagsOf = (f: Feed) => cardTags(f.kind === "writing" ? f.entry.data.tags : f.item.tags, f.selected).join(",");
+const styleOf = (f: Feed, span: number | undefined) =>
+  [span && `grid-row-end: span ${span}`, selectedDefault && !f.selected && "display: none"]
+    .filter(Boolean)
+    .join("; ") || undefined;
 
 // SSR-seed `grid-row: span N` so masonry is roughly distributed before the
 // JS layout pass in Base.astro runs. Without it, every grid item starts as
@@ -104,29 +115,15 @@ function seedSpan(item: { width?: number; height?: number }) {
     <IntroContent />
   </div>
 
-  {showFilterBar && (
-    <div class="filter-bar" id="filters">
-      <button class="filter-trigger" id="filter-trigger">Filter</button>
-      <button data-filter="all" aria-pressed="true">All</button>
-      {pinnedFilters.map((f) => (
-        <button data-tag={f.label} data-matches={f.matches.join(",")} aria-pressed="false">{f.label}</button>
-      ))}
-      {expandedFilters.map((f) => (
-        <button data-tag={f.label} data-matches={f.matches.join(",")} aria-pressed="false" class="filter-extra">{f.label}</button>
-      ))}
-      {expandedFilters.length > 0 && (
-        <button class="filter-more" id="filter-more">+</button>
-      )}
-    </div>
-  )}
+  <FilterBar pinned={pinnedFilters} expanded={expandedFilters} selectedDefault={selectedDefault} />
 
   <div class="grid" id="grid">
     {feed.map((f) => f.kind === "writing" ? (
       <a
         class="grid-item grid-item--writing"
         href={`/writing/${f.entry.id}`}
-        data-tags={(f.entry.data.tags || []).join(",")}
-        style={essayCover.get(f.entry.id)?.width ? `grid-row-end: span ${seedSpan(essayCover.get(f.entry.id))}` : undefined}
+        data-tags={tagsOf(f)}
+        style={styleOf(f, essayCover.get(f.entry.id)?.width ? seedSpan(essayCover.get(f.entry.id)) : undefined)}
       >
         <div class="writing-card">
           <p class="writing-card-title">{f.entry.data.title}</p>
@@ -156,8 +153,8 @@ function seedSpan(item: { width?: number; height?: number }) {
       <Element
         class="grid-item"
         href={linked ? `/projects/${f.item.project}` : undefined}
-        data-tags={(f.item.tags || []).join(",")}
-        style={seedSpan(f.item) ? `grid-row-end: span ${seedSpan(f.item)}` : undefined}
+        data-tags={tagsOf(f)}
+        style={styleOf(f, seedSpan(f.item))}
       >
         {isPortraitVideo ? (
           <div
@@ -219,54 +216,5 @@ function seedSpan(item: { width?: number; height?: number }) {
 
 <PortfolioPageScript />
 <script is:inline>
-  // Filter state lives in the URL (?tag=X) only. Clicking the "Practice"
-  // nav link lands on bare /practice and resets; browser-back from a
-  // project/essay page restores the prior filter via the URL. Grid items
-  // are <a> elements — click navigates directly.
-  (function () {
-    var filters = document.getElementById("filters");
-    var trigger = document.getElementById("filter-trigger");
-    var more = document.getElementById("filter-more");
-    var grid = document.getElementById("grid");
-
-    window.__portfolio.initFilterTrigger();
-
-    var activeMatches = null;
-
-    filters?.addEventListener("click", function (e) {
-      var btn = e.target;
-      if (btn.tagName !== "BUTTON" || btn === trigger || btn === more) return;
-      filters.querySelectorAll("button").forEach(function (b) {
-        if (b === trigger || b === more) return;
-        b.setAttribute("aria-pressed", "false");
-      });
-      btn.setAttribute("aria-pressed", "true");
-      var filterAll = btn.dataset.filter === "all";
-      if (filterAll) {
-        activeMatches = null;
-        trigger && (trigger.textContent = "Filter");
-      } else {
-        var raw = btn.dataset.matches || btn.dataset.tag || "";
-        activeMatches = raw.split(",").filter(Boolean);
-        trigger && (trigger.textContent = btn.textContent);
-      }
-      filters.classList.remove("filter-open");
-      var nextUrl = filterAll
-        ? location.pathname
-        : location.pathname + "?tag=" + encodeURIComponent(btn.dataset.tag);
-      history.replaceState(null, "", nextUrl);
-      grid.querySelectorAll(".grid-item").forEach(function (el) {
-        var tags = (el.dataset.tags || "").split(",");
-        var show = !activeMatches || activeMatches.some(function (m) { return tags.includes(m); });
-        el.style.display = show ? "" : "none";
-      });
-      window.relayoutMasonry && window.relayoutMasonry();
-      window.scrollTo(0, 0);
-    });
-
-    // ?tag=X deep linking: restore from URL on load.
-    var urlTag = new URLSearchParams(window.location.search).get("tag");
-    var initBtn = urlTag && filters?.querySelector('button[data-tag="' + urlTag + '"]');
-    if (initBtn) initBtn.click();
-  })();
+  window.__portfolio.initFilters();
 </script>

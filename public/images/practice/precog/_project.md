@@ -12,13 +12,13 @@ sector: personal
 characteristic: []
 personal: true
 description: >-
-  Article design for Celestial Bodies written by Kelsey Sucenca featuring work by Stephanie Hanes. The design was part
+  Article design for Celestial Bodies written by Kelsey Sucena featuring work by Stephanie Hanes. The design was part
   of a Precog magazine's Ouroboros issue and combined folding and overlapping 3D geometry with modernist typography.
 credits:
   - role: Design
     name: Marvin de Jong
   - role: Author
-    name: Kelsey Sucenca
+    name: Kelsey Sucena
   - role: Artist
     name: Stephanie Hanes
 videos: []

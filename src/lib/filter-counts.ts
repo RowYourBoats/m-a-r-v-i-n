@@ -174,3 +174,26 @@ export function visibleFilters(
   const strip = ({ set: _set, ...chip }: ChipWithSet): CountedFilter => chip;
   return { pinned: pinned.map(strip), expanded: expanded.map(strip) };
 }
+
+// ---- Selected (editorial landing view) ----
+//
+// `selected: true` marks a single card as part of the editorial cut: images
+// in image_catalogue.json, videos on their `videos:` entry, essays in
+// frontmatter. Pages append this reserved token to a selected card's
+// data-tags. It never goes into `item.tags`, so the tag taxonomy, audit and
+// schema.json stay clean, and the existing chip matcher handles it like any
+// other value.
+//
+// Selected becomes the page's default (bare-URL) view only when at least
+// MIN_FILTER_COUNT cards are picked. Below that the page falls back to
+// All-by-default with no Selected chip, the same rule that hides thin chips.
+export const SELECTED_TAG = "selected";
+
+export function cardTags(tags: string[] | undefined, selected: unknown): string[] {
+  const base = tags || [];
+  return selected ? [...base, SELECTED_TAG] : base;
+}
+
+export function selectedIsDefault(selectedCount: number, min: number = MIN_FILTER_COUNT): boolean {
+  return selectedCount >= min;
+}

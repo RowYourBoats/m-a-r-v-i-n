@@ -26,7 +26,7 @@ projects:
   for-you-everyone:
     name: For You Everyone
     description: >-
-      Applications for **For Your Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer,
+      Applications for **For You Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer,
       and merch under Emily C.M. Anderson.
     image_tags:
       - illustration
@@ -55,9 +55,7 @@ projects:
   better-world-report:
     name: Better World Report
     description: >-
-      A redesign of Herman Miller's annual sustainability publication, restructuring its data visualizations so y-axis
-      direction reads consistently (up means good), chart types match narrative intent, and inflection points carry
-      context — not just coordinates.
+      Herman Miller's annual sustainability report. Its charts mixed conventions, so the redesign fixed one rule — up always means better — matched each chart type to the claim it supports, and annotated turning points with why, not only when.
     image_tags:
       - data-visualization
       - editorial

@@ -1,15 +1,27 @@
 ---
-// Shared client-side helpers for the Work archive and Practice pages.
-// Both pages render this once and call into window.__portfolio for the
-// mobile filter-bar trigger. Filter state itself lives in the URL
-// (?tag=X), handled per-page.
+// Shared client-side filter behavior for the Work and Practice feeds.
+// Both pages render the same filter-bar markup and call
+// window.__portfolio.initFilters() once.
+//
+// URL contract (state lives in the URL only, via replaceState):
+//   - bare path        → the page's default view: the button marked
+//                        data-default (Selected when enough items are picked,
+//                        otherwise All). The server already rendered this
+//                        state, so a bare load does no client work.
+//   - ?tag=all         → the full archive (when Selected is the default)
+//   - ?tag=<label>     → a curated chip; unknown labels fall back to a
+//                        synthetic single-tag filter so legacy links work.
+// Browser-back from a project page restores the filter because it's in the URL.
 ---
 <script is:inline>
   (function () {
-    function initFilterTrigger() {
+    function initFilters() {
       var filters = document.getElementById("filters");
       var trigger = document.getElementById("filter-trigger");
       var more = document.getElementById("filter-more");
+      var grid = document.getElementById("grid");
+      if (!grid) return;
+
       trigger && trigger.addEventListener("click", function () {
         filters.classList.toggle("filter-open");
       });
@@ -17,10 +29,60 @@
         filters.classList.toggle("filter-expanded");
         more.textContent = filters.classList.contains("filter-expanded") ? "−" : "+";
       });
+
+      // matches = the data-tags values that count as hits (OR semantics);
+      // null = show everything.
+      function apply(matches) {
+        grid.querySelectorAll(".grid-item").forEach(function (el) {
+          var tags = (el.dataset.tags || "").split(",");
+          var show = !matches || matches.some(function (m) { return tags.includes(m); });
+          el.style.display = show ? "" : "none";
+        });
+        window.relayoutMasonry && window.relayoutMasonry();
+      }
+
+      function select(btn) {
+        filters.querySelectorAll("button").forEach(function (b) {
+          if (b === trigger || b === more) return;
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        var isDefault = btn.dataset.default === "true";
+        trigger && (trigger.textContent = isDefault ? "Filter" : btn.textContent);
+        history.replaceState(
+          null,
+          "",
+          isDefault ? location.pathname : location.pathname + "?tag=" + encodeURIComponent(btn.dataset.tag),
+        );
+        apply(btn.dataset.filter === "all" ? null : (btn.dataset.matches || "").split(",").filter(Boolean));
+      }
+
+      filters && filters.addEventListener("click", function (e) {
+        var btn = e.target;
+        if (btn.tagName !== "BUTTON" || btn === trigger || btn === more) return;
+        filters.classList.remove("filter-open");
+        select(btn);
+        window.scrollTo(0, 0);
+      });
+
+      var urlTag = new URLSearchParams(window.location.search).get("tag");
+      if (urlTag) {
+        var btn = filters && Array.prototype.find.call(filters.querySelectorAll("button[data-tag]"), function (b) {
+          return b.dataset.tag === urlTag;
+        });
+        if (btn) {
+          select(btn);
+        } else {
+          // Synthetic single-tag filter (legacy links / chips hidden by the
+          // minimum-count threshold). No button is pressed.
+          filters && filters.querySelectorAll("button[aria-pressed]").forEach(function (b) {
+            b.setAttribute("aria-pressed", "false");
+          });
+          trigger && (trigger.textContent = urlTag);
+          apply([urlTag]);
+        }
+      }
     }
 
-    window.__portfolio = {
-      initFilterTrigger: initFilterTrigger,
-    };
+    window.__portfolio = { initFilters: initFilters };
   })();
 </script>

@@ -358,6 +358,9 @@ const items = curatedCatalogue.map((raw) => {
   // index feed, as one cluster. The page-level sort handles ordering — see
   // src/lib/feed-sort.ts.
   if (proj?.pinned) item.pinned = true;
+  // Editorial "selected" cut — per image, authored in the catalogue (admin
+  // portal toggle). Pages turn it into the Selected chip / landing view.
+  if (raw.selected === true) item.selected = true;
   // Featured: surfaces this item on the homepage hero feed. Authored as
   // `lead_images: [filename, ...]` on the project's _project.md (already
   // plumbed through projects.json by build-projects.mjs).
@@ -426,6 +429,7 @@ async function buildVideoItem(vid, id, owner) {
   if (owner.hidden_from_feed) item.hidden_from_feed = true;
   if (owner.pinned) item.pinned = true;
   if (vid.featured) item.featured = true;
+  if (vid.selected === true) item.selected = true;
   // Caption. Rendered as the essay <figcaption> (and available to project docs).
   // Conditional so description-less videos stay byte-identical in the manifest.
   if (vid.description) item.description = vid.description;
@@ -558,6 +562,22 @@ if (droppedSlugs.length) {
   console.log(`\ndropped (no published items — uncurated, archived, or unrouted): ${droppedSlugs.length} project(s):`);
   console.log(`  ${droppedSlugs.sort().join(", ")}`);
   console.log(`  → these render no page and no feed card until at least one image publishes.`);
+}
+
+// Selected-cut coverage. Each feed (Work, Practice) lands on its Selected view
+// once ≥5 cards are picked, so a project with no picks disappears from the
+// landing view. That's sometimes deliberate; this list makes it visible.
+// Informational only, never fails the build. Silent until something is picked.
+const feedItems = items.filter((i) => !i.hidden_from_feed && !i.staging);
+if (feedItems.some((i) => i.selected)) {
+  for (const [label, personal] of [["work", false], ["practice", true]]) {
+    const inFeed = feedItems.filter((i) => !!i.personal === personal);
+    const picked = inFeed.filter((i) => i.selected);
+    const covered = new Set(picked.map((i) => i.project));
+    const uncovered = [...new Set(inFeed.map((i) => i.project))].filter((s) => !covered.has(s)).sort();
+    console.log(`\nselected (${label}): ${picked.length} item(s) across ${covered.size} project(s)`);
+    if (uncovered.length) console.log(`  no picks yet (absent from the landing view): ${uncovered.join(", ")}`);
+  }
 }
 
 const manifest = { projects, items };

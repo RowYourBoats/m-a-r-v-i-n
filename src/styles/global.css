@@ -218,6 +218,13 @@ video {
   order: 999;
 }
 
+/* Divider between the selected/all pair and the curated chips. A plain span,
+   not part of a button, so it never takes hover color or a click. */
+.filter-divider {
+  color: var(--color-fg);
+  user-select: none;
+}
+
 .filter-bar.filter-expanded .filter-extra {
   display: flex;
 }
@@ -864,6 +871,16 @@ video {
 
   .filter-bar.filter-open button {
     text-align: left;
+  }
+
+  /* The overlay is a column, where a "|" reads oddly. Hide it there (and in
+     the closed bar) and use a gap below `all` instead. */
+  .filter-divider {
+    display: none;
+  }
+
+  .filter-bar.filter-open button[data-tag="all"] {
+    margin-bottom: 0.8em;
   }
 
   .filter-bar.filter-open .filter-trigger::after {

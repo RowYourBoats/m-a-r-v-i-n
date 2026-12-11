@@ -2,4 +2,4 @@
 title: Tools
 ---
 
-Small tools for storing, acting on, and building from my own data, kept on my own machine, in a form I can read and understand.
+Tools developed for my own use, exploring alternative ways of working with information, organizing activities and making things.

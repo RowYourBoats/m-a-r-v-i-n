@@ -1,28 +1,22 @@
 ---
-slug: stephanie-hanes
-name: Layout design for PreCog magazine.
+slug: celestial-bodies
+name: Celestial Bodies
 client: personal
 aliases: []
 date_range: "2025"
 roles: []
-category: print
+category: experience
 market: personal
-project_type:
-  - editorial
-  - publication-design
+project_type: []
 sector: personal
 characteristic: []
 personal: true
 description: >-
-  Layout design for the 'Ouroboros' issue of PreCog magazine featuring the work of Stephanie Hanes and writing of Kelsey
-  Sucena. Using Unreal Engine to design a distorting folding form.
+  Experiments in materiality and letterform, made in Unreal Engine alongside the Celestial Bodies article for Precog's
+  Ouroboros issue.
 credits:
   - role: Design
     name: Marvin de Jong
-  - role: Artist
-    name: Stephanie Hanes
-  - role: Author
-    name: Kelsey Sucena
 videos: []
 image_tags:
   - 3d

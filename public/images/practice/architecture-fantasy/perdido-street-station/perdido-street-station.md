@@ -1,6 +1,7 @@
 ---
 title: "Perdido Street Station: The Masticating City"
 date: "2026-04-12"
+selected: true
 tags: [essay, architecture, other-intelligences, form]
 excerpt:  An essay on non-human bodies, the way they sense, and the architectures they create.
 cover: "animal-architecture-nest-sociable-weaverbird.png"

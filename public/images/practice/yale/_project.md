@@ -21,6 +21,7 @@ credits:
 videos: []
 projects:
   posters:
+    name: Posters
     date_range: "2015"
     image_tags:
       - 3d

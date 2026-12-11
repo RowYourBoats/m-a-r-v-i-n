@@ -38,7 +38,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "Freelance Designer for Amazon AWS: Reinvent Keynote for Dr. Swami Sivasubramanian focusing on motion and data visualization. Working across the full deck, with a concentration on data visualization and technical diagram work. \n\nThe keynote reached a live audience of 10,000+ and has been viewed over 4.7 million times on YouTube. Visualizing the stories of Dr. Swami Sivasubramanian — VP of AWS Agentic AI; Byron Cook — Vice President and Distinguished Scientist, Automated Reasoning Group; and Colleen Aubrey — AWS SVP Applied AI Solutions.\n",
+    "description": "Through Article Group, diagrams and animated data visualisation for Swami Sivasubramanian's 2025 re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Reinforcement-learning gyms, agent comparisons and fine-tuning each had to read on a stage screen in the seconds a speaker gives them.",
     "credits": [
       {
         "role": "Designer",
@@ -67,7 +67,8 @@
           "diagram",
           "motion-graphics",
           "illustration"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "Agent Core Comparison",
@@ -91,7 +92,8 @@
         "content": [
           "diagram",
           "motion-graphics"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "Model Distillation",
@@ -169,7 +171,8 @@
         "content": [
           "diagram",
           "motion-graphics"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "Neurosymbolic AI and Verification",
@@ -181,7 +184,8 @@
         "content": [
           "diagram",
           "motion-graphics"
-        ]
+        ],
+        "selected": true
       }
     ]
   },
@@ -271,7 +275,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "Applications for **For Your Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer, and merch under Emily C.M. Anderson.",
+    "description": "Applications for **For You Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer, and merch under Emily C.M. Anderson.",
     "credits": [
       {
         "role": "Brand Design",
@@ -375,7 +379,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "A redesign of Herman Miller's annual sustainability publication, restructuring its data visualizations so y-axis direction reads consistently (up means good), chart types match narrative intent, and inflection points carry context — not just coordinates.",
+    "description": "Herman Miller's annual sustainability report. Its charts mixed conventions, so the redesign fixed one rule — up always means better — matched each chart type to the claim it supports, and annotated turning points with why, not only when.",
     "credits": [
       {
         "role": "Brand Design",
@@ -968,7 +972,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "IonQ is a leader in quantum computing — a field that, by its nature, resists easy depiction. The brand challenge was to make something abstract feel material: to give audiences a sense that what they were engaging with is solid, present, and real. \nThe visual system is organized around three pillars — Scientific, Optimistic, Confident — translated into a language built to communicate concepts and open conversation rather than decorate them. Scientific reads as evidence, curiosity, and rigor. Optimistic as the belief that this work matters and that the future it points toward is worth describing carefully. Confident as the willingness to make clear decisions and stand behind them.\nThe guidelines codify how IonQ shows up across surfaces, anchoring the audience inside a field that can otherwise feel elusive, and giving the company a coherent, durable voice as the category continues to form.\n",
+    "description": "When I joined IonQ in 2023 the brand was a logo and a typeface. Quantum computing has no natural picture, so the work became building a few dependable ones: a chip photograph retouched until it could carry an event, a diagram language for ion traps and networks, one orange to stand apart from IBM Quantum, one face at one weight. The guidelines were written as each decision was made, not in advance.",
     "credits": [
       {
         "role": "Creative Director",
@@ -1729,7 +1733,8 @@
           "typography",
           "identity",
           "motion-graphics"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "Market Share",
@@ -2396,7 +2401,8 @@
         ],
         "content": [
           "interface"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "5G Home Overview",
@@ -2497,7 +2503,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "Ground-up creative for Verizon's Chicago 5G flagship: journey mapping, on-device UI, motion design and storytelling. Driving a spatial narrative through passive displays, motion-activated moments, directional audio, hands-on devices, and textural slow-motion lifestyle footage at the end of the store. ",
+    "description": "Verizon's Chicago 5G flagship, made from the ground up at 140, Verizon's in-house agency. The store was sequenced like a story: passive displays at the door, motion-triggered moments and directional audio mid-floor, devices to hold, and slow-motion lifestyle footage at the back.",
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2610,7 +2616,8 @@
         ],
         "content": [
           "documentation"
-        ]
+        ],
+        "selected": true
       }
     ],
     "umbrella": "verizon"
@@ -3340,6 +3347,99 @@
     "videos": [],
     "umbrella": "verizon"
   },
+  "NotTooClose": {
+    "name": "너무 가까이 말고 / Not Too Close",
+    "slug": "NotTooClose",
+    "client": "personal",
+    "aliases": [],
+    "date_range": "2025",
+    "roles": [],
+    "category": "experience",
+    "image_folders": [
+      "practice/NotTooClose"
+    ],
+    "market": "personal",
+    "project_type": [],
+    "sector": "personal",
+    "characteristic": [],
+    "role": null,
+    "scale": null,
+    "image_tags": [],
+    "lead_images": [],
+    "order": [],
+    "personal": true,
+    "snapshot_only": false,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": true,
+    "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was shown as a poster in the exhibition: a single fixed frame of something that doesn't hold still.",
+    "credits": [
+      {
+        "role": "Design",
+        "name": "Marvin de Jong"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Not Too Close",
+        "year": 2025,
+        "video_mode": "ui",
+        "url": "https://player.vimeo.com/video/1122071930",
+        "content": [
+          "study"
+        ],
+        "characteristics": [
+          "real-time",
+          "3d"
+        ],
+        "description": "너무 가까이 말고",
+        "selected": true
+      }
+    ]
+  },
+  "snu": {
+    "name": "SNU",
+    "slug": "snu",
+    "client": "personal",
+    "aliases": [],
+    "date_range": "2013",
+    "roles": [],
+    "category": "print",
+    "image_folders": [
+      "practice/SNU"
+    ],
+    "market": "personal",
+    "project_type": [
+      "publication-design"
+    ],
+    "sector": "education",
+    "characteristic": [],
+    "role": null,
+    "scale": null,
+    "image_tags": [
+      "data-visualization",
+      "editorial",
+      "illustration",
+      "print",
+      "publication-design",
+      "typography"
+    ],
+    "lead_images": [],
+    "order": [],
+    "personal": true,
+    "snapshot_only": true,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": false,
+    "description": "",
+    "credits": [
+      {
+        "role": "Design",
+        "name": "Marvin de Jong"
+      }
+    ],
+    "videos": []
+  },
   "a-pixel-monologue": {
     "name": "A Pixel Monologue",
     "slug": "a-pixel-monologue",
@@ -3527,7 +3627,7 @@
     "chronological": true,
     "unlisted": false,
     "pinned": false,
-    "description": "A series of explorations in form and interaction.",
+    "description": "Studies in Unreal Engine and TouchDesigner, 2026–. Handwritten letterforms that bend with a hand gesture; smoke a hand can steer. Earlier work always closed somewhere — a print, a recording, a loop. These stay open while someone stands in front of them.",
     "credits": [
       {
         "role": "Design",
@@ -3548,7 +3648,8 @@
           "real-time",
           "interactive"
         ],
-        "description": "An experiment in real-time particle-based smoke simulation and gesture based camera control. "
+        "description": "An experiment in real-time particle-based smoke simulation and gesture based camera control. ",
+        "selected": true
       },
       {
         "title": "Handwritten letterforms and gesture-based distortion.",
@@ -3563,7 +3664,8 @@
           "3d",
           "real-time",
           "interactive"
-        ]
+        ],
+        "selected": true
       }
     ]
   },
@@ -3592,7 +3694,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "A video essay on the small window between waking and comprehension — when objects haven't yet been organized into meaning.\n",
+    "description": "A video essay on the minute after waking, before objects have been sorted into meaning.",
     "credits": [
       {
         "role": "Design",
@@ -3611,7 +3713,7 @@
         "characteristics": [
           "essay"
         ],
-        "description": "The pixel speaks."
+        "selected": true
       }
     ]
   },
@@ -3696,7 +3798,7 @@
     "videos": []
   },
   "mcgill-arch": {
-    "name": "Mcgill Arch",
+    "name": "McGill Architecture Lecture Series",
     "slug": "mcgill-arch",
     "client": "personal",
     "aliases": [],
@@ -3775,55 +3877,6 @@
     ],
     "videos": []
   },
-  "NotTooClose": {
-    "name": "너무 가까이 말고 / Not Too Close",
-    "slug": "NotTooClose",
-    "client": "personal",
-    "aliases": [],
-    "date_range": "2025",
-    "roles": [],
-    "category": "experience",
-    "image_folders": [
-      "practice/NotTooClose"
-    ],
-    "market": "personal",
-    "project_type": [],
-    "sector": "personal",
-    "characteristic": [],
-    "role": null,
-    "scale": null,
-    "image_tags": [],
-    "lead_images": [],
-    "order": [],
-    "personal": true,
-    "snapshot_only": false,
-    "chronological": false,
-    "unlisted": false,
-    "pinned": true,
-    "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was presented as a poster in the exhibition.\n",
-    "credits": [
-      {
-        "role": "Design",
-        "name": "Marvin de Jong"
-      }
-    ],
-    "videos": [
-      {
-        "title": "Not Too Close",
-        "year": 2015,
-        "video_mode": "ui",
-        "url": "https://player.vimeo.com/video/1122071930",
-        "content": [
-          "study"
-        ],
-        "characteristics": [
-          "real-time",
-          "3d"
-        ],
-        "description": "너무 가까이 말고"
-      }
-    ]
-  },
   "one-offs": {
     "name": "One Off",
     "slug": "one-offs",
@@ -3898,7 +3951,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "Article design for Celestial Bodies written by Kelsey Sucenca featuring work by Stephanie Hanes. The design was part of a Precog magazine's Ouroboros issue and combined folding and overlapping 3D geometry with modernist typography.",
+    "description": "Article design for Celestial Bodies written by Kelsey Sucena featuring work by Stephanie Hanes. The design was part of a Precog magazine's Ouroboros issue and combined folding and overlapping 3D geometry with modernist typography.",
     "credits": [
       {
         "role": "Design",
@@ -3906,7 +3959,7 @@
       },
       {
         "role": "Author",
-        "name": "Kelsey Sucenca"
+        "name": "Kelsey Sucena"
       },
       {
         "role": "Artist",
@@ -3964,7 +4017,8 @@
         ],
         "content": [
           "study"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "Smoke Test 2",
@@ -3986,7 +4040,8 @@
         ],
         "content": [
           "study"
-        ]
+        ],
+        "selected": true
       },
       {
         "title": "Smoke Test 4",
@@ -4042,49 +4097,6 @@
     ],
     "videos": []
   },
-  "snu": {
-    "name": "SNU",
-    "slug": "snu",
-    "client": "personal",
-    "aliases": [],
-    "date_range": "2013",
-    "roles": [],
-    "category": "print",
-    "image_folders": [
-      "practice/SNU"
-    ],
-    "market": "personal",
-    "project_type": [
-      "publication-design"
-    ],
-    "sector": "education",
-    "characteristic": [],
-    "role": null,
-    "scale": null,
-    "image_tags": [
-      "data-visualization",
-      "editorial",
-      "illustration",
-      "print",
-      "publication-design",
-      "typography"
-    ],
-    "lead_images": [],
-    "order": [],
-    "personal": true,
-    "snapshot_only": true,
-    "chronological": false,
-    "unlisted": false,
-    "pinned": false,
-    "description": "",
-    "credits": [
-      {
-        "role": "Design",
-        "name": "Marvin de Jong"
-      }
-    ],
-    "videos": []
-  },
   "space": {
     "name": "Space",
     "slug": "space",
@@ -4127,22 +4139,19 @@
     ],
     "videos": []
   },
-  "stephanie-hanes": {
-    "name": "Layout design for PreCog magazine.",
-    "slug": "stephanie-hanes",
+  "celestial-bodies": {
+    "name": "Celestial Bodies",
+    "slug": "celestial-bodies",
     "client": "personal",
     "aliases": [],
     "date_range": "2025",
     "roles": [],
-    "category": "print",
+    "category": "experience",
     "image_folders": [
       "practice/stephanie-hanes"
     ],
     "market": "personal",
-    "project_type": [
-      "editorial",
-      "publication-design"
-    ],
+    "project_type": [],
     "sector": "personal",
     "characteristic": [],
     "role": null,
@@ -4160,19 +4169,11 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "Layout design for the 'Ouroboros' issue of PreCog magazine featuring the work of Stephanie Hanes and writing of Kelsey Sucena. Using Unreal Engine to design a distorting folding form.",
+    "description": "Experiments in materiality and letterform, made in Unreal Engine alongside the Celestial Bodies article for Precog's Ouroboros issue.",
     "credits": [
       {
         "role": "Design",
         "name": "Marvin de Jong"
-      },
-      {
-        "role": "Artist",
-        "name": "Stephanie Hanes"
-      },
-      {
-        "role": "Author",
-        "name": "Kelsey Sucena"
       }
     ],
     "videos": []
@@ -4210,7 +4211,7 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "description": "",
+    "description": "Statements and press texts for the designer Wonmin Park, from 2011, including the names of his Haze and Plain Cuts series. Writing about someone else's work, so others don't define it for them first.",
     "credits": [
       {
         "role": "Writing",
@@ -4221,7 +4222,7 @@
     "umbrella": "wonmin-park"
   },
   "yale-posters": {
-    "name": "posters",
+    "name": "Posters",
     "slug": "yale-posters",
     "client": "Yale",
     "aliases": [

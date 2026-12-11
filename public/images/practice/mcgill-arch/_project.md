@@ -1,6 +1,6 @@
 ---
 slug: mcgill-arch
-name: Mcgill Arch
+name: McGill Architecture Lecture Series
 client: personal
 aliases: []
 date_range: "2014"

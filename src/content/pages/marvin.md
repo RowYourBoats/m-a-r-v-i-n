@@ -2,11 +2,7 @@
 title: Marvin
 sections: 
    - kind: text
-     body: "Marvin de Jong is a Dutch graphic designer working across traditional, interactive, and emerging media, based in San Francisco."
-   - kind: text
-     body: "He is exploring how real-time engines like TouchDesigner and Unreal can make form that moves without keyframes and stays open to input as it happens: gesture, sound, MIDI sliders and knobs. Not just for like-to-like interaction, but also for the parameters of the interaction."
-   - kind: text
-     body: "In the work section you'll find quantum systems, network infrastructure, AI, and American design classics. In the practice section, self-initiated explorations around letterform and perception."
+     body: "Marvin de Jong is a Dutch graphic designer based in San Francisco. He maintains an independent practice alongside commissioned and in-house design work."
    - kind: contact
    - kind: filmstrip
      assets:

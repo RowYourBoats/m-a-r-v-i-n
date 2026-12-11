@@ -11,9 +11,8 @@ project_type: []
 sector: personal
 characteristic: []
 personal: true
-description: >
-  A video essay on the small window between waking and comprehension — when objects haven't yet been organized into
-  meaning.
+description: >-
+  A video essay on the minute after waking, before objects have been sorted into meaning.
 credits:
   - role: Design
     name: Marvin de Jong
@@ -26,5 +25,5 @@ videos:
       - study
     characteristics:
       - essay
-    description: The pixel speaks.
+    selected: true
 ---

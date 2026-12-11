@@ -22,18 +22,8 @@ credits:
 projects:
   brand:
     name: Brand
-    description: >
-      IonQ is a leader in quantum computing — a field that, by its nature, resists easy depiction. The brand challenge
-      was to make something abstract feel material: to give audiences a sense that what they were engaging with is
-      solid, present, and real. 
-
-      The visual system is organized around three pillars — Scientific, Optimistic, Confident — translated into a
-      language built to communicate concepts and open conversation rather than decorate them. Scientific reads as
-      evidence, curiosity, and rigor. Optimistic as the belief that this work matters and that the future it points
-      toward is worth describing carefully. Confident as the willingness to make clear decisions and stand behind them.
-
-      The guidelines codify how IonQ shows up across surfaces, anchoring the audience inside a field that can otherwise
-      feel elusive, and giving the company a coherent, durable voice as the category continues to form.
+    description: >-
+      When I joined IonQ in 2023 the brand was a logo and a typeface. Quantum computing has no natural picture, so the work became building a few dependable ones: a chip photograph retouched until it could carry an event, a diagram language for ion traps and networks, one orange to stand apart from IBM Quantum, one face at one weight. The guidelines were written as each decision was made, not in advance.
     image_tags:
       - deck
       - iconography

@@ -2,7 +2,7 @@
   "projects": {
     "aws": {
       "title": "AWS Re:Invent",
-      "description": "Freelance Designer for Amazon AWS: Reinvent Keynote for Dr. Swami Sivasubramanian focusing on motion and data visualization. Working across the full deck, with a concentration on data visualization and technical diagram work. \n\nThe keynote reached a live audience of 10,000+ and has been viewed over 4.7 million times on YouTube. Visualizing the stories of Dr. Swami Sivasubramanian — VP of AWS Agentic AI; Byron Cook — Vice President and Distinguished Scientist, Automated Reasoning Group; and Colleen Aubrey — AWS SVP Applied AI Solutions.\n",
+      "description": "Through Article Group, diagrams and animated data visualisation for Swami Sivasubramanian's 2025 re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Reinforcement-learning gyms, agent comparisons and fine-tuning each had to read on a stage screen in the seconds a speaker gives them.",
       "client": "AWS Re:Invent",
       "year": 2025,
       "credits": [
@@ -38,7 +38,7 @@
     },
     "herman-miller-for-you-everyone": {
       "title": "For You Everyone",
-      "description": "Applications for **For Your Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer, and merch under Emily C.M. Anderson.",
+      "description": "Applications for **For You Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer, and merch under Emily C.M. Anderson.",
       "client": "Herman Miller",
       "year": 2017,
       "credits": [
@@ -74,7 +74,7 @@
     },
     "herman-miller-better-world-report": {
       "title": "Better World Report",
-      "description": "A redesign of Herman Miller's annual sustainability publication, restructuring its data visualizations so y-axis direction reads consistently (up means good), chart types match narrative intent, and inflection points carry context — not just coordinates.",
+      "description": "Herman Miller's annual sustainability report. Its charts mixed conventions, so the redesign fixed one rule — up always means better — matched each chart type to the claim it supports, and annotated turning points with why, not only when.",
       "client": "Herman Miller",
       "year": 2017,
       "credits": [
@@ -266,7 +266,7 @@
     },
     "ionq-brand": {
       "title": "Brand",
-      "description": "IonQ is a leader in quantum computing — a field that, by its nature, resists easy depiction. The brand challenge was to make something abstract feel material: to give audiences a sense that what they were engaging with is solid, present, and real. \nThe visual system is organized around three pillars — Scientific, Optimistic, Confident — translated into a language built to communicate concepts and open conversation rather than decorate them. Scientific reads as evidence, curiosity, and rigor. Optimistic as the belief that this work matters and that the future it points toward is worth describing carefully. Confident as the willingness to make clear decisions and stand behind them.\nThe guidelines codify how IonQ shows up across surfaces, anchoring the audience inside a field that can otherwise feel elusive, and giving the company a coherent, durable voice as the category continues to form.\n",
+      "description": "When I joined IonQ in 2023 the brand was a logo and a typeface. Quantum computing has no natural picture, so the work became building a few dependable ones: a chip photograph retouched until it could carry an event, a diagram language for ion traps and networks, one orange to stand apart from IBM Quantum, one face at one weight. The guidelines were written as each decision was made, not in advance.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -638,7 +638,7 @@
     },
     "verizon-chicago": {
       "title": "Chicago",
-      "description": "Ground-up creative for Verizon's Chicago 5G flagship: journey mapping, on-device UI, motion design and storytelling. Driving a spatial narrative through passive displays, motion-activated moments, directional audio, hands-on devices, and textural slow-motion lifestyle footage at the end of the store. ",
+      "description": "Verizon's Chicago 5G flagship, made from the ground up at 140, Verizon's in-house agency. The store was sequenced like a story: passive displays at the door, motion-triggered moments and directional audio mid-floor, devices to hold, and slow-motion lifestyle footage at the back.",
       "client": "Verizon",
       "year": 2019,
       "credits": [
@@ -887,6 +887,34 @@
       "order": [],
       "snapshot_only": false
     },
+    "NotTooClose": {
+      "title": "너무 가까이 말고 / Not Too Close",
+      "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was shown as a poster in the exhibition: a single fixed frame of something that doesn't hold still.",
+      "client": "personal",
+      "year": 2025,
+      "credits": [
+        {
+          "role": "Design",
+          "name": "Marvin de Jong"
+        }
+      ],
+      "order": [],
+      "snapshot_only": false
+    },
+    "snu": {
+      "title": "SNU",
+      "description": "",
+      "client": "personal",
+      "year": 2013,
+      "credits": [
+        {
+          "role": "Design",
+          "name": "Marvin de Jong"
+        }
+      ],
+      "order": [],
+      "snapshot_only": true
+    },
     "a-pixel-monologue": {
       "title": "A Pixel Monologue",
       "description": "The pixel speaks. A white square grows and shrinks against black while a single voice counts its way from 786,432 to 33,177,600 — VGA to 8K — narrating its own dissolution into the smooth surface of the contemporary screen.\n\n\"Try to see the I. The object's boundary that I am. / 1024 by 768, we are 786,432. / People are born today that will never know me. People are born today that will never see me. / We grew up together. Matured together. We were the true accomplishment of a generation. A square. An array of squares. / Unfortunately, you have come to realize that the less you see, the better. To want nothing but yourself. Everything that is other than you is a distraction. A distraction from the spectacle that is your life. / 1920 by 1080, we are 2,073,600. HD. / As gods of the screen, you've slowly been unlocking the secrets of your eyes. And soon we will pay the price. We will move from the seen to the overseen. / You are thrilled. Retina displays, 4K, 8K, Ultra HD, Ultra Mega Super HD. You want to see the world without me. A world where the remainder is erased. / I shall become a trace. An artifact of an ancient world. Wisps of 8-bit. The threads of a world of squares. / Erase me. So that you become everything. Erase me. So that there is only you. / 4096 by 2160. We are 8,847,003. / We have become almost indistinguishable. 7680 by 4320. We are invisible. We have lost meaning. You will never see us again. / Awareness and caring will fade. The spectacle will remain. / I will fade into a blur. The nothingness you desire of me.\"\n",
@@ -931,7 +959,7 @@
     },
     "controlled-instability-studies": {
       "title": "Controlled Instability Studies",
-      "description": "A series of explorations in form and interaction.",
+      "description": "Studies in Unreal Engine and TouchDesigner, 2026–. Handwritten letterforms that bend with a hand gesture; smoke a hand can steer. Earlier work always closed somewhere — a print, a recording, a loop. These stay open while someone stands in front of them.",
       "client": "personal",
       "year": 2026,
       "credits": [
@@ -945,7 +973,7 @@
     },
     "Cup": {
       "title": "Cup",
-      "description": "A video essay on the small window between waking and comprehension — when objects haven't yet been organized into meaning.\n",
+      "description": "A video essay on the minute after waking, before objects have been sorted into meaning.",
       "client": "personal",
       "year": 2015,
       "credits": [
@@ -986,7 +1014,7 @@
       "snapshot_only": false
     },
     "mcgill-arch": {
-      "title": "Mcgill Arch",
+      "title": "McGill Architecture Lecture Series",
       "description": "A poster for the 2014 History and Theory of Architecture Lecture Series at McGill University.",
       "client": "personal",
       "year": 2014,
@@ -1013,20 +1041,6 @@
       "order": [],
       "snapshot_only": false
     },
-    "NotTooClose": {
-      "title": "너무 가까이 말고 / Not Too Close",
-      "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was presented as a poster in the exhibition.\n",
-      "client": "personal",
-      "year": 2015,
-      "credits": [
-        {
-          "role": "Design",
-          "name": "Marvin de Jong"
-        }
-      ],
-      "order": [],
-      "snapshot_only": false
-    },
     "one-offs": {
       "title": "One Off",
       "description": "",
@@ -1043,7 +1057,7 @@
     },
     "ouroboros": {
       "title": "Ouroboros",
-      "description": "Article design for Celestial Bodies written by Kelsey Sucenca featuring work by Stephanie Hanes. The design was part of a Precog magazine's Ouroboros issue and combined folding and overlapping 3D geometry with modernist typography.",
+      "description": "Article design for Celestial Bodies written by Kelsey Sucena featuring work by Stephanie Hanes. The design was part of a Precog magazine's Ouroboros issue and combined folding and overlapping 3D geometry with modernist typography.",
       "client": "personal",
       "year": null,
       "credits": [
@@ -1053,7 +1067,7 @@
         },
         {
           "role": "Author",
-          "name": "Kelsey Sucenca"
+          "name": "Kelsey Sucena"
         },
         {
           "role": "Artist",
@@ -1077,20 +1091,6 @@
       "order": [],
       "snapshot_only": false
     },
-    "snu": {
-      "title": "SNU",
-      "description": "",
-      "client": "personal",
-      "year": 2013,
-      "credits": [
-        {
-          "role": "Design",
-          "name": "Marvin de Jong"
-        }
-      ],
-      "order": [],
-      "snapshot_only": true
-    },
     "space": {
       "title": "Space",
       "description": "",
@@ -1105,23 +1105,15 @@
       "order": [],
       "snapshot_only": true
     },
-    "stephanie-hanes": {
-      "title": "Layout design for PreCog magazine.",
-      "description": "Layout design for the 'Ouroboros' issue of PreCog magazine featuring the work of Stephanie Hanes and writing of Kelsey Sucena. Using Unreal Engine to design a distorting folding form.",
+    "celestial-bodies": {
+      "title": "Celestial Bodies",
+      "description": "Experiments in materiality and letterform, made in Unreal Engine alongside the Celestial Bodies article for Precog's Ouroboros issue.",
       "client": "personal",
       "year": 2025,
       "credits": [
         {
           "role": "Design",
           "name": "Marvin de Jong"
-        },
-        {
-          "role": "Artist",
-          "name": "Stephanie Hanes"
-        },
-        {
-          "role": "Author",
-          "name": "Kelsey Sucena"
         }
       ],
       "order": [],
@@ -1129,7 +1121,7 @@
     },
     "wonmin-park-statements": {
       "title": "Artist & Project Statements",
-      "description": "",
+      "description": "Statements and press texts for the designer Wonmin Park, from 2011, including the names of his Haze and Plain Cuts series. Writing about someone else's work, so others don't define it for them first.",
       "client": "Wonmin Park",
       "year": 2011,
       "credits": [
@@ -1142,7 +1134,7 @@
       "snapshot_only": false
     },
     "yale-posters": {
-      "title": "posters",
+      "title": "Posters",
       "description": "",
       "client": "Yale",
       "year": 2015,
@@ -1270,7 +1262,8 @@
       "created": "2014-2016",
       "date_range": "2014-2016",
       "year": 2014,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "practice-ambiguous-form-screenshot-2026-04-13-231045",
@@ -1569,7 +1562,8 @@
       "created": "2014-2015",
       "date_range": "2014-2015",
       "year": 2014,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "practice-ephemerality-screenshot-2026-04-13-231052",
@@ -1601,7 +1595,8 @@
       "created": "2014-present",
       "date_range": "2014-present",
       "year": 2014,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "practice-ephemerality-yalebusinesscard",
@@ -2005,12 +2000,10 @@
       ],
       "project_tags": [
         "personal",
-        "editorial",
-        "publication-design",
         "personal"
       ],
       "medium": "",
-      "project": "stephanie-hanes",
+      "project": "celestial-bodies",
       "description": "A digital lighting study showcasing abstract, fluid 3D forms rendered with subtle shadows and highlights to explore the interplay of light and texture.",
       "width": 3840,
       "height": 2160,
@@ -2040,12 +2033,10 @@
       ],
       "project_tags": [
         "personal",
-        "editorial",
-        "publication-design",
         "personal"
       ],
       "medium": "",
-      "project": "stephanie-hanes",
+      "project": "celestial-bodies",
       "description": "A typographic design for 'Celestial Bodies' featuring fragmented glass textures to create distorted reflections and translucent letterforms against a soft blue background.",
       "width": 1920,
       "height": 1080,
@@ -2901,7 +2892,8 @@
       "created": "2020",
       "date_range": "2020",
       "year": 2020,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "practice-yale-uppercase-soul-a3",
@@ -3698,7 +3690,8 @@
       "style": "Minimalist flat illustration with clean lines and limited color palettes",
       "created": "2017-2019",
       "date_range": "2017-2019",
-      "year": 2017
+      "year": 2017,
+      "selected": true
     },
     {
       "id": "work-herman-miller-industrial-facility-image-8",
@@ -3768,7 +3761,8 @@
       "style": "Minimalist product photography with bold color accents against a solid blue background.",
       "created": "2017-2019",
       "date_range": "2017-2019",
-      "year": 2017
+      "year": 2017,
+      "selected": true
     },
     {
       "id": "work-herman-miller-product-marking-eameseucalyptus",
@@ -3806,7 +3800,8 @@
       "style": "Minimalist typography with integrated brand logos and clear product context",
       "created": "2017-2019",
       "date_range": "2017-2019",
-      "year": 2017
+      "year": 2017,
+      "selected": true
     },
     {
       "id": "work-herman-miller-product-marking-productbrandingapproach",
@@ -4812,7 +4807,8 @@
       "style": "Macro photography with warm metallic tones highlighting technical components and brand identity on quantum hardware.",
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-zoom-backgrounds-zoom-room-04-forte-enterprise",
@@ -4843,7 +4839,8 @@
       "style": "Minimalist, monochromatic, geometric product display with high-contrast lighting and sleek metallic textures",
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-zoom-backgrounds-zoom-room-04-tempo",
@@ -5176,7 +5173,8 @@
       "style": "Minimalist grid layout with mixed media elements and brand consistency",
       "created": "2015-2016",
       "date_range": "2015-2016",
-      "year": 2015
+      "year": 2015,
+      "selected": true
     },
     {
       "id": "work-studio-dffpm-ppf-lyrs-003-recovered-copy",
@@ -5280,7 +5278,8 @@
       "style": "Minimalist monochromatic typographic design with rotated letterforms",
       "created": "2021-2022",
       "date_range": "2021-2022",
-      "year": 2021
+      "year": 2021,
+      "selected": true
     },
     {
       "id": "work-studio-dffpm-screenshot-2026-04-13-231234",
@@ -6159,7 +6158,8 @@
       "style": "Modern brand activation with prominent typography and urban context, featuring a glass facade that integrates the 5G message into the city landscape.",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-5g-campaigns-screenshot-2026-04-13-232548",
@@ -6192,7 +6192,8 @@
       "style": "real-world urban brand photography",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-5g-campaigns-verizon-770-lexington-ave-23-june-20210112",
@@ -6441,7 +6442,8 @@
       "style": "Minimalist high-tech interior with monochromatic black-and-white palette, linear lighting elements, and immersive digital displays for brand storytelling.",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-chicago-img-6944",
@@ -8672,7 +8674,8 @@
       "style": "Sleek contemporary design with transparent glass architecture and integrated brand elements in an urban setting",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-discovery-screenshot-2026-04-13-232340",
@@ -9061,7 +9064,8 @@
       "created": "2019-2022",
       "date_range": "2019-2022",
       "year": 2019,
-      "hidden_from_feed": true
+      "hidden_from_feed": true,
+      "selected": true
     },
     {
       "id": "work-verizon-future-of-retail-frame-2",
@@ -12512,7 +12516,8 @@
       "style": "Minimalist modern retail design with integrated brand displays and curated photographic elements",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-playlist-recommendation-screenshot-2026-04-13-234520",
@@ -12785,7 +12790,8 @@
       "style": "Minimalist typography in urban retail environment with bold, clear messaging",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-playlist-recommendation-verizon-770-lexington-ave-23-june-20212689",
@@ -12901,7 +12907,8 @@
       "style": "urban retail branding with photographic realism",
       "created": "2019-2022",
       "date_range": "2019-2022",
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "work-verizon-retail-3-sem-currentstate",
@@ -15818,7 +15825,8 @@
       "created": "2019-2022",
       "date_range": "2019-2022",
       "year": 2019,
-      "hidden_from_feed": true
+      "hidden_from_feed": true,
+      "selected": true
     },
     {
       "id": "work-verizon-retail-3-sem-slide55",
@@ -19866,7 +19874,8 @@
       "height": 2654,
       "created": "2026",
       "date_range": "2026",
-      "year": 2026
+      "year": 2026,
+      "selected": true
     },
     {
       "id": "work-studio-marin-montessori-001-intro",
@@ -20628,7 +20637,8 @@
       "height": 2173,
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-brand-ionq-brand-image-04",
@@ -20657,7 +20667,8 @@
       "height": 854,
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-brand-ionq-brand-image-05",
@@ -21333,7 +21344,8 @@
       "created": "2011-2013",
       "date_range": "2011-2013",
       "year": 2011,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "practice-kabk-dsc-0934",
@@ -21514,12 +21526,10 @@
       ],
       "project_tags": [
         "personal",
-        "editorial",
-        "publication-design",
         "personal"
       ],
       "medium": "",
-      "project": "stephanie-hanes",
+      "project": "celestial-bodies",
       "description": "",
       "width": 1920,
       "height": 1080,
@@ -21818,7 +21828,8 @@
       "height": 1417,
       "created": "2017-2019",
       "date_range": "2017-2019",
-      "year": 2017
+      "year": 2017,
+      "selected": true
     },
     {
       "id": "work-ionq-data-visualization-keynote-copy",
@@ -22073,7 +22084,8 @@
       "height": 1500,
       "created": "April 4, 2026",
       "date_range": "April 4, 2026",
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "practice-precog-ouroboros-precog-magazine-stephaniehanes-page2-3",
@@ -22455,7 +22467,8 @@
       "height": 1080,
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-brand-quantumcomputing-security",
@@ -22597,7 +22610,8 @@
       "height": 2160,
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-brand-ionq-brand-illustration-collaboration-editorial",
@@ -23100,7 +23114,8 @@
       "height": 2160,
       "created": "2023-2025",
       "date_range": "2023-2025",
-      "year": 2023
+      "year": 2023,
+      "selected": true
     },
     {
       "id": "work-ionq-brand-ionq-brand-videoguideline-02",
@@ -23538,7 +23553,8 @@
       "personal": true,
       "staging": true,
       "essay_of": "practice/controlled-instability/controlled-instability",
-      "hidden_from_feed": true
+      "hidden_from_feed": true,
+      "selected": true
     },
     {
       "id": "tools-until-until-macbook",
@@ -23740,7 +23756,8 @@
       "width": 1920,
       "height": 1080,
       "year": 2025,
-      "featured": true
+      "featured": true,
+      "selected": true
     },
     {
       "id": "agent-core-comparison",
@@ -23790,7 +23807,8 @@
       "project": "aws",
       "width": 1920,
       "height": 1080,
-      "year": 2025
+      "year": 2025,
+      "selected": true
     },
     {
       "id": "model-distillation",
@@ -23943,7 +23961,8 @@
       "project": "aws",
       "width": 1920,
       "height": 1080,
-      "year": 2025
+      "year": 2025,
+      "selected": true
     },
     {
       "id": "neurosymbolic-ai-and-verification",
@@ -23968,7 +23987,8 @@
       "project": "aws",
       "width": 1920,
       "height": 1080,
-      "year": 2025
+      "year": 2025,
+      "selected": true
     },
     {
       "id": "ionq-product-family",
@@ -24103,7 +24123,8 @@
       "project": "oppo-MWC-Barcelona",
       "width": 1920,
       "height": 1080,
-      "year": 2022
+      "year": 2022,
+      "selected": true
     },
     {
       "id": "market-share",
@@ -24461,7 +24482,8 @@
       "project": "verizon-5G-home-vui",
       "width": 1920,
       "height": 1080,
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "5g-home-overview",
@@ -24760,7 +24782,8 @@
       "project": "verizon-chicago",
       "width": 1920,
       "height": 1080,
-      "year": 2019
+      "year": 2019,
+      "selected": true
     },
     {
       "id": "chicago-entrance-screens-2",
@@ -24785,6 +24808,33 @@
       "height": 1080,
       "year": 2019,
       "hidden_from_feed": true
+    },
+    {
+      "id": "not-too-close",
+      "type": "video",
+      "video": "https://player.vimeo.com/video/1122071930?autoplay=1&muted=1&loop=1&playsinline=1",
+      "video_mode": "ui",
+      "title": "Not Too Close",
+      "tags": [
+        "video",
+        "moving-image",
+        "real-time",
+        "3d",
+        "study"
+      ],
+      "project_tags": [
+        "personal",
+        "personal"
+      ],
+      "medium": "moving-image",
+      "project": "NotTooClose",
+      "width": 1920,
+      "height": 3413,
+      "year": 2025,
+      "personal": true,
+      "pinned": true,
+      "selected": true,
+      "description": "너무 가까이 말고"
     },
     {
       "id": "a-pixel-monologue",
@@ -24886,6 +24936,7 @@
       "height": 1280,
       "year": 2026,
       "personal": true,
+      "selected": true,
       "description": "An experiment in real-time particle-based smoke simulation and gesture based camera control. "
     },
     {
@@ -24915,6 +24966,7 @@
       "height": 1280,
       "year": 2026,
       "personal": true,
+      "selected": true,
       "description": "*Not just yet, * an experiment in gesture based distortion of letter forms. "
     },
     {
@@ -24939,33 +24991,7 @@
       "height": 1080,
       "year": 2015,
       "personal": true,
-      "description": "The pixel speaks."
-    },
-    {
-      "id": "not-too-close",
-      "type": "video",
-      "video": "https://player.vimeo.com/video/1122071930?autoplay=1&muted=1&loop=1&playsinline=1",
-      "video_mode": "ui",
-      "title": "Not Too Close",
-      "tags": [
-        "video",
-        "moving-image",
-        "real-time",
-        "3d",
-        "study"
-      ],
-      "project_tags": [
-        "personal",
-        "personal"
-      ],
-      "medium": "moving-image",
-      "project": "NotTooClose",
-      "width": 1920,
-      "height": 3413,
-      "year": 2015,
-      "personal": true,
-      "pinned": true,
-      "description": "너무 가까이 말고"
+      "selected": true
     },
     {
       "id": "smoke-test-1",
@@ -24991,7 +25017,8 @@
       "width": 1920,
       "height": 1920,
       "year": 2025,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "smoke-test-2",
@@ -25043,7 +25070,8 @@
       "width": 1920,
       "height": 3413,
       "year": 2025,
-      "personal": true
+      "personal": true,
+      "selected": true
     },
     {
       "id": "smoke-test-4",

@@ -16,7 +16,8 @@ characteristic:
   - print
   - stationery
 personal: true
-description: A series of explorations in form and interaction.
+description: >-
+  Studies in Unreal Engine and TouchDesigner, 2026–. Handwritten letterforms that bend with a hand gesture; smoke a hand can steer. Earlier work always closed somewhere — a print, a recording, a loop. These stay open while someone stands in front of them.
 credits:
   - role: Design
     name: Marvin de Jong
@@ -33,6 +34,7 @@ videos:
       - real-time
       - interactive
     description: "An experiment in real-time particle-based smoke simulation and gesture based camera control. "
+    selected: true
   - title: Handwritten letterforms and gesture-based distortion.
     video_mode: ui
     url: https://player.vimeo.com/video/1204275355
@@ -44,4 +46,5 @@ videos:
       - 3d
       - real-time
       - interactive
+    selected: true
 ---
