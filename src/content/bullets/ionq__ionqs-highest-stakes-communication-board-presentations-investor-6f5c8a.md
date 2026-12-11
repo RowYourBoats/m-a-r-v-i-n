@@ -5,19 +5,23 @@ date: May 2023 – May 2025
 id: 6f5c8a
 project: Making Quantum Legible
 role: Creative Director (Remote)
-tags:
-- board-presentations
-- investor-decks
+signals:
 - data-visualization
-- art-direction
-- ~creative-direction
+- technical-translation
+- creative-direction
+tags:
+- sales-decks
+- stage-and-keynote-design
+- data-visualization
+- ~art-direction
+- ~data-storytelling
 - ~senior-leadership-exposure
-- ~information-design
+- ~creative-leadership
 ---
 
 ## Small
 
-- Art directed IonQ's C-suite and board keynotes, translating quantum computing into business-facing visual narratives.
+- Developed diagram and data-visualization systems for quantum hardware, benchmarks and network architectures, used in investor, board and scientific presentations.
 
 ## Medium
 

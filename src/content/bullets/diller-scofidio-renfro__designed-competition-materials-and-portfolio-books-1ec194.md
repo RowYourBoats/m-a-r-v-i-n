@@ -4,18 +4,19 @@ company: Diller Scofidio + Renfro
 date: 2016 – 2017
 id: 1ec194
 role: Designer
+signals:
+- editorial-and-layout
 tags:
 - competition-materials
 - portfolio-books
-- architecture-commissions
+- ~design-execution
 - ~direct-collaboration
 - ~senior-leadership-exposure
-- ~design-execution
 ---
 
 ## Small
 
-- Designed competition materials and portfolio books for DS+R's international architecture commissions, working directly with Liz Diller.
+- Designed competition materials and portfolio books for DS+R's architecture commissions, working directly with Liz Diller.
 
 ## Medium
 

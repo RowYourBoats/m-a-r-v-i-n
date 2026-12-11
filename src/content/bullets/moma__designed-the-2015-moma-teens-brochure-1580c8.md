@@ -4,13 +4,16 @@ company: MoMA
 date: 2015 – 2016
 id: 1580c8
 role: Freelance Designer
+signals:
+- editorial-and-layout
+- typography
+- design-systems
 tags:
 - editorial-design
 - exhibition-graphics
-- workflow-standardization
-- ~cross-functional-collaboration
+- documentation-framework
 - ~design-execution
-- ~process-integration
+- ~information-design
 ---
 
 ## Small

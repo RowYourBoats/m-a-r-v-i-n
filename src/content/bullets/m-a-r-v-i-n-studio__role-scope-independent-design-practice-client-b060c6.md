@@ -1,20 +1,25 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
 id: b060c6
-role: Creative Director / Owner
+role: Principal
+signals:
+- typography
+- real-time-and-generative
+- experiential-and-spatial
 tags:
 - unreal-engine-5
 - touchdesigner
-- real-time-design
-- 3d-letterforms
-- conference-presentations
-- ~creative-direction
-- ~experimental-design
-- ~technical-prototyping
+- typographic-systems
+- exhibition-graphics
+- print-production
+- ~creative-leadership
+- ~end-to-end-delivery
+- ~art-direction
+- ~process-research
 ---
 
 ## Large
 
-**Role scope:** Independent design practice. Client work in print, motion, and digital. Exploring real-time distortion and manipulation of letterforms and pictorial space in Unreal Engine 5 and TouchDesigner, presented at TU Delft and represented in the Korean Society of Typography's Exhibition 19, *Gridshift*.
+Independent studio for identity, typography, editorial, motion and spatial work, for clients including Google, AWS (through Article Group), OPPO, DFFPM and Hagahi, alongside self-initiated work in real-time engines, print, objects and writing.

@@ -5,14 +5,19 @@ date: May 2017 – June 2019
 id: d91fb7
 project: Picnic — the Herman Miller Design System (brand pillar)
 role: Global Brand Designer
+signals:
+- design-systems
+- brand-at-scale
+- experiential-and-spatial
 tags:
+- braille-wayfinding
 - brand-guidelines
+- documentation-framework
 - workflow-standardization
-- product-branding
-- wayfinding
-- ~brand-strategy
-- ~process-integration
+- ~direct-collaboration
 - ~design-execution
+- ~design-systems
+- ~brand-strategy
 ---
 
 ## Small

@@ -11,4 +11,4 @@ tags:
 
 ## Large
 
-**Role scope:** Freelance designer in Pratt's in-house design team under Mats Hakansson.
+Freelance designer in Pratt's in-house design team under Mats Hakansson.

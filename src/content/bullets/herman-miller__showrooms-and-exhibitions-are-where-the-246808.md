@@ -5,12 +5,17 @@ date: May 2017 – June 2019
 id: '246808'
 project: Global Showrooms & Exhibitions
 role: Global Brand Designer
+signals:
+- experiential-and-spatial
 tags:
 - exhibition-graphics
-- editorial-design
+- print-production
+- material-specification
+- braille-wayfinding
+- documentation-framework
 - product-branding
-- brand-guidelines
-- ~cross-functional-collaboration
+- ~direct-collaboration
+- ~senior-leadership-exposure
 - ~design-execution
 ---
 

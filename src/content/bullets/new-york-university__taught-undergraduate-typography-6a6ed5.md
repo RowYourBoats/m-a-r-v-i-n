@@ -6,4 +6,4 @@ id: 6a6ed5
 role: Substitute Instructor, Typography
 ---
 
-Taught undergraduate typography.
+Undergraduate typography.

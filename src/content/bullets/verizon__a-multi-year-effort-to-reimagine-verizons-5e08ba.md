@@ -5,14 +5,21 @@ date: June 2019 – June 2022
 id: 5e08ba
 project: New Store Concepts & 5G Flagship
 role: Senior Designer → Associate Creative Director, 2D Retail and Experiential
+signals:
+- experiential-and-spatial
+- interface-and-product
+- motion-and-interaction
+- creative-direction
 tags:
-- art-direction
-- motion-graphics
-- board-presentations
-- ~creative-direction
-- ~cross-functional-collaboration
+- sales-decks
+- print-production
+- workflow-standardization
+- ~art-direction
+- ~creative-leadership
+- ~end-to-end-delivery
 - ~senior-leadership-exposure
-- ~external-talent-coordination
+- ~brand-strategy
+- ~direct-collaboration
 ---
 
 ## Small
@@ -38,4 +45,3 @@ Verizon Consumer's COO declined to fund the buildout. But the proposal's element
 
 The Chicago 5G flagship was Verizon's most tech-forward store to date, a ground-up build where every digital and spatial moment was conceived, designed, and produced in-house. A proposal Michael Dougherty (copy) and I wrote took the project wholly internal. We led 2D, motion, and experience design, and directed Zelig on sound, voice actors, and Sparks on physical interaction and fabrication.
 The scope: journey mapping, on-device UI, motion graphics, video, print panels, floor vinyl, environmental graphics, and the connecting narrative. The front of store ran as discrete "moments," each a 5G use case with its own interaction, content, and spatial logic. The back was deliberately narrative-less: slow-motion footage, no text, no call to action, an approach later adopted across the fleet.
-It drew 33K visitors in its opening week.

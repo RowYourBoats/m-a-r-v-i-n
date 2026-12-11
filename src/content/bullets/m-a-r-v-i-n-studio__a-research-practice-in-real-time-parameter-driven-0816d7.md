@@ -1,40 +1,39 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
+occurred: 2025 - Present
 id: 0816d7
-project: Real-Time Prototypes — Unreal Engine 5 + TouchDesigner
-role: Creative Director / Owner
+project: Real-Time Letterforms
+role: Principal
+signals:
+- real-time-and-generative
+- motion-and-interaction
+- typography
 tags:
 - unreal-engine-5
 - touchdesigner
-- media-pipe-hand-tracking
-- osc-protocols
-- midi-controllers
-- real-time-design
+- interactive-prototyping
 - parameter-driven-design
-- interactive-typography
-- 3d-letterforms
-- conference-presentations
-- ~design-research
-- ~creative-direction
-- ~technical-prototyping
-- ~experimental-design
+- typographic-systems
+- real-time-systems
+- ~process-research
+- ~design-systems
 ---
 
 ## Small
 
-- Prototyping real-time typographic installations in Unreal Engine 5 and TouchDesigner. Presented *Controlled Instability* at TU Delft (2026); exhibited in the Korean Society of Typography's *Gridshift* (Exhibition 19), Seoul (2025).
+- Handwritten letterforms in real-time engines, where music, gesture and position act on form, camera and light. Shown in *Gridshift*, Seoul (2025); presented at TU Delft's Vision & Depiction II (2026).
 
 ## Medium
 
-- Prototyping responsive installations in Unreal Engine 5 and TouchDesigner where typographic form reacts to human presence, gesture, and MIDI input. Formalized as *Controlled Instability*, presented at TU Delft's Vision & Depiction Conference (February 2026).
-- Exhibited in the Korean Society of Typography's Exhibition 19, *Gridshift*, Seoul (October 2025).
+- Handwritten letterforms, including Hangul, modeled in Blender and placed in Unreal Engine 5 and TouchDesigner, where music, gesture and position act on form, camera and light. Includes *Not Too Close* (2025), shown as a poster in the Korean Society of Typography's *Gridshift*, and *Not Just Yet* (2026).
+- Presented as *Controlled Instability* at TU Delft's Vision & Depiction II conference (February 2026). In development: installations in which several screens give different views into one shared space.
 
 ## Large
 
-A research practice in real-time, parameter-driven design: letterforms and pictorial space react to presence, gesture, and analog input. The toolkit spans Unreal Engine 5, TouchDesigner, MediaPipe hand tracking, OSC, and MIDI controllers. The premise is analog input as design material: a typographic system's parameters driven by physical interaction, not fixed values.
+Handwritten letterforms given volume, material and light in Blender, Unreal Engine 5 and TouchDesigner. A graphic composition becomes one view into a constructed space: moving the camera, or changing the light or material, changes how a form is read without changing the form itself. Inputs include music, MediaPipe hand tracking, OSC and MIDI controllers.
 
-Presented as *Controlled Instability: Graphic Design as Embodied Interaction in Real-Time Systems*, at TU Delft's Vision & Depiction Conference, February 2026. Instability as a design decision, not a failure mode.
+*Not Too Close* (2025) placed handwritten Hangul in a three-dimensional environment driven by music by Joyul; a still was shown as a poster in *Gridshift*, the Korean Society of Typography's 19th exhibition. Later developments were presented at TU Delft's Vision & Depiction II conference in February 2026.
 
-Current prototypes: handwritten 3D letterforms and a camera responding in real time to music by Joyul.
+Current prototypes stay active without an audience. A viewer can influence them through presence and movement, but the work keeps its own rhythm. Next: installations in which several screens give different views into one shared space.

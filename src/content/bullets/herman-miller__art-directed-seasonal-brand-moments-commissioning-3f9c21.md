@@ -5,15 +5,15 @@ date: May 2017 – June 2019
 id: 3f9c21
 project: Brand Moments
 role: Global Brand Designer
+signals:
+- creative-direction
 tags:
-- art-direction
 - seasonal-brand-moments
 - editorial-design
-- exhibition-graphics
-- creative-commissioning
+- exhibition-photography
+- ~art-direction
 - ~design-execution
-- ~creative-direction
-- ~external-talent-coordination
+- ~direct-collaboration
 ---
 
 ## Small

@@ -1,13 +1,16 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
+occurred: 2017
 id: 20b5b2
 project: Tillotson Design Associates — Announcement Card
-role: Creative Director / Owner
+role: Principal
+signals:
+- visual-craft
 tags:
-- manufacturing-processes
-- ~experimental-design
+- print-production
+- material-specification
 - ~design-execution
 ---
 

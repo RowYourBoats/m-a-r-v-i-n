@@ -4,15 +4,18 @@ company: Herman Miller
 date: May 2017 – June 2019
 id: d3882b
 role: Global Brand Designer
+signals:
+- brand-at-scale
+- experiential-and-spatial
 tags:
 - brand-guidelines
-- exhibition-graphics
-- product-branding
+- asset-management-standards
+- workflow-standardization
 - ~brand-strategy
 - ~design-execution
-- ~cross-functional-collaboration
+- ~design-systems
 ---
 
 ## Large
 
-**Role scope:** Global Brand Designer on the Global Brand Team under Emily C.M. Anderson, working across the Herman Miller Group portfolio, primarily Herman Miller and Geiger, with some group-level projects. The team was responsible for brand standards, exhibitions, and design documentation across all touchpoints: digital, print, and environments.
+Global Brand Designer on the Global Brand Team under Emily C.M. Anderson, across the Herman Miller Group, primarily Herman Miller and Geiger. The team set brand standards, exhibitions and design documentation for digital, print and environments.

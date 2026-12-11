@@ -1,17 +1,20 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
+occurred: 2025
 id: e76494
 project: AWS re:Invent 2025 Keynote — Swami Sivasubramanian
-role: Creative Director / Owner
+role: Principal
+signals:
+- data-visualization
+- technical-translation
 tags:
 - aws-reinvent
 - swami-sivasubramanian
-- keynote-presentation-design
+- stage-and-keynote-design
 - data-visualization
-- technical-diagrams
-- ~cross-functional-collaboration
+- ~data-storytelling
 - ~information-design
 - ~design-execution
 ---
@@ -22,8 +25,8 @@ tags:
 
 ## Medium
 
-- Contributed data visualizations, technical diagrams, and illustrative system diagrams to the AWS re:Invent keynote with Swami Sivasubramanian, through Article Group.
+- Contributed data visualizations, technical diagrams, and illustrative system diagrams to Swami Sivasubramanian's 2025 AWS re:Invent keynote, through Article Group.
 
 ## Large
 
-Through Article Group, contributed to the AWS re:Invent keynote for Swami Sivasubramanian. Worked across the full deck, concentrated on data visualization and technical diagrams: tech simplifications, flows, and abstract philosophies. Live audience over 10,000; 4.6M+ YouTube views.
+Through Article Group, contributed to Swami Sivasubramanian's 2025 AWS re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Worked across the full deck, concentrating on data visualization and technical diagrams: simplifications, flows and abstract ideas that had to read on a stage screen in the seconds a speaker gives them.

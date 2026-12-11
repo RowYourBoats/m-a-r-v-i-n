@@ -6,9 +6,9 @@ id: aa9ee6
 role: Freelance Designer
 tags:
 - ~design-execution
-- ~cross-functional-collaboration
+- ~direct-collaboration
 ---
 
 ## Large
 
-**Role scope:** Freelance designer within MoMA's in-house design studio under Ingrid Chou.
+Freelance designer in MoMA's in-house design studio under Ingrid Chou.

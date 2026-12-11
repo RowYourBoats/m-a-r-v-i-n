@@ -5,17 +5,24 @@ date: May 2023 – May 2025
 id: c4a96d
 project: Brand & Marketing Asset Design and Production
 role: Creative Director (Remote)
+signals:
+- design-systems
+- interface-and-product
+- experiential-and-spatial
+- brand-at-scale
 tags:
 - brand-guidelines
-- art-direction
-- employee-merchandise
-- product-branding
-- exhibition-graphics
-- workflow-standardization
-- ~creative-direction
-- ~external-talent-coordination
-- ~process-integration
+- print-production
+- event-signage
+- sales-decks
+- web-design
+- email-templates
+- merchandise
+- co-brand-lockups
+- ~art-direction
 - ~design-execution
+- ~design-systems
+- ~direct-collaboration
 ---
 
 ## Small

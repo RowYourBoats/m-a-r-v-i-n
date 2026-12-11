@@ -5,9 +5,11 @@ date: May 2023 – May 2025
 id: 60c686
 project: IonQ Merch
 role: Creative Director (Remote)
+signals:
+- visual-craft
 tags:
-- employee-merchandise
-- ~creative-direction
+- merchandise
+- ~art-direction
 - ~design-execution
 ---
 

@@ -1,17 +1,20 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
+occurred: 2024
 id: 57be08
 project: DFFPM — Architecture Studio Rebrand
-role: Creative Director / Owner
+role: Principal
+signals:
+- typography
+- visual-craft
 tags:
 - brand-guidelines
-- logo-design
-- brand-naming
 - ~brand-strategy
-- ~creative-direction
+- ~art-direction
 - ~design-execution
+- ~end-to-end-delivery
 ---
 
 ## Small
@@ -20,4 +23,4 @@ tags:
 
 ## Medium
 
-- A new architecture studio in Seoul was looking to improve their brand positioning. Rebranded the studio as DFFPM: proposed the new name, designed the logo, set typographic guidelines, and produced initial brand executions.
+- Renamed and rebranded Seoul architecture studio Differential Permanence as DFFPM: the name, the logo, typographic guidelines and the first applications.

@@ -4,10 +4,13 @@ company: Pratt Institute
 date: 2015 – 2016
 id: d83d35
 role: Freelance Designer
+signals:
+- visual-craft
+- design-systems
 tags:
-- editorial-design
 - exhibition-graphics
-- brand-guidelines
+- print-production
+- ~design-systems
 - ~design-execution
 ---
 

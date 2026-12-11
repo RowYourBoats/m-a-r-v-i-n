@@ -1,17 +1,20 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
+occurred: 2023
 id: 0fd19e
 project: OPPO Mobile World Congress 2023 — Keynote
-role: Creative Director / Owner
+role: Principal
+signals:
+- experiential-and-spatial
+- motion-and-interaction
 tags:
-- conference-presentations
-- keynote-presentation-design
-- motion-graphics
-- product-reveal-collateral
-- ~creative-direction
+- stage-and-keynote-design
+- ~creative-leadership
+- ~end-to-end-delivery
 - ~design-execution
+- ~senior-leadership-exposure
 ---
 
 ## Small

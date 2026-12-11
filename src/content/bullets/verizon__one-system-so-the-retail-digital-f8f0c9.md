@@ -5,12 +5,17 @@ date: June 2019 – June 2022
 id: f8f0c9
 project: Retail UI Systems — On-Device / Kiosk
 role: Senior Designer → Associate Creative Director, 2D Retail and Experiential
+signals:
+- design-systems
+- interface-and-product
 tags:
-- wayfinding
+- design-systems
 - workflow-standardization
+- parameter-driven-design
+- ~art-direction
 - ~design-execution
-- ~creative-direction
-- ~process-integration
+- ~end-to-end-delivery
+- ~information-design
 ---
 
 ## Small

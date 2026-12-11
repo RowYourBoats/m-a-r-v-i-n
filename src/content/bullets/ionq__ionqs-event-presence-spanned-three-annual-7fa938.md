@@ -5,15 +5,20 @@ date: May 2023 – May 2025
 id: 7fa938
 project: Events — SuperCompute 2023, Quantum Korea 2024 & 2025, Quantum World Congress
 role: Creative Director (Remote)
+signals:
+- experiential-and-spatial
+- creative-direction
 tags:
-- event-booth-design
-- keynote-stage-design
+- exhibition-graphics
+- event-signage
+- booth-design
+- stage-and-keynote-design
+- web-design
 - product-reveal-collateral
-- microsite-design
-- ~creative-direction
+- ~art-direction
 - ~design-execution
-- ~cross-functional-collaboration
-- ~brand-strategy
+- ~creative-leadership
+- ~end-to-end-delivery
 ---
 
 ## Small

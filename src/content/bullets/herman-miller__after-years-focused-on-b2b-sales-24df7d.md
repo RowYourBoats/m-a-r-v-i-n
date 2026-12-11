@@ -5,14 +5,15 @@ date: May 2017 – June 2019
 id: 24df7d
 project: Product Marking
 role: Global Brand Designer
+signals:
+- brand-at-scale
 tags:
 - brand-guidelines
 - product-branding
-- manufacturing-processes
-- ~design-research
+- manufacturing-integration
 - ~brand-strategy
-- ~process-integration
-- ~cross-functional-collaboration
+- ~design-systems
+- ~process-research
 ---
 
 ## Small

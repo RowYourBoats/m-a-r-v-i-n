@@ -1,20 +1,25 @@
 ---
 category: experience
-company: m-a-r-v-i-n studio
+company: m-a-r-v-i-n
 date: June 2015 – Present
+occurred: June 2015 – 2021
 id: e8b061
 project: Hagahi — Korean Fashion Brand (2015–2020)
-role: Creative Director / Owner
+role: Principal
+signals:
+- creative-direction
+- editorial-and-layout
+- interface-and-product
 tags:
-- art-direction
 - editorial-design
-- logo-design
-- brand-naming
-- microsite-design
+- print-production
 - product-branding
-- ~creative-direction
-- ~brand-strategy
+- web-design
+- merchandise
+- ~art-direction
 - ~direct-collaboration
+- ~brand-strategy
+- ~end-to-end-delivery
 ---
 
 ## Small

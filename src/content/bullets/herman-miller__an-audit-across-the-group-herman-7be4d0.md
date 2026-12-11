@@ -5,14 +5,17 @@ date: May 2017 – June 2019
 id: 7be4d0
 project: Cross-Brand Asset Framework
 role: Global Brand Designer
+signals:
+- brand-at-scale
 tags:
-- brand-audit
+- cross-brand-audit
 - asset-management-standards
 - workflow-standardization
+- brand-guidelines
 - photography-guidelines
-- ~design-research
-- ~process-integration
-- ~cross-functional-collaboration
+- ~design-systems
+- ~process-research
+- ~direct-collaboration
 ---
 
 ## Small
