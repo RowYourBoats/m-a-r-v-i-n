@@ -17,12 +17,16 @@
 //    separate groups, but the expanded chain seeds off the last pinned chip
 //    since they read as one row when expanded (and always on mobile).
 //
+// A chip can lower (or raise) its own threshold with an optional `min` in
+// filters.json, e.g. `tools`, which is a deliberate small set (three or four
+// cards) that /tools redirects to and so must always render.
+//
 // The match rule mirrors the client-side filter JS exactly: a card is a hit
 // when any of the chip's `matches` values appears in the card's data-tags.
 
 export const MIN_FILTER_COUNT = 5;
 
-export type FilterDef = { label: string; matches: string[] };
+export type FilterDef = { label: string; matches: string[]; min?: number };
 export type CountedFilter = FilterDef & { count: number };
 
 type ChipWithSet = CountedFilter & { set: Set<number> };
@@ -164,14 +168,14 @@ export function visibleFilters(
     return { ...f, count: s.size, set: s };
   };
   const keep = (defs: FilterDef[]) =>
-    defs.map(withSet).filter((f) => f.count >= min);
+    defs.map(withSet).filter((f) => f.count >= (f.min ?? min) && f.count > 0);
 
   const pinned = spreadByOverlap(keep(set.pinned), null);
   const expanded = spreadByOverlap(
     keep(set.expanded),
     pinned[pinned.length - 1] || null,
   );
-  const strip = ({ set: _set, ...chip }: ChipWithSet): CountedFilter => chip;
+  const strip = ({ set: _set, min: _min, ...chip }: ChipWithSet): CountedFilter => chip;
   return { pinned: pinned.map(strip), expanded: expanded.map(strip) };
 }
 

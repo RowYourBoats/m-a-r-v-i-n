@@ -5,10 +5,9 @@ import { SITE_LINKS } from "@/lib/site-links";
 interface Props {
   title?: string;
   // Optional override for the active nav item. `/projects/[slug]` uses this
-  // because a project's path can't tell you whether it's work, practice, or
-  // tools. `/resume` also uses it ("tools") — the résumé is reached from Tools,
-  // not its own nav tab.
-  section?: "marvin" | "work" | "practice" | "tools";
+  // because a project's path can't tell you whether it's work or practice.
+  // `/resume` also uses it ("marvin") — the résumé has no nav tab of its own.
+  section?: "marvin" | "work" | "practice";
 }
 
 const { title = "Marvin de Jong", section } = Astro.props;
@@ -18,7 +17,6 @@ const SECTION_BY_HREF: Record<string, string> = {
   "/": "marvin",
   "/work": "work",
   "/practice": "practice",
-  "/tools": "tools",
 };
 
 function isCurrent(href: string) {
@@ -68,7 +66,6 @@ function isCurrent(href: string) {
       <a href="/" aria-current={isCurrent("/") ? "page" : undefined}>Marvin</a>
       <a href="/work" aria-current={isCurrent("/work") ? "page" : undefined}>Work</a>
       <a href="/practice" aria-current={isCurrent("/practice") ? "page" : undefined}>Practice</a>
-      <a href="/tools" aria-current={isCurrent("/tools") ? "page" : undefined}>Tools</a>
       {/* Dev-only link to the internal wiki. The /wiki route 404s in production,
           so this link only renders under `astro dev` to avoid a dead nav item. */}
       {import.meta.env.DEV && (

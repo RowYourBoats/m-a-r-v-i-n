@@ -4,6 +4,7 @@ date: "2026"
 tags: [tool, interactive, web]
 excerpt: A simple task tracker, scratchpad, and project organizer organized by horizons instead of calendars.
 cover: "until-macbook.png"
+selected: true
 order:
   - until-macbook.png
   - until-mobile.png

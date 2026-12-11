@@ -27,6 +27,8 @@ The separation lets one button cover several values: `spatial` matches exhibitio
 
 The schema is a statement of intent; what renders is gated by real counts. At build time each page counts how many of its cards each chip would match (`src/lib/filter-counts.ts`, same match rule as the client JS) and skips chips under `MIN_FILTER_COUNT` (5). Practice counts both image items and essay cards. Dead chips — which would blank the grid when clicked — never render, and thin chips (e.g. `merch` on Work) reappear on their own once enough hidden work publishes. If fewer than 2 chips survive (and Selected isn't active), the whole filter bar is omitted. A `?tag=X` deep link to a hidden chip still filters via the synthetic-fallback path (both pages).
 
+A chip can override the threshold with an optional `min` in its filters.json entry. Practice's `tools` chip (`matches: ["tool"]`) sets `min: 1`: there are only three or four tools, and `/tools` redirects to `/practice?tag=tools`, so the chip must render for that link to land on a pressed button. A chip with zero matches never renders, whatever its `min`.
+
 ## Admin facet
 
 `/admin/images` (dev only) has a "site filters" select that mirrors this system: for each row it derives which public chip(s) the image would light up (flat union of format/characteristics/content/medium against the curated `matches`), shows live counts per chip in the option labels, and offers `no chip (n)` to surface images invisible to every public filter. Read-only reflection — the facet never edits `filters.json`.

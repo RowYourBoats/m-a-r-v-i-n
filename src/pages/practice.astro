@@ -15,9 +15,13 @@ const { Content: IntroContent } = await render(intro!);
 const { items } = manifest;
 const personalItems = items.filter((item: any) => item.personal && !item.staging && !item.hidden_from_feed);
 
-// Only show essays from practice/ projects on this page
+// Essays from practice/ and tools/. Tools used to have their own page; they
+// now live here, findable via the `tools` chip (matches the `tool` tag every
+// tool essay carries) and the /tools redirect to /practice?tag=tools. The
+// folders stay under public/images/tools/ because the catalogue and Blob URLs
+// are keyed to those paths.
 const allWriting = await getCollection("writing");
-const writingEntries = allWriting.filter((e) => e.id.startsWith("practice/"));
+const writingEntries = allWriting.filter((e) => e.id.startsWith("practice/") || e.id.startsWith("tools/"));
 
 // Each essay's companion images are manifest items flagged `essay_of` (built by
 // build-manifest for any image sharing the essay's folder). They're hidden from

@@ -40,10 +40,10 @@ const project = projects[slug!];
 if (projectFull?.snapshot_only || (!docEntry && !project)) return Astro.redirect("/work");
 
 // manifest.projects drops `image_folders`, so the tier (work / practice /
-// tools / teaching) comes from projects.json. Each tier lights up its own nav
-// item; everything else belongs to /work.
+// tools / teaching) comes from projects.json. Practice and tools (folded into
+// Practice) light up Practice; everything else belongs to /work.
 const tier = projectFull?.image_folders?.[0]?.split("/")[0] ?? "work";
-const navSection = tier === "practice" ? "practice" : tier === "tools" ? "tools" : "work";
+const navSection = tier === "practice" || tier === "tools" ? "practice" : "work";
 
 const pageTitle = `${docEntry ? projectFull.name : project.title} — Marvin de Jong`;
 

@@ -152,6 +152,13 @@
           "publication-design",
           "essay"
         ]
+      },
+      {
+        "label": "tools",
+        "matches": [
+          "tool"
+        ],
+        "min": 1
       }
     ],
     "expanded": [

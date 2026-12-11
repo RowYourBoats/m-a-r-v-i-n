@@ -2,7 +2,7 @@
 title: Essays & tools
 section: Content
 order: 4
-summary: The writing collection, essay folders, tools tier, layout:doc pages.
+summary: The writing collection, essay folders, tools (folded into Practice), layout:doc pages.
 ---
 
 ## Essays (the `writing` collection)
@@ -48,9 +48,15 @@ Essays appear on Practice as oversized title cards (title + cover image). Clicki
 
 Inline images by bare filename — `![cap](file.png)` — are resolved to Blob URLs (with width/height + lazy loading) at render time by `remark-essay-images.mjs`. An inline-referenced image is pulled out of the side rail so it isn't duplicated. The plugin is in the global markdown config, so it runs for both essays and `layout: doc` project bodies (the filename resolves against each document's own folder).
 
-## Tools tier
+## Tools (part of Practice)
 
-`/tools` is its own tier. Tools are authored as essay-style `writing` entries under `public/images/tools/` (same treatment as Practice essays — title-first card, optional cover, a `/writing` page, an outbound link). A tool project not yet migrated to an essay still renders from the project pipeline at `/projects/<slug>`. Intro copy comes from `src/content/pages/tools.md`. The `/tools` page de-duplicates: a folder migrated to an essay is excluded from the legacy-project list.
+Tools no longer have their own page or nav item; they render on `/practice` alongside the other essays. They're authored as essay-style `writing` entries under `public/images/tools/` (title-first card, optional cover, a `/writing/tools/<…>` page, an outbound link). All current tools (Kept, Until, Public Browsing) are essays; there are no legacy tool project records left.
+
+- **Folders stay put.** `public/images/tools/` isn't moved under `practice/`: the image catalogue and Blob URLs are keyed to the `tools/…` paths, and moving them would mean a re-upload and path reconcile for no visible change. `/practice` accepts essay ids starting `practice/` or `tools/`.
+- **Tag every tool `tool`.** Practice's `tools` chip matches the `tool` tag (with a per-chip `min: 1`, see [Filters](/wiki/filters)), so a tool essay without it won't show under the chip.
+- **`/tools` is a 301** to `/practice?tag=tools` (`src/pages/tools.astro`). The old Tools intro (`src/content/pages/tools.md`) was retired.
+- **Selected and dates.** `selected: true` puts a tool in Practice's Selected cut like any essay. Cards sort by `date`; a year-only date like `"2026"` sorts as 1 January, so it lands below anything dated later that year.
+- **Nav.** A `layout: doc` project under `tools/` lights up Practice (`/projects/[slug]` maps the tools tier to the Practice nav item).
 
 ## Markdown-authored project pages (`layout: doc`)
 
@@ -61,4 +67,4 @@ A project can render its detail page as the markdown body of its own `_project.m
 - Inline images and diagrams work the same as in essays: `remark-essay-images.mjs` resolves bare filenames to Blob URLs and `remark-diagram.mjs` mounts ` ```diagram ` fences, both from the global markdown config. See [Diagrams](/wiki/diagrams).
 - Code fences render as plain `<pre><code>` (no Shiki) so they stay in the minimal one-font palette, reskinned by `.projectdoc` CSS.
 
-Used by the tools tier (e.g. `tools/jullie-app`).
+Originally built for tool write-ups (e.g. `tools/jullie-app`); the current tools are essays instead.

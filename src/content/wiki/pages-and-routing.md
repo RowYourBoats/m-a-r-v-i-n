@@ -13,8 +13,8 @@ Output mode is `server` (SSR via the Vercel adapter). Pages are on-demand unless
 |---|---|
 | `/` (Marvin) | Editorial home — bio prose + `sections` from `src/content/pages/marvin.md`. See [Editorial home & filmstrip](/wiki/editorial-home-and-filmstrip). |
 | `/work` | Full work archive: non-personal items, masonry grid, curated tag filters, newest first. |
-| `/practice` | Personal images + essays, curated filters. |
-| `/tools` | Tools tier — essay write-ups + legacy tool projects. See [Essays & tools](/wiki/essays-and-tools). |
+| `/practice` | Personal images + essays (including tools), curated filters. |
+| `/tools` | 301 redirect to `/practice?tag=tools`. Tools were folded into Practice; see [Essays & tools](/wiki/essays-and-tools). |
 | `/resume` | Intro + CV table (5 columns, size slider on Projects). See [CV bullets](/wiki/cv-bullets). |
 | `/projects/[slug]` | Per project from the manifest — media grid, or a `layout: doc` markdown page. |
 | `/diagrams/[slug]` | Animated SVG diagram pages. See [Diagrams](/wiki/diagrams). |
@@ -23,13 +23,12 @@ Output mode is `server` (SSR via the Vercel adapter). Pages are on-demand unless
 | `/wiki`, `/wiki/[slug]` | This wiki (dev-only, 404 in prod). |
 | `/api/items`, `/api/auth` | JSON endpoints (see below + [Auth & gating](/wiki/auth-and-gating)). |
 
-Nav order: Marvin · Work · Practice · Tools (Wiki appears only in dev). Résumé is linked from the footer. `/projects/[slug]` and `/resume` pass a `section` prop to `Base.astro` to light up the right nav item (the path alone can't tell which tier).
+Nav order: Marvin · Work · Practice (Wiki appears only in dev). Résumé is linked from the footer. `/projects/[slug]` and `/resume` pass a `section` prop to `Base.astro` to light up the right nav item (the path alone can't tell which tier). `/resume` lights up Marvin; a project under `tools/` lights up Practice.
 
 ## Per-page data & sorting
 
 - `/work` — manifest items with `personal: false` and not `hidden_from_feed`; sorted year desc, then by project (so a project's videos sit adjacent to its images). Snapshot-only / unrouted cards render as `<div>`, not a dead `<a>`.
-- `/practice` — essays from the `writing` collection (`id` starts `practice/`) merged with personal manifest items; reverse-chronological by real date, falling back to year, then 0.
-- `/tools` — essays (`id` starts `tools/`) plus legacy tool projects, excluding folders already migrated to essays; reverse-chronological by year then title.
+- `/practice` — essays from the `writing` collection (`id` starts `practice/` or `tools/`) merged with personal manifest items; reverse-chronological by real date, falling back to year, then 0. Pinned cards float to the top.
 - `/projects/[slug]` — `layout: doc` body if present, else an ordered media grid (`orderItems()`). Project-page videos strip `background=1` to expose Vimeo chrome. Shows a couple of related items sharing the project's main tag.
 
 ## Filters & deep links
