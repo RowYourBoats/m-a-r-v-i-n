@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Mirror resume bullets from the Jullie-Resume gdrive editing source into the
+// Mirror resume bullets from the Kept (formerly Jullie-Resume) gdrive editing source into the
 // repo's content collection (src/content/bullets). gdrive is the source of
 // truth; this copies real files in so the site builds anywhere (Vercel, Mac,
 // Windows) without depending on a junction/symlink.
@@ -15,7 +15,7 @@
 // Source resolution (first match wins):
 //   --src=<path>           CLI flag
 //   $BULLETS_SRC           environment variable
-//   default                G:\My Drive\Claude Coding\Jullie-Resume-data\input\bullets  (Windows)
+//   default                G:\My Drive\Claude Coding\Kept-Data\input\bullets  (Windows)
 //                          ~/Google Drive/.../input/bullets is the Mac equivalent — pass --src there.
 
 import fs from "node:fs";
@@ -29,7 +29,7 @@ const dest = path.join(root, "src", "content", "bullets");
 const args = process.argv.slice(2);
 const apply = args.includes("--apply");
 const srcFlag = args.find((a) => a.startsWith("--src="))?.slice("--src=".length);
-const DEFAULT_SRC = "G:\\My Drive\\Claude Coding\\Jullie-Resume-data\\input\\bullets";
+const DEFAULT_SRC = "G:\\My Drive\\Claude Coding\\Kept-Data\\input\\bullets";
 const src = srcFlag || process.env.BULLETS_SRC || DEFAULT_SRC;
 
 if (!fs.existsSync(src)) {

@@ -44,7 +44,7 @@ npm run sync-bullets            # dry-run — prints the plan
 npm run sync-bullets -- --apply # mirror into src/content/bullets
 ```
 
-Mirror semantics: adds new bullets, overwrites changed ones, deletes repo bullets no longer in the source (so renames propagate). Source resolves from `--src=<path>`, then `$BULLETS_SRC`, then the default `G:\My Drive\Claude Coding\Jullie-Resume-data\input\bullets` (Windows). On Mac, pass `--src`. No junction or symlink needed.
+Mirror semantics: adds new bullets, overwrites changed ones, deletes repo bullets no longer in the source (so renames propagate). Source resolves from `--src=<path>`, then `$BULLETS_SRC`, then the default `G:\My Drive\Claude Coding\Kept-Data\input\bullets` (Windows). On Mac, pass `--src`. No junction or symlink needed.
 
 ## `/resume` rendering
 

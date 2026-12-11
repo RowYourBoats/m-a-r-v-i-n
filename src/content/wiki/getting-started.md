@@ -21,7 +21,7 @@ Create a root `.env`. Values below are placeholders — use the real ones from t
 SITE_PASSWORD="your-shared-password"
 BLOB_READ_WRITE_TOKEN="vercel_blob_rw_..."
 # optional — only for syncing CV bullets on a non-default machine:
-BULLETS_SRC="/path/to/Jullie-Resume-data/input/bullets"
+BULLETS_SRC="/path/to/Kept-Data/input/bullets"
 ```
 
 | Var | Used by | Effect when unset |
