@@ -27,16 +27,17 @@ tags:
 
 ## Small
 
-- IonQ's sole designer, producing the company's full brand output across events, web, decks, social, print, partner lockups, and merchandise, while extending the brand system to keep pace.
+- Produced IonQ’s brand applications across events, web, presentations, social, print, partner identities and merchandise as its sole in-house designer.
+
 
 ## Medium
 
-- IonQ's sole designer, producing the company's full brand output across every surface: event banners and signage, social, sales and webinar decks, partner and co-brand lockups, international one-pagers and business cards (Japan, Korea), email templates, certificates, merchandise, print panels, and an ongoing run of web pages (Forte, Technology, homepage, event and webinar pages).
+- Produced event signage, social graphics, sales and webinar presentations, partner lockups, international collateral, email templates, certificates, merchandise and web pages, including Forte, Technology and the homepage.
+- Directed illustration, retouched product and editorial imagery, and extended guidelines and templates as new applications emerged.
 
-- Directed illustrators on new editorial and technology assets, ran heavy product and editorial image retouching, and continually extended the brand guidelines, logo modules, backdrops, and templates, so each round of production moved faster.
 
 ## Large
 
-As IonQ's only brand creative, the day-to-day was the entire brand output of a public quantum company, made by one person. Work arrived across every surface at once: event banners and signage, social posts, sales and webinar decks, partner and co-brand logo lockups, one-pagers and business cards for international markets (Japan, Korea), email templates, certificates, merchandise, print panels, and a steady run of web pages (the Forte and Technology pages, the homepage, webinar and event pages, mobile-responsive builds). Each touchpoint building the brand and expanding toolkits while the company moved fast.
+As IonQ’s sole in-house designer, I produced material across event signage, social media, sales and webinar presentations, partner identities, collateral for Japan and Korea, email templates, certificates, merchandise and print. Web work included the Forte and Technology pages, the homepage and responsive event and webinar pages.
 
-Heavy image work ran throughout, retouching product and team imagery and setting editorial image direction. Illustrators were directed on new assets. And the brand guidelines kept getting extended as new needs appeared, with logo modules, backdrops, templates, and guideline updates feeding back into the system so the next round moved faster. Underneath sat the operational glue, file handoffs, print and business-card processes, vendor coordination, that keeps a one-person function shippable at a public company's volume.
+I directed illustrators, retouched product and team imagery and established editorial image direction. New applications prompted additions to the guidelines, logo modules, backdrops and templates. The work also involved coordinating vendors, file handoffs and print production.

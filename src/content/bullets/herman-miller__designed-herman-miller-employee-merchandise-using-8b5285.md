@@ -15,4 +15,4 @@ tags:
 
 ## Small
 
-- Designed employee merchandise (sweaters, hats, water bottles) robust enough for a manufacturing workforce, using color-on-color prints and premium vendors.
+- Designed employee merchandise for Herman Miller’s manufacturing workforce, including sweaters, hats and water bottles, using color-on-color printing.

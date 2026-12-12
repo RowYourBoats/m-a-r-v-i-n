@@ -24,24 +24,24 @@ tags:
 
 ## Small
 
-- A set of efforts to reimagine Verizon retail: the built Chicago 5G flagship and speculative store-format proposals (Discovery, Store of the Future).
+- Developed speculative retail formats and the Chicago 5G flagship, combining spatial concepts, graphic design and digital experiences.
+
 
 ## Medium
 
-- Verizon Retail 3.0, the art direction, service design, and digital product experience (Digital 3.0) for an open-brief reimagining of Verizon retail, alongside Pentagram (Daniel Weil, architecture): a complete walkthrough of the store's digital experience, merchandising strategy, and art direction built out to VR, from brief to C-suite proposal.
-- Verizon Retail 3.0 experience principles and interface patterns were adopted across the fleet and drove the consolidation of digital vendors.
-- The Chicago 5G flagship, Verizon's most tech-forward store, taken ground-up and wholly internal: journey mapping, on-device UI, motion graphics, environmental graphics, and the spatial narrative. Narrative with copywriter Michael Dougherty, music and sound design with Zelig and physical/digital infrastructure with Sparks.
+- Co-led art direction and digital experience design for Verizon Retail 3.0, alongside Daniel Weil at Pentagram on architecture. Developed a walkthrough of the proposed store, its merchandising and digital interfaces in VR for executive review.
+- Service design and interface principles from the proposal were adopted across the retail fleet, alongside consolidation of digital vendors.
+- Led graphic, motion and experience design for the Chicago 5G flagship, with Michael Dougherty on narrative, Zelig on sound and Sparks on physical interaction and fabrication.
+
 
 ## Large
 
-A multi-year effort to reimagine Verizon's retail, from speculative store formats to a built flagship, each step building the credibility for the next.
+Over several years, our team developed proposals for new Verizon retail formats as well as the built Chicago 5G flagship.
 
-Discovery proposed a new retail format, a store built on a different relationship between customer, product, and space than Verizon's existing retail. It didn't land, but it established the team's credibility at the format level and made the Store of the Future proposal possible a year later.
+Discovery proposed a different relationship between customer, product and space. Although the proposal was not realized, it established the team’s credibility in developing retail formats and made the subsequent Store of the Future proposal possible.
 
-Verizon CMO Diego Scotti wanted to reimagine retail; the brief was open: the best shopping experience. He brought in Daniel Weil at Pentagram for architecture. Our team, co-led with CD Jacqueline DiMaria Kaye under SCD Derek Love, owned the art direction and digital product experience, Digital 3.0.
-The work defined how a Verizon store should feel, from spatial flow to interface moments across every screen and touchpoint, built into image-heavy decks and tight text pages for C-level review, each round condensing up the chain. The final pitch proposed a test store to validate the concept.
+For Verizon Retail 3.0, CMO Diego Scotti set an open brief to reconsider the shopping experience and engaged Daniel Weil at Pentagram for architecture. Jacqueline DiMaria Kaye and I co-led art direction and digital product experience under Derek Love. We developed spatial sequences, merchandising and interfaces across the store, presenting the work through visual narratives and concise documents for executive review. The final proposal called for a test store.
 
-Verizon Consumer's COO declined to fund the buildout. But the proposal's elements, service design patterns, interface principles, and consolidating digital vendors so the retail digital layer could evolve coherently, were adopted across the fleet. Leadership turned over soon after and the approach was reshuffled.
+The buildout was not funded. Elements of the proposal, including service design patterns, interface principles and consolidation of digital vendors, were adopted across the fleet. The approach changed following a leadership transition.
 
-The Chicago 5G flagship was Verizon's most tech-forward store to date, a ground-up build where every digital and spatial moment was conceived, designed, and produced in-house. A proposal Michael Dougherty (copy) and I wrote took the project wholly internal. We led 2D, motion, and experience design, and directed Zelig on sound, voice actors, and Sparks on physical interaction and fabrication.
-The scope: journey mapping, on-device UI, motion graphics, video, print panels, floor vinyl, environmental graphics, and the connecting narrative. The front of store ran as discrete "moments," each a 5G use case with its own interaction, content, and spatial logic. The back was deliberately narrative-less: slow-motion footage, no text, no call to action, an approach later adopted across the fleet.
+For the Chicago 5G flagship, Michael Dougherty and I proposed developing the creative work in-house. We led graphic, motion and experience design, working with Zelig on sound and voice, and Sparks on interaction and fabrication. The front of the store consisted of distinct encounters with 5G, each with its own content and interaction. Towards the rear, the explanatory narrative gave way to slow-motion footage without text or a call to action. This quieter approach was subsequently adopted across the fleet.

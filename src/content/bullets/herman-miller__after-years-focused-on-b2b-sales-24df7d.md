@@ -18,14 +18,16 @@ tags:
 
 ## Small
 
-- Developed product marking guidelines for Herman Miller and Geiger rooted in material craft, tying each mark to its manufacturing process: embossed, engraved, or molded.
+- Developed product marking guidelines for Herman Miller and Geiger, relating embossed, engraved and molded marks to manufacturing processes.
+
 
 ## Medium
 
-- Researched product marking and branding processes through factory visits, vendor discussions, and study of legacy pieces like Ward Bennett's I-beam table and old Eames products, developing brand mark guidelines rooted in materiality: embossed, engraved, or molded.
+- Researched product marking through factory visits, vendor discussions and the study of earlier furniture, including Ward Bennett’s I-beam table and Eames designs. Developed guidelines relating the mark to the material and manufacturing process.
+
 
 ## Large
 
-After years focused on B2B sales, Herman Miller had drifted from its design legacy. Clients bought on the relationship, and product marking became overhead a publicly-traded company could cut, so contemporary pieces from Geiger and Herman Miller went into offices and buildings without a single mark. Sometimes just a single white PO sticker that would peel off over time. How a product identifies itself, where the maker meets the object, had stopped being a question.
+Many contemporary Herman Miller and Geiger products entered offices and buildings without a permanent identification of their maker. In some instances, the only identifying mark was a removable production label.
 
-Research ran through factory visits, interviews, and vendor scoping, centered on Geiger, the subsidiary making high-end executive furniture. The principle that came out of it: the mark belongs to how the object is made, not applied on top of it. The guideline tied each mark to its manufacturing process, embossed, engraved, or molded, so the right method met the right surface in the right place.
+I examined earlier furniture, visited factories and spoke with manufacturers and vendors, particularly at Geiger. The principle that emerged was that a mark could belong to the way an object was made rather than be applied afterwards. The guidelines related embossing, engraving and molding to particular materials, surfaces and manufacturing processes.

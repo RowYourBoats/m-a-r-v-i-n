@@ -22,4 +22,4 @@ tags:
 
 ## Large
 
-Independent studio for identity, typography, editorial, motion and spatial work, for clients including Google, AWS (through Article Group), OPPO, DFFPM and Hagahi, alongside self-initiated work in real-time engines, print, objects and writing.
+Independent practice encompassing identity, typography, editorial, motion and spatial work, with clients including Google, AWS (through Article Group), OPPO, DFFPM and Hagahi. Alongside commissioned work, I develop self-initiated projects in real-time engines, print, objects and writing.

@@ -24,8 +24,9 @@ tags:
 
 ## Small
 
-- Multi-year creative collaboration with Korean fashion designer Gahee Ha: identities, catalogues, photoshoots, and an unconventional e-commerce site.
+- Multi-year collaboration with Korean fashion designer Gahee Ha across identities, catalogues, photography and an online shop using messaging conventions.
+
 
 ## Medium
 
-- Sustained creative collaboration with Korean fashion designer Gahee Ha and her boutique Hagahi: art directed photoshoots, designed catalogues, created a sub-brand logo, proposed rebranding Hagahi to Gahi, designed a website using conversation bubbles and emoji as interface elements, and produced physical collateral including flags and tags.
+- Collaborated with Gahee Ha on the visual identity and presentation of Hagahi, including photography, catalogues, a sub-brand mark, flags and garment tags. Proposed the transition to Gahi and designed an online shop using conversation bubbles and emoji as interface elements.

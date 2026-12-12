@@ -22,4 +22,4 @@ tags:
 
 ## Medium
 
-- Local-first tools for personal data: *Kept*, a career archive of tagged Markdown files that can be projected into a résumé, an annual review or an academic CV; *Until*, a tracker for deadlines and open threads; and *m-a-r-v-i-n.com*, generated from the same kind of plain files. Built with AI-assisted programming; the files stay readable without the tools.
+- Developed *Kept*, a career archive of tagged Markdown files from which résumés, annual reviews and academic CVs can be generated; *Until*, a tracker for deadlines and open activities; and *m-a-r-v-i-n.com*, built from similar plain files. The tools were developed with AI-assisted programming, but the information remains readable independently of them.

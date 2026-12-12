@@ -25,14 +25,12 @@ tags:
 
 ## Medium
 
-- Made IonQ's technology legible to its highest-stakes audiences, art directing C-suite, board, and investor keynote presentations and translating quantum-computing terminology into business narratives, with product renders directed with a 3D designer.
+- Art directed executive, board and investor presentations, developing visual narratives around the practical significance of quantum computing. Directed product renders with a 3D designer.
+- Developed a visual language for #AQ benchmarks, roadmaps, error-correction overheads and network architectures across scientific, investor and partner communications.
 
-- Built the data-visualization language underneath: #AQ benchmarks, roadmaps, error-correction overheads, and network architectures, communicated clearly so the product story stayed legible across investor presentations, partner marketing, and scientific narratives.
 
 ## Large
 
-IonQ's highest-stakes communication (board presentations, investor decks, C-suite keynotes) meant translating quantum-computing terminology into business narratives. The technology resists explanation: abstract value propositions, unfamiliar metrics, a competitive landscape defined by benchmarks that don't map onto business outcomes. The operative question was why it matters for a business, not that you don't want to be left behind, which sells fear rather than value.
+The measures used to describe advances in quantum computing are often unfamiliar outside the field, and a benchmark does not necessarily convey the practical significance of a development. In executive, board and investor presentations, I worked to connect technical developments with their implications for businesses.
 
-Underneath the narratives ran a data-visualization language for technical content: #AQ benchmarks, roadmap timelines, error-correction overheads, quantum network architectures. Clear communication of the data, so the product story stayed legible across investor presentations, partner marketing, and scientific narratives.
-
-I art directed C-suite and board keynote presentations, including product renders directed with a 3D designer. The visual language carried the translation: making the abstract legible without dumbing it down, keeping the audience in understanding rather than intimidation.
+I developed a visual language for #AQ benchmarks, roadmaps, error-correction overheads and quantum network architectures, used across investor, partner and scientific communications. I also art directed executive presentations and worked with a 3D designer on product renders.

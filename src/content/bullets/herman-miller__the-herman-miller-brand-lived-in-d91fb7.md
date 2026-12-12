@@ -22,14 +22,16 @@ tags:
 
 ## Small
 
-- Picnic, Herman Miller's design-system kickoff: a feasibility study that shipped, consolidating 250+ pages of scattered brand guidance into a three-pillar system; owned the brand pillar.
+- Co-developed the brand component of Picnic, Herman Miller’s design system, consolidating more than 250 pages of existing guidelines.
+
 
 ## Medium
 
-- Picnic, the kickoff for a single Herman Miller design system across three pillars (front-end, product design, and brand). A feasibility study that shipped; Emily C.M. Anderson and I owned the brand pillar, consolidating 250+ pages of scattered guidance by finding overlaps and removing redundancies, including its accessibility and wayfinding documentation.
+- Co-led the brand component of Picnic with Emily C.M. Anderson, consolidating more than 250 pages of guidelines within a shared system for front-end development, product design and brand. The work included accessibility and wayfinding documentation.
+
 
 ## Large
 
-The Herman Miller brand lived in 250+ pages of guidelines scattered across PDFs accumulated over years without structure. Picnic was the kickoff for a single design system across three pillars: front-end, product design, and brand. A feasibility study that shipped: Emily C.M. Anderson and I owned the brand pillar, taking it from proposal to a working system, consolidating the scattered guidance and removing redundancies by finding the overlaps between guidelines.
+Herman Miller’s brand guidelines had accumulated across more than 250 pages of separate PDFs. Picnic began as a feasibility study for a shared design system spanning front-end development, product design and brand, and developed into a working system.
 
-The brand pillar also built accessibility and documentation frameworks for international teams: wayfinding with braille and glass safety decals, extending the system from screen to physical environment.
+Emily C.M. Anderson and I led the brand component, identifying overlaps, consolidating guidance and removing redundancies. The work extended to accessibility and environmental documentation for international teams, including braille wayfinding and glass safety decals.

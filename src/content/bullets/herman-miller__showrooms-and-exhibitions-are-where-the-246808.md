@@ -25,15 +25,16 @@ tags:
 
 ## Medium
 
-- Designed graphic and environmental elements for Herman Miller showrooms and exhibitions across the Park Avenue flagship, Salone del Mobile (Milan), and Tokyo, including merch, posters, and illustrated collateral for the Cosm chair launch *For You Everyone*.
-- Developed exhibition graphics for an Industrial Facility show using matte vinyl on glossy acrylic.
+- Designed graphics for Herman Miller showrooms and exhibitions in New York, Milan and Tokyo, including merchandise, posters and illustrated material for the Cosm chair launch, *For You Everyone*.
+- Developed graphics for an Industrial Facility exhibition using matte vinyl on glossy acrylic.
+
 
 ## Large
 
-Showrooms and exhibitions are where the brand meets the furniture at full scale, and materiality set the graphics apart from the expected. Under Emily C.M. Anderson, Senior Manager of Brand Design, with the 3D team, I handled the 2D and graphic expression across Park Avenue flagship exhibitions, Salone del Mobile in Milan, and the Tokyo showroom.
+Working under Emily C.M. Anderson and alongside the 3D team, I developed graphic and environmental work for Herman Miller’s Park Avenue flagship, Salone del Mobile in Milan and Tokyo showroom.
 
-For Milan's Salone del Mobile, two shows: All Together Now, the first time all Herman Miller subsidiaries shared one roof, and For You Everyone, the Cosm chair launch.
+In Milan, *All Together Now* brought the Group’s subsidiaries together under one roof for the first time; *For You Everyone* introduced the Cosm chair.
 
-For a small Industrial Facility show, timed to the launch of their Graphic Thought Facility–designed monograph, illustrations were cut from matte vinyl on glossy acrylic, the contrast giving the thick illustration lines a physical edge.
+For a smaller exhibition of Industrial Facility’s work, timed to the publication of their Graphic Thought Facility–designed monograph, illustrations were cut from matte vinyl on glossy acrylic. The contrast gave the thick illustration lines a physical edge.
 
-The work also covered accessibility: braille wayfinding and glass safety decals that fed the documentation framework.
+The work also included braille wayfinding and glass safety decals, which informed the wider documentation framework.

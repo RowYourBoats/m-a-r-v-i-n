@@ -21,15 +21,17 @@ tags:
 
 ## Small
 
-- Reframed an open brief for a boutique-scale Google retail space in a flagship location, setting its purpose, programming and customer journeys with Google's creative leadership.
+- Developed initial concepts for a boutique-scale Google retail space, considering its neighborhood, programming and customer journeys with Google’s creative leadership.
+
 
 ## Medium
 
-- Reframed an open brief for a boutique-scale retail space in a flagship location: its relationship to the surrounding neighborhood, its role in hosting events, and where technology belongs in the customer journey.
-- Led the initial concept work with Google's creative leadership: spatial concepts, journey maps, references, 3D renders and motion studies, handed on as the foundation for the wider team.
+- Reconsidered the brief for a boutique-scale Google retail space through its relationship to the neighborhood, its event programming and the place of technology in the customer journey.
+- Developed spatial concepts, journey maps, references, 3D renders and motion studies as a foundation for the wider team.
+
 
 ## Large
 
-Partnered with Google's creative leadership to rethink a proposed retail space in a flagship location. What began as a conventional retail brief became a broader strategy: the store's relationship to its neighborhood, its role in hosting events and experiences, and where technology belongs in the customer journey.
+Working with Google’s creative leadership, I reconsidered a proposed boutique-scale retail space in a flagship location. The initial exploration expanded from conventional retail to the store’s relationship with its neighborhood, its role in hosting events and experiences, and the place of technology in the customer journey.
 
-Led the initial strategic and creative exploration: spatial concepts, customer journey maps, visual references, 3D renders and motion studies in After Effects. Together they formed one narrative that set a new direction and gave the broader creative team a foundation to develop.
+I led initial concept development, using spatial proposals, journey maps, visual references, 3D renders and After Effects motion studies to communicate a direction for the wider team to develop.

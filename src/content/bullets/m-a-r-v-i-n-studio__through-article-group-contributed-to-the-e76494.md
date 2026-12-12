@@ -29,4 +29,4 @@ tags:
 
 ## Large
 
-Through Article Group, contributed to Swami Sivasubramanian's 2025 AWS re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Worked across the full deck, concentrating on data visualization and technical diagrams: simplifications, flows and abstract ideas that had to read on a stage screen in the seconds a speaker gives them.
+Through Article Group, contributed to Swami Sivasubramanian’s 2025 AWS re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. I worked across the presentation, concentrating on data visualization and technical diagrams. Processes, systems and abstract concepts had to be readable on a stage screen within the few seconds a speaker devoted to them.

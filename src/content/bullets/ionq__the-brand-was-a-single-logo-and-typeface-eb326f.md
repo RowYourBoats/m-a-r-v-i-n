@@ -23,16 +23,19 @@ tags:
 
 ## Small
 
-- Joined when the brand was a logo and a typeface; built its identity, guidelines and visual language as the decisions were needed, including a single orange to stand apart from IBM Quantum.
+- Developed IonQ’s visual identity from a logo-and-typeface reference into a system of guidelines and applications, documented incrementally through use.
+
 
 ## Medium
 
-- Built IonQ's brand from a single page showing the logo and typeface into a comprehensive brand toolkit with a clear idea: let the tech speak for itself. To turn the brand into a canvas, the moves were: lead with imagery, cut the palette to orange, simplify the typography, make the grid scalable.
+- Developed IonQ’s visual identity through four decisions: foreground imagery, reduce the palette to orange, simplify typography and establish a scalable grid.
+- Extended and documented the system through partner lockups, event graphics, product imaging, illustration and web design; introduced Figma templates for the marketing team.
 
-- Scope ranged from logo lockups and event wallpapers to product chip retouching, illustration style definitions, and onboarding the marketing team to Figma for self-serve output. Decisions were documented incrementally as design work demanded them.
 
 ## Large
 
-The brand was a single logo-and-typeface page: no usage guidelines, no color rationale, no type system, no photography standards, and a primary blue identical to IBM Quantum's, the category leader. I built the system in parallel with the work it governed, documenting each decision as the work demanded it, so the toolkit grew from use.
+When I joined IonQ, the visual identity consisted largely of a logo and typeface reference, without detailed guidance on color, typography or photography. Its primary blue was also used by IBM Quantum. I developed the visual system alongside the work it governed, documenting decisions as new applications demanded them.
 
-The principle was to let the technology speak for itself and have the brand function as a canvas for the technology story. Four moves carried it: strong images; one typeface at one weight; a single brand color (orange, the brand's original); and a scalable grid. That made the brand recognizable at events and on channels IonQ didn't own. From there it scaled to a wide surface: ID cards, partner, university, and city logo lockups, press-event wallpapers and background videos, office exterior paint, an illustration style systematized with an illustrator, product imaging including the retouch of IonQ's chip into a primary event asset, and, later, a minimal design system for the website.
+Four decisions established its character: foreground imagery, use one typeface at one weight, return to the brand’s original orange and establish a scalable grid. The intention was to give the technology and its representations greater prominence.
+
+The system developed through identity cards, partner and institutional lockups, event graphics and videos, office exterior paint, illustration and product imagery, including retouching IonQ’s chip for event use. It later extended to a minimal web design system.

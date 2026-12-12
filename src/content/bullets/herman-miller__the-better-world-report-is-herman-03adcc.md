@@ -20,14 +20,16 @@ tags:
 
 ## Small
 
-- Redesigned Herman Miller's Better World Report, restructuring sustainability data visualizations for narrative clarity.
+- Redesigned Herman Miller’s sustainability report, establishing consistent chart direction and adding context to changes in the data.
+
 
 ## Medium
 
-- Redesigned the data visualization of Herman Miller's Better World sustainability report: one rule for direction (up always means better), chart types matched to the claim each supports, and turning points annotated with why, not only when.
+- Redesigned data visualization for Herman Miller’s Better World Report: a consistent directional convention, chart types suited to each dataset and annotations explaining changes in the figures.
+
 
 ## Large
 
-The Better World Report is Herman Miller's annual sustainability publication. Sustainability data is hard to read: a line moving up or down isn't self-evidently good or bad, and the numbers were presented context-less. A drop might mean a contractor missing obligations or expansion into new markets; a rise might be a new production method. The numbers moved; the reason was invisible.
+In Herman Miller’s annual Better World Report, an upward or downward line did not necessarily indicate an improvement or decline. Changes in the data could reflect a contractor’s performance, expansion into a new market or a new production method, but the reasons were not apparent from the charts alone.
 
-The redesign worked in three layers. First, a consistent y-axis logic so visual direction held regardless of metric (up good, down bad). Second, the right visualization for each dataset. Third, narrative context so inflection points had explanations, not just coordinates. The report could then show why the numbers moved, not only that they did.
+The redesign established three principles: a consistent directional convention in which upward movement indicated improvement; chart types suited to the data being represented; and annotations explaining significant changes. The charts could communicate not only that a figure had changed, but why.

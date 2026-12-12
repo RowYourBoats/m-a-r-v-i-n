@@ -26,18 +26,19 @@ tags:
 
 ## Small
 
-Creative lead for 5G retail campaigns, adapting each across Verizon's fleet and every format and directing the photo, video, motion, and 3D production behind it.
+- Led creative development for 5G retail campaigns, adapting them across store formats and directing photography, video, motion and 3D production.
+
 
 ## Medium
 
-- Creative lead for 5G retail campaigns, adapting each into the fleet across every fixture and format (front-of-house and in-store frames in every size, banners, motion playlists on LG displays, a custom showcase app on flagship Android devices), print and digital, static and motion. Directed photographers, videographers, editors, motion designers, and 3D artists to make new assets, a design-led practice the team hadn't had, with the bigger ideas pitched as proposals and the craft, from photography and typography to print quality and fixture materiality.
+- Led creative development for 5G retail campaigns across print, displays and on-device experiences. Directed photographers, videographers, editors, motion designers and 3D artists to develop assets specifically for retail.
+- Proposed and developed a nationwide vinyl program, adapting window and fixture graphics to store formats, local markets and high-visibility locations.
 
-- Nationwide vinyl program, which started as a proposal and became a recurring campaign feature: window and fixture vinyl across the fleet, one-offs for high-traffic and high-visibility stores, sized variants for direct and indirect locations, messaging adapted by market.
 
 ## Large
 
-The day-to-day was translating 5G campaigns into the retail fleet, in step with the other channels running the same campaign. A key visual had to be built with different lenses for a one month OOH and a 6 month retail placement, same campaign different set of constraints. Each store was a mix of fixtures: front-of-house poster frames, in-store frames in square, landscape, portrait, and odd custom sizes, banners, LG displays running motion playlists, and flagship Android devices with a custom showcase app.
+A campaign image intended for a month of outdoor advertising has different requirements from one that may remain in a store for six months. At Verizon, the same campaign had to work across poster frames in many proportions, banners, display playlists and a custom showcase app on flagship Android devices.
 
-As the creative lead, much of the day-to-day was directing the making of new work, not just deploying what already existed: art directing photographers, videographers, editors, and motion designers, and briefing 3D artists for new product renders. Original, design-led production hadn't been a strong part of the team's workflow before; my background helped kick it off and raise the craft bar.
+As creative lead, I directed the production of new material for these environments, working with photographers, videographers, editors, motion designers and 3D artists. This introduced a more substantial role for original production within the team’s workflow.
 
-The bigger ideas started as proposals rather than prompts. Underneath all of it ran the craft: photography, typography, print quality, materiality of fixtures, troubleshooting new technologies, design user flows and customer experiences.
+Larger initiatives often began as proposals from the design team. The recurring work involved typography, photography, print quality, fixture materials and the design of interfaces and customer experiences.

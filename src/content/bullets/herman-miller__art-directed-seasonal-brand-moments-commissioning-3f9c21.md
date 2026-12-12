@@ -18,8 +18,9 @@ tags:
 
 ## Small
 
-Art directed Herman Miller's seasonal illustration and photography, commissioning illustrators and photographers (Edward Ubiera, Tanawat Sakdawisarak, Charlotte Trounce, Daniel Dorsa, Nicholas Calcott) for stylistic, of-the-moment expression.
+- Commissioned and art directed illustration and photography for Herman Miller’s seasonal communications, publications and exhibitions.
+
 
 ## Medium
 
-Art directed seasonal brand moments, commissioning illustrators and photographers across cards, editorial, and exhibitions: a holiday card by Edward Ubiera; photography of Ubiera by Daniel Dorsa for a workshop; a WHY magazine article illustrated by Tanawat Sakdawisarak; exhibition photography with Nicholas Calcott; illustrations by Charlotte Trounce. Stylistic, of-the-moment expression, not evergreen assets.
+- Commissioned and art directed illustration and photography, including a holiday card by Edward Ubiera, workshop photography by Daniel Dorsa, illustration for WHY magazine by Tanawat Sakdawisarak, exhibition photography by Nicholas Calcott and illustrations by Charlotte Trounce. These commissions allowed for expressions specific to an occasion rather than permanent brand assets.

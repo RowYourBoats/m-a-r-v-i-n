@@ -19,4 +19,4 @@ tags:
 
 ## Large
 
-5G campaign retail lead at 140, Verizon's in-house agency, one of three creative leads under Senior Creative Director Derek Love. Led a small team on 5G campaigns, new store concepts and retail innovation across Verizon's 6,800+ stores, from concept through executive review; final proposals were prototyped in a mock-up store at headquarters.
+One of three creative leads at 140, Verizon’s in-house agency, under Senior Creative Director Derek Love. Led a small team developing 5G campaigns, new store concepts and retail experiences for a fleet of more than 6,800 stores. Work progressed from concepts and executive reviews to prototypes in a mock-up store at headquarters.

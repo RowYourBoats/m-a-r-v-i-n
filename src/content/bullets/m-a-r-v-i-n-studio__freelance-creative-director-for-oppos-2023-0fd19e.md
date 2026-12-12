@@ -27,4 +27,4 @@ tags:
 
 ## Large
 
-Freelance Creative Director for OPPO's 2023 Mobile World Congress *Inspire to Believe* keynote in Barcelona. Designed every presentation moment and the motion graphics in Keynote and After Effects; some visuals drawn from existing product campaigns. The keynote covered the Find N2 Flip, connectivity and IoT, and R&D in chip technology, AR, and fast charging. Delivered by Billy Zhang, VP and President of Overseas Sales and Service.
+Freelance Creative Director for OPPO’s 2023 Mobile World Congress keynote, *Inspire to Believe*, in Barcelona. Designed the presentation and motion graphics in Keynote and After Effects, drawing on existing product campaign imagery where appropriate. The keynote, delivered by Billy Zhang, covered the Find N2 Flip, connectivity and IoT, and research in chip technology, AR and fast charging.

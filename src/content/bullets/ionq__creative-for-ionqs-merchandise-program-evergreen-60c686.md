@@ -15,4 +15,4 @@ tags:
 
 ## Small
 
-- Creative for IonQ's merchandise program (evergreen, event-specific, and one-off items including challenge coins).
+- Designed evergreen and event-specific merchandise for IonQ, including challenge coins.

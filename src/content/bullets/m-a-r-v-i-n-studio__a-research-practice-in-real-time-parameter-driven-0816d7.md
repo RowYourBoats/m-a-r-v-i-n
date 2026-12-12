@@ -32,8 +32,8 @@ tags:
 
 ## Large
 
-Handwritten letterforms given volume, material and light in Blender, Unreal Engine 5 and TouchDesigner. A graphic composition becomes one view into a constructed space: moving the camera, or changing the light or material, changes how a form is read without changing the form itself. Inputs include music, MediaPipe hand tracking, OSC and MIDI controllers.
+I give handwritten letterforms volume, material and spatial relationships using Blender, Unreal Engine 5 and TouchDesigner. A graphic composition becomes one view into a constructed space: changing the camera, light or material can alter how a form is perceived without changing its geometry. Inputs include music, MediaPipe hand tracking, OSC and MIDI controllers.
 
-*Not Too Close* (2025) placed handwritten Hangul in a three-dimensional environment driven by music by Joyul; a still was shown as a poster in *Gridshift*, the Korean Society of Typography's 19th exhibition. Later developments were presented at TU Delft's Vision & Depiction II conference in February 2026.
+*Not Too Close* (2025) placed handwritten Hangul in a three-dimensional environment responding to music by Joyul. A still was exhibited as a poster in *Gridshift*, the Korean Society of Typography’s 19th exhibition. Further developments were presented at Vision & Depiction II at TU Delft in February 2026.
 
-Current prototypes stay active without an audience. A viewer can influence them through presence and movement, but the work keeps its own rhythm. Next: installations in which several screens give different views into one shared space.
+Current prototypes remain active without an audience. A viewer can influence them through presence and movement, but the work has a rhythm of its own. Installations in development use several screens to present different views into a shared digital space.

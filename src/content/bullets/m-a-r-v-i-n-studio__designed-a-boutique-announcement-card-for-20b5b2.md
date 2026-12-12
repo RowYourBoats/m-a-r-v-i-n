@@ -16,4 +16,4 @@ tags:
 
 ## Small
 
-- Designed a boutique announcement card for lighting firm Tillotson Design Associates, using two types of foil printing to create a reflective dotted pattern that showed two fields interacting based on the angle of the card.
+- Designed an announcement card for lighting design firm Tillotson Design Associates. Two types of foil printing form a dotted pattern whose appearance changes with the angle of the card.

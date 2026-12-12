@@ -19,8 +19,9 @@ tags:
 
 ## Small
 
-- Rebranded architecture studio Differential Permanence as DFFPM: proposed the new name, designed the logo, set typographic guidelines, and produced initial brand executions.
+- Proposed the name DFFPM for Seoul architecture studio Differential Permanence and designed its logo, typographic guidelines and initial applications.
+
 
 ## Medium
 
-- Renamed and rebranded Seoul architecture studio Differential Permanence as DFFPM: the name, the logo, typographic guidelines and the first applications.
+- Proposed renaming Seoul architecture studio Differential Permanence as DFFPM, developing the logo, typographic guidelines and first applications.

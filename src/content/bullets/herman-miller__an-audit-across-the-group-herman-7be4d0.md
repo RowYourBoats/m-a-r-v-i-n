@@ -20,12 +20,16 @@ tags:
 
 ## Small
 
-- Standardized asset production and file organization across the Herman Miller Group so subsidiary and consumer-arm products could sit together coherently.
+- Developed shared asset-production and file-organization standards across Herman Miller Group brands.
+
 
 ## Medium
 
-- Audited what each Herman Miller Group brand produced and where standards diverged, then built a shared asset and file-organization framework, naming conventions, folder structures, and workflows, so different brands could sit together coherently without extra work. Defined product photography standards with Herman Miller photographer Mykah Stuk.
+- Audited production practices across Herman Miller Group brands and developed shared naming conventions, folder structures and workflows. Defined product photography standards with Herman Miller photographer Mykah Stuk.
+
 
 ## Large
 
-An audit across the Group (Herman Miller, Geiger, Nemschoff, DWR, and others) mapped what each brand produced, where processes diverged, and where they could consolidate without flattening what made each distinct. The output was a shared asset and file-organization standard, naming conventions, folder structures, and workflows, so products from different brands could sit together coherently without any one team doing extra work to keep up. The framework extended to product photography standards, defined with Herman Miller photographer Mykah Stuk.
+An audit across Herman Miller, Geiger, Nemschoff, DWR and other Group brands examined where production practices differed and where they could be shared without erasing individual brand characteristics.
+
+I developed common standards for assets, naming, folder structures and workflows, allowing products from different brands to be presented together. The work extended to product photography standards, developed with Herman Miller photographer Mykah Stuk.

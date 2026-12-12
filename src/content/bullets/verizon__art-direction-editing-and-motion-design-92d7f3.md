@@ -25,4 +25,4 @@ tags:
 
 ## Medium
 
-- Art direction, editing, and motion design for Verizon's in-store video and motion content: medium form content for campaign and experiential moments, OTT product spots for the in-store platform (Disney+, YouTube TV, Stadia) across years of changing offers, storyboarded, animated, and cleared through Verizon legal, plus the recurring video and asset needs of campaigns.
+- Art directed, edited and animated video for Verizon’s retail campaigns and experiential installations, including in-store spots for Disney+, YouTube TV and Stadia. Developed storyboards and motion assets for changing offers, working through Verizon’s legal review process.
