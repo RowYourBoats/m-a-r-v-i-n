@@ -57,6 +57,12 @@ const bullets = defineCollection({
     // order. Use it to surface "important" bullets in groups where dates tie
     // (e.g. all m-a-r-v-i-n bullets share `June 2015 – Present`).
     order: z.number().optional(),
+    // Eligibility, authored in Kept: which presentations a record MAY appear
+    // in. Not selection — a project page still picks its bullets explicitly.
+    // `[]` = archive-only (in the collection, shown nowhere). Absent = legacy
+    // record, treated as eligible everywhere. Strict enum so a typo in Kept
+    // fails the build instead of silently hiding a bullet.
+    views: z.array(z.enum(["resume", "cv", "project"])).optional(),
   }),
 });
 

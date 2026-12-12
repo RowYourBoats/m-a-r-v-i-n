@@ -3,7 +3,16 @@ import Base from "@/layouts/Base.astro";
 import { getCollection, getEntry, render } from "astro:content";
 import { formatInline } from "@/lib/format-inline";
 
-const raw = await getCollection("bullets", ({ id }) => !id.startsWith("_template"));
+// The table serves both the résumé and the CV, so a bullet shows if it is
+// eligible for either. Project-only and archive-only (`views: []`) records
+// stay out; records with no `views` field at all are treated as eligible.
+const TABLE_VIEWS = ["resume", "cv"] as const;
+const raw = await getCollection(
+  "bullets",
+  ({ id, data }) =>
+    !id.startsWith("_template") &&
+    (!data.views || data.views.some((v) => (TABLE_VIEWS as readonly string[]).includes(v))),
+);
 const intro = await getEntry("pages", "resume");
 const { Content: IntroContent } = await render(intro!);
 
