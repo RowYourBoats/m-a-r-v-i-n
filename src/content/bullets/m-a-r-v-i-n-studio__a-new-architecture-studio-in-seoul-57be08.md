@@ -15,6 +15,10 @@ tags:
 - ~art-direction
 - ~design-execution
 - ~end-to-end-delivery
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

@@ -13,6 +13,10 @@ tags:
 - ~design-execution
 - ~direct-collaboration
 - ~end-to-end-delivery
+views:
+- resume
+- cv
+- project
 ---
 
 ## Large

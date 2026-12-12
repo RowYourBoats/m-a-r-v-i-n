@@ -23,6 +23,9 @@ tags:
 - ~design-execution
 - ~design-systems
 - ~direct-collaboration
+views:
+- resume
+- project
 ---
 
 ## Small

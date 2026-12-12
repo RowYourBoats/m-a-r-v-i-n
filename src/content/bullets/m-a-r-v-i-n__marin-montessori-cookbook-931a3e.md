@@ -10,6 +10,10 @@ tags:
 - publication-design
 - print-production
 - ~design-execution
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

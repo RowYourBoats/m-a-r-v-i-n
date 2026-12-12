@@ -20,6 +20,10 @@ tags:
 - ~senior-leadership-exposure
 - ~brand-strategy
 - ~direct-collaboration
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

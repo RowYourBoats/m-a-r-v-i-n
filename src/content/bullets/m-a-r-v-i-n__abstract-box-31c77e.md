@@ -10,6 +10,8 @@ tags:
 - objects
 - computational-systems
 - ~process-research
+views:
+- project
 ---
 
 ## Small

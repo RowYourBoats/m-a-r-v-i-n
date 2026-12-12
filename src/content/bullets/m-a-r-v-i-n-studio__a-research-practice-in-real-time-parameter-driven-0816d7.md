@@ -19,6 +19,10 @@ tags:
 - real-time-systems
 - ~process-research
 - ~design-systems
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

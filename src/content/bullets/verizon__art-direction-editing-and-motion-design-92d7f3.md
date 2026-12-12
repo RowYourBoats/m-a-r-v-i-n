@@ -17,6 +17,9 @@ tags:
 - ~art-direction
 - ~design-execution
 - ~end-to-end-delivery
+views:
+- resume
+- project
 ---
 
 ## Small

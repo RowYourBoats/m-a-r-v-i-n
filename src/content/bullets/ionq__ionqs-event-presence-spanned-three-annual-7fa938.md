@@ -19,6 +19,9 @@ tags:
 - ~design-execution
 - ~creative-leadership
 - ~end-to-end-delivery
+views:
+- resume
+- project
 ---
 
 ## Small

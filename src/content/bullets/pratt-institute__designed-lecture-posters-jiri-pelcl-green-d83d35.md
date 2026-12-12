@@ -12,6 +12,9 @@ tags:
 - print-production
 - ~design-systems
 - ~design-execution
+views:
+- resume
+- project
 ---
 
 ## Small

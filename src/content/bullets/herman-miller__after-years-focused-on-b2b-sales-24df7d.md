@@ -14,6 +14,10 @@ tags:
 - ~brand-strategy
 - ~design-systems
 - ~process-research
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

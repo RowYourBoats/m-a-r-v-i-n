@@ -18,6 +18,10 @@ tags:
 - ~design-execution
 - ~design-systems
 - ~brand-strategy
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

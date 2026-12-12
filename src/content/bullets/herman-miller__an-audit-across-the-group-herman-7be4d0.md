@@ -16,6 +16,9 @@ tags:
 - ~design-systems
 - ~process-research
 - ~direct-collaboration
+views:
+- resume
+- project
 ---
 
 ## Small

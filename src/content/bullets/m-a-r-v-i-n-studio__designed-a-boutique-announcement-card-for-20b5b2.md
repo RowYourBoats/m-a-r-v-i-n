@@ -12,6 +12,8 @@ tags:
 - print-production
 - material-specification
 - ~design-execution
+views:
+- project
 ---
 
 ## Small

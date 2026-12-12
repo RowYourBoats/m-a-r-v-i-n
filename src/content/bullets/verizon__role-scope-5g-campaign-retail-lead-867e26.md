@@ -15,6 +15,10 @@ tags:
 - ~creative-leadership
 - ~end-to-end-delivery
 - ~senior-leadership-exposure
+views:
+- resume
+- cv
+- project
 ---
 
 ## Large

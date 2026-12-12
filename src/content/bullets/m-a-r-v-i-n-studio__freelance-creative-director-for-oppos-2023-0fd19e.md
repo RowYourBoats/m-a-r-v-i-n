@@ -15,6 +15,10 @@ tags:
 - ~end-to-end-delivery
 - ~design-execution
 - ~senior-leadership-exposure
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

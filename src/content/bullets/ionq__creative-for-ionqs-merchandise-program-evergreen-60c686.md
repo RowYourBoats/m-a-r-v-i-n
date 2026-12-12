@@ -11,6 +11,8 @@ tags:
 - merchandise
 - ~art-direction
 - ~design-execution
+views:
+- project
 ---
 
 ## Small

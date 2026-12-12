@@ -17,6 +17,10 @@ tags:
 - ~data-storytelling
 - ~information-design
 - ~design-execution
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

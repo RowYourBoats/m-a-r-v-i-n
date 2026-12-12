@@ -20,6 +20,10 @@ tags:
 - ~direct-collaboration
 - ~brand-strategy
 - ~end-to-end-delivery
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

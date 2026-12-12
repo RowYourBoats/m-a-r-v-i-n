@@ -12,6 +12,10 @@ tags:
 - ~design-execution
 - ~direct-collaboration
 - ~senior-leadership-exposure
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

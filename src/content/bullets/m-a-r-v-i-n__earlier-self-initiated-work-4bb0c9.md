@@ -11,6 +11,9 @@ tags:
 - publication-design
 - video
 - ~process-research
+views:
+- cv
+- project
 ---
 
 ## Small

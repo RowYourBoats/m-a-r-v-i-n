@@ -14,6 +14,10 @@ tags:
 - documentation-framework
 - ~design-execution
 - ~information-design
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

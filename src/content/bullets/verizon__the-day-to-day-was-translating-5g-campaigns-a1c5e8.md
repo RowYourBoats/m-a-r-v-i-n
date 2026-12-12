@@ -22,6 +22,9 @@ tags:
 - ~creative-leadership
 - ~design-execution
 - ~direct-collaboration
+views:
+- resume
+- project
 ---
 
 ## Small

@@ -18,6 +18,10 @@ tags:
 - ~end-to-end-delivery
 - ~art-direction
 - ~process-research
+views:
+- resume
+- cv
+- project
 ---
 
 ## Large

@@ -17,6 +17,10 @@ tags:
 - ~creative-leadership
 - ~direct-collaboration
 - ~information-design
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

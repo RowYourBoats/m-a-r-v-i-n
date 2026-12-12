@@ -7,6 +7,10 @@ role: Freelance Designer
 tags:
 - ~design-execution
 - ~direct-collaboration
+views:
+- resume
+- cv
+- project
 ---
 
 ## Large

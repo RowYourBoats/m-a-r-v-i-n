@@ -19,6 +19,10 @@ tags:
 - ~creative-leadership
 - ~end-to-end-delivery
 - ~direct-collaboration
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

@@ -14,6 +14,9 @@ tags:
 - web-design
 - ~information-design
 - ~end-to-end-delivery
+views:
+- cv
+- project
 ---
 
 ## Small

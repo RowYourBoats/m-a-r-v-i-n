@@ -11,6 +11,8 @@ tags:
 - product-branding
 - manufacturing-integration
 - ~design-execution
+views:
+- project
 ---
 
 ## Small

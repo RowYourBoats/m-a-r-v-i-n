@@ -17,6 +17,10 @@ tags:
 - ~data-storytelling
 - ~senior-leadership-exposure
 - ~creative-leadership
+views:
+- resume
+- cv
+- project
 ---
 
 ## Small

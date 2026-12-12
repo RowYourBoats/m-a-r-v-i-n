@@ -14,6 +14,9 @@ tags:
 - ~art-direction
 - ~design-execution
 - ~direct-collaboration
+views:
+- resume
+- project
 ---
 
 ## Small

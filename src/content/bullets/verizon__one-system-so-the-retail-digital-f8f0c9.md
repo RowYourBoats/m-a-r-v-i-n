@@ -16,6 +16,9 @@ tags:
 - ~design-execution
 - ~end-to-end-delivery
 - ~information-design
+views:
+- resume
+- project
 ---
 
 ## Small
