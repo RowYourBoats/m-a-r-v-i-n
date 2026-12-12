@@ -22,5 +22,8 @@ credits:
 videos: []
 projects:
   typography-course:
+    records:
+      - id: "6a6ed5"
+        relationship: direct
     name: Typography Course
 ---

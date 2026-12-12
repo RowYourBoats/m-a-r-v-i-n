@@ -20,6 +20,9 @@ description: >-
 
   The text follows a regular typographic structure, while the images form a separate, discontinuous
   column running through the book.
+records:
+  - id: "4bb0c9"
+    relationship: contextual
 credits:
   - role: Design
     name: Marvin de Jong

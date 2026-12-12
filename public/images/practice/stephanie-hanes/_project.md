@@ -14,6 +14,9 @@ personal: true
 description: >-
   Experiments in materiality and letterform, made in Unreal Engine alongside the Celestial Bodies article for Precog's
   Ouroboros issue.
+records:
+  - id: "14348e"
+    relationship: adjacent
 credits:
   - role: Design
     name: Marvin de Jong

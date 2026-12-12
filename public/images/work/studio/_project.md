@@ -17,12 +17,21 @@ characteristic:
   - real-time
 personal: false
 description: ""
+page: true
+draft: true
+records:
+  - id: "b060c6"
+    relationship: contextual
+    fallback: large
 credits:
   - role: Creative Direction
     name: Marvin de Jong
 videos: []
 projects:
   dffpm:
+    records:
+      - id: "57be08"
+        relationship: direct
     name: DFFPM
     client: DFFPM
     description: >-
@@ -37,6 +46,9 @@ projects:
       - merch
       - poster
   gahi:
+    records:
+      - id: "e8b061"
+        relationship: direct
     name: Gahi
     client: Gahi
     description: >-
@@ -122,6 +134,9 @@ projects:
       - illustration
       - publication-design
   tillotson-associates:
+    records:
+      - id: "20b5b2"
+        relationship: direct
     name: Tillotson Associates Announcement Card
     client: Tillotson Associates
     description: >-
@@ -133,6 +148,9 @@ projects:
       - illustration
       - stationery
   marin-montessori:
+    records:
+      - id: "931a3e"
+        relationship: direct
     name: Marin Montessori Cookbook
     client: Marin Montessori
     description: >-

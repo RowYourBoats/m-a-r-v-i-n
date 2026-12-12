@@ -41,7 +41,12 @@
     "pinned": false,
     "draft": false,
     "description": "Through Article Group, diagrams and animated data visualisation for Swami Sivasubramanian's 2025 re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Reinforcement-learning gyms, agent comparisons and fine-tuning each had to read on a stage screen in the seconds a speaker gives them.",
-    "records": [],
+    "records": [
+      {
+        "id": "e76494",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Designer",
@@ -232,8 +237,17 @@
     "unlisted": false,
     "pinned": false,
     "draft": false,
-    "description": "",
-    "records": [],
+    "description": "Competition materials and portfolio books for Diller Scofidio + Renfro's international architecture commissions — produced on the five-person business development team, working directly with Liz Diller and Jhaelen Hernandez-Eli. Submissions in this period included the Susan Wakil Health Building (University of Sydney), DS+R's first foray into Australia.",
+    "records": [
+      {
+        "id": "f76f04",
+        "relationship": "contextual"
+      },
+      {
+        "id": "1ec194",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -1750,7 +1764,12 @@
     "pinned": false,
     "draft": false,
     "description": "The 2015 MoMA Teens brochure — communicating the museum's free programming to high-school audiences across New York.",
-    "records": [],
+    "records": [
+      {
+        "id": "1580c8",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -1799,7 +1818,12 @@
     "pinned": false,
     "draft": false,
     "description": "An ebook templating framework for MoMA's Marron Research Committee Dossiers — a then-new series of scholarly digital publications produced with Yale, Princeton, Columbia, IFA, and NYU.",
-    "records": [],
+    "records": [
+      {
+        "id": "1580c8",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -1898,7 +1922,16 @@
     "pinned": false,
     "draft": false,
     "description": "Designed the keynote for OPPO's Mobile World Congress keynote — a hardware launch presentation pairing motion graphics, bold typography, and product showcases into a single stage narrative.",
-    "records": [],
+    "records": [
+      {
+        "id": "0fd19e",
+        "relationship": "direct"
+      },
+      {
+        "id": "b060c6",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Lead",
@@ -2019,7 +2052,16 @@
     "pinned": false,
     "draft": false,
     "description": "Lecture posters (Jiri Pelcl, the Green Week series), thesis show graphics for BFA Photography's Babylone — U.S.A., postcards, program brochures, and campus flags for the Manhattan location.",
-    "records": [],
+    "records": [
+      {
+        "id": "081ca9",
+        "relationship": "contextual"
+      },
+      {
+        "id": "d83d35",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Designer",
@@ -2072,7 +2114,12 @@
     "pinned": false,
     "draft": false,
     "description": "Naming and rebrand for architecture studio Differential Permanence — launched as DFFPM, with a new logo, typographic system, and brand identity at rollout.",
-    "records": [],
+    "records": [
+      {
+        "id": "57be08",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2128,7 +2175,12 @@
     "pinned": false,
     "draft": false,
     "description": "A collaboration with Korean fashion designer Gahee Ha from 2015 to 2021, encompassing visual identities, publications, photography and the online presentation of her collections.\n\nFor the online shop, we introduced elements of messaging interfaces, including conversation bubbles and emoji, into the presentation of the garments.",
-    "records": [],
+    "records": [
+      {
+        "id": "e8b061",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2381,7 +2433,12 @@
     "pinned": false,
     "draft": false,
     "description": "An announcement card for lighting firm Tillotson Design Associates marking a new partnership — two foil printings layered to produce a reflective dotted pattern that shifts under changing light angles.",
-    "records": [],
+    "records": [
+      {
+        "id": "20b5b2",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2431,7 +2488,12 @@
     "pinned": false,
     "draft": false,
     "description": "Gather at the Table — a community cookbook for Marin Montessori School. Casebound, cloth cover, set in Neue Montreal and printed by Pureprint on Fedrigoni Arena — recipes and images from families across the community, framed by the Montessori philosophy.",
-    "records": [],
+    "records": [
+      {
+        "id": "931a3e",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2482,7 +2544,12 @@
     "pinned": false,
     "draft": false,
     "description": "5G campaign retail lead at 140, Verizon's internal agency, under Senior Creative Director Derek Love. Led a small team across creative for 5G campaigns in Verizon's 6,800+ retail locations — from concept through executive review, with final proposals prototyped in a mock-up store at HQ.",
-    "records": [],
+    "records": [
+      {
+        "id": "a1c5e8",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2582,7 +2649,16 @@
     "pinned": false,
     "draft": false,
     "description": "Voice User Interface for Verizon 5G in-store experience. Rolled out across 5G Home markets and at events like the SuperBowl.",
-    "records": [],
+    "records": [
+      {
+        "id": "f8f0c9",
+        "relationship": "contextual"
+      },
+      {
+        "id": "7a1f5b",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2719,7 +2795,16 @@
     "pinned": false,
     "draft": false,
     "description": "The Chicago flagship was developed at 140, Verizon’s in-house agency, as a sequence of encounters with 5G. Passive displays at the entrance gave way to motion-triggered content, directional sound and devices visitors could handle. Towards the rear of the store, the explanatory material gave way to slow-moving lifestyle footage.",
-    "records": [],
+    "records": [
+      {
+        "id": "5e08ba",
+        "relationship": "contextual"
+      },
+      {
+        "id": "f8f0c9",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2879,7 +2964,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "f8f0c9",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3011,7 +3101,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "5e08ba",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3630,7 +3725,12 @@
     "pinned": false,
     "draft": false,
     "description": "The pixel speaks. A white square grows and shrinks against black while a single voice counts its way from 786,432 to 33,177,600 — VGA to 8K — narrating its own dissolution into the smooth surface of the contemporary screen.\n\n\"Try to see the I. The object's boundary that I am. / 1024 by 768, we are 786,432. / People are born today that will never know me. People are born today that will never see me. / We grew up together. Matured together. We were the true accomplishment of a generation. A square. An array of squares. / Unfortunately, you have come to realize that the less you see, the better. To want nothing but yourself. Everything that is other than you is a distraction. A distraction from the spectacle that is your life. / 1920 by 1080, we are 2,073,600. HD. / As gods of the screen, you've slowly been unlocking the secrets of your eyes. And soon we will pay the price. We will move from the seen to the overseen. / You are thrilled. Retina displays, 4K, 8K, Ultra HD, Ultra Mega Super HD. You want to see the world without me. A world where the remainder is erased. / I shall become a trace. An artifact of an ancient world. Wisps of 8-bit. The threads of a world of squares. / Erase me. So that you become everything. Erase me. So that there is only you. / 4096 by 2160. We are 8,847,003. / We have become almost indistinguishable. 7680 by 4320. We are invisible. We have lost meaning. You will never see us again. / Awareness and caring will fade. The spectacle will remain. / I will fade into a blur. The nothingness you desire of me.\"\n",
-    "records": [],
+    "records": [
+      {
+        "id": "4bb0c9",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -3758,7 +3858,12 @@
     "pinned": false,
     "draft": false,
     "description": "A publication collecting essays on illusion and ambiguity. The comma of the title is enlarged beyond its conventional typographic scale.\n\nThe text follows a regular typographic structure, while the images form a separate, discontinuous column running through the book.",
-    "records": [],
+    "records": [
+      {
+        "id": "4bb0c9",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -3880,7 +3985,12 @@
     "pinned": false,
     "draft": false,
     "description": "A video essay on the minute after waking, before objects have been sorted into meaning.",
-    "records": [],
+    "records": [
+      {
+        "id": "4bb0c9",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -3980,7 +4090,12 @@
     "pinned": false,
     "draft": false,
     "description": "Posters exploring legibility, layering, and 'handschrift.'",
-    "records": [],
+    "records": [
+      {
+        "id": "37b6ed",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -4217,7 +4332,12 @@
     "pinned": false,
     "draft": false,
     "description": "Editorial design for *Celestial Bodies*, an article by Kelsey Sucena featuring the work of Stephanie Hanes, published in PreCog’s *Ouroboros* issue.\n\nThe design brings together folding and overlapping three-dimensional forms and a structured typographic composition.",
-    "records": [],
+    "records": [
+      {
+        "id": "14348e",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -4406,7 +4526,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "42a861",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -4493,7 +4618,12 @@
     "pinned": false,
     "draft": false,
     "description": "Experiments in materiality and letterform, made in Unreal Engine alongside the Celestial Bodies article for Precog's Ouroboros issue.",
-    "records": [],
+    "records": [
+      {
+        "id": "14348e",
+        "relationship": "adjacent"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -4538,7 +4668,12 @@
     "pinned": false,
     "draft": false,
     "description": "A selection of artist statements, project descriptions and press texts developed with Wonmin Park since 2011.",
-    "records": [],
+    "records": [
+      {
+        "id": "bbb2cf",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Writing",
@@ -4587,7 +4722,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "8b57a6",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Student",
@@ -4643,7 +4783,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "8b57a6",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Student",
@@ -4690,7 +4835,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "8b57a6",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Student",
@@ -4738,7 +4888,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "8b57a6",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -4783,7 +4938,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "8b57a6",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -4827,7 +4987,12 @@
     "pinned": false,
     "draft": false,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "6a6ed5",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Instructor",
@@ -4872,9 +5037,15 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
-    "draft": false,
+    "draft": true,
     "description": "",
-    "records": [],
+    "records": [
+      {
+        "id": "97d713",
+        "relationship": "direct",
+        "fallback": "large"
+      }
+    ],
     "credits": [
       {
         "role": "Faculty",

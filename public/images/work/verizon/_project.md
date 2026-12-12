@@ -17,11 +17,20 @@ description: >-
   5G campaign retail lead at 140, Verizon's internal agency, under Senior Creative Director Derek Love. Led a small team
   across creative for 5G campaigns, new store concepts, and retail innovation in Verizon's 6,800+ retail locations —
   from concept through executive review, with final proposals prototyped in a mock-up store at HQ.
+page: true
+draft: true
+records:
+  - id: "867e26"
+    relationship: contextual
+    fallback: large
 credits:
   - role: Design
     name: Marvin de Jong
 projects:
   5G-campaigns:
+    records:
+      - id: "a1c5e8"
+        relationship: direct
     name: 5G Campaigns
     description: >-
       5G campaign retail lead at 140, Verizon's internal agency, under Senior Creative Director Derek Love. Led a small
@@ -75,6 +84,11 @@ projects:
     project_type:
       - retail
   5G-home-vui:
+    records:
+      - id: "f8f0c9"
+        relationship: contextual
+      - id: "7a1f5b"
+        relationship: direct
     name: 5G Home VUI
     description: >-
       Voice User Interface for Verizon 5G in-store experience. Rolled out across 5G Home markets and at events like the
@@ -133,6 +147,11 @@ projects:
       - role: Senior Creative Director
         name: Derek Love
   chicago:
+    records:
+      - id: "5e08ba"
+        relationship: contextual
+      - id: "f8f0c9"
+        relationship: contextual
     name: Chicago
     description: >-
       The Chicago flagship was developed at 140, Verizon’s in-house agency, as a sequence of
@@ -247,6 +266,9 @@ projects:
     project_type:
       - retail
   digital-3:
+    records:
+      - id: "f8f0c9"
+        relationship: contextual
     name: digital 3
     unlisted: true
     image_tags:
@@ -291,6 +313,9 @@ projects:
       - role: Senior Creative Director
         name: Derek Love
   discovery:
+    records:
+      - id: "5e08ba"
+        relationship: contextual
     name: Discovery
     image_tags:
       - deck

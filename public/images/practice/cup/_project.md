@@ -13,6 +13,9 @@ characteristic: []
 personal: true
 description: >-
   A video essay on the minute after waking, before objects have been sorted into meaning.
+records:
+  - id: "4bb0c9"
+    relationship: contextual
 credits:
   - role: Design
     name: Marvin de Jong

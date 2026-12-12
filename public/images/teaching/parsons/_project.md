@@ -23,5 +23,10 @@ credits:
 videos: []
 projects:
   interaction-studio:
+    draft: true
+    records:
+      - id: "97d713"
+        relationship: direct
+        fallback: large
     name: Interaction Studio
 ---

@@ -18,6 +18,9 @@ description: >-
 
   The design brings together folding and overlapping three-dimensional forms and a structured
   typographic composition.
+records:
+  - id: "14348e"
+    relationship: direct
 credits:
   - role: Design
     name: Marvin de Jong

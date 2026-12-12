@@ -61,3 +61,12 @@ export const recordText = (body: string, size: Size): string[] => {
   }
   return [];
 };
+
+/**
+ * A bullet's 6-char id. Read from the filename suffix (`…-867e26.md`), not the
+ * frontmatter: YAML turns some hex ids into numbers (`867e26` → 8.67e+28,
+ * `099625` → 99625) before the schema can see them. Frontmatter `id` is the
+ * fallback for a file without the suffix.
+ */
+export const bulletIdOf = (entry: { id: string; data: { id?: unknown } }): string =>
+  entry.id.match(/-([0-9a-f]{6})$/)?.[1] ?? String(entry.data.id ?? entry.id);

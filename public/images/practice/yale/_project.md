@@ -21,6 +21,9 @@ credits:
 videos: []
 projects:
   posters:
+    records:
+      - id: "8b57a6"
+        relationship: contextual
     name: Posters
     date_range: "2015"
     image_tags:
@@ -30,6 +33,9 @@ projects:
       - study
       - typography
   thesis:
+    records:
+      - id: "8b57a6"
+        relationship: contextual
     name: Thesis
     date_range: "2015"
     unlisted: true
@@ -47,6 +53,9 @@ projects:
       - study
       - web
   riso:
+    records:
+      - id: "8b57a6"
+        relationship: contextual
     name: Riso
     date_range: "2015"
     image_tags:
@@ -54,6 +63,9 @@ projects:
       - making
       - riso
   uppercase-soul:
+    records:
+      - id: "8b57a6"
+        relationship: contextual
     name: Uppercase Soul
     date_range: "2014"
     image_tags:

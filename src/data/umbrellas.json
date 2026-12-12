@@ -8,7 +8,7 @@
       "Global Brand Designer"
     ],
     "tier": "work",
-    "draft": true,
+    "draft": false,
     "description": "",
     "records": [
       {
@@ -27,7 +27,7 @@
       "Creative Director (Remote)"
     ],
     "tier": "work",
-    "draft": true,
+    "draft": false,
     "description": "From 2023 to 2025, I was IonQ’s creative director, working closely with its product marketing team. My work encompassed the development of its visual identity, the representation of quantum computing, product introductions, publications and exhibitions.",
     "records": [
       {
@@ -38,6 +38,63 @@
       {
         "id": "c4a96d",
         "relationship": "contextual"
+      }
+    ]
+  },
+  "moma": {
+    "name": "MoMA",
+    "slug": "moma",
+    "client": "MoMA",
+    "date_range": "2015-2016",
+    "roles": [
+      "Freelance Designer"
+    ],
+    "tier": "work",
+    "draft": true,
+    "description": "",
+    "records": [
+      {
+        "id": "aa9ee6",
+        "relationship": "contextual",
+        "fallback": "large"
+      }
+    ]
+  },
+  "studio": {
+    "name": "m-a-r-v-i-n studio",
+    "slug": "studio",
+    "client": "m-a-r-v-i-n studio",
+    "date_range": "2015-present",
+    "roles": [
+      "Creative Director / Owner"
+    ],
+    "tier": "work",
+    "draft": true,
+    "description": "",
+    "records": [
+      {
+        "id": "b060c6",
+        "relationship": "contextual",
+        "fallback": "large"
+      }
+    ]
+  },
+  "verizon": {
+    "name": "Verizon",
+    "slug": "verizon",
+    "client": "Verizon",
+    "date_range": "2019-2022",
+    "roles": [
+      "Senior Designer → Associate Creative Director, 2D Retail and Experiential"
+    ],
+    "tier": "work",
+    "draft": true,
+    "description": "5G campaign retail lead at 140, Verizon's internal agency, under Senior Creative Director Derek Love. Led a small team across creative for 5G campaigns, new store concepts, and retail innovation in Verizon's 6,800+ retail locations — from concept through executive review, with final proposals prototyped in a mock-up store at HQ.",
+    "records": [
+      {
+        "id": "867e26",
+        "relationship": "contextual",
+        "fallback": "large"
       }
     ]
   }

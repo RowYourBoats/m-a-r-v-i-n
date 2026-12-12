@@ -2,8 +2,10 @@
 import Base from "@/layouts/Base.astro";
 import { getCollection, getEntry, render } from "astro:content";
 import { formatInline } from "@/lib/format-inline";
-import { parseBody, stripRoleScopePrefix } from "@/lib/bullet-text";
+import { parseBody, stripRoleScopePrefix, bulletIdOf } from "@/lib/bullet-text";
 import umbrellasData from "@/data/umbrellas.json";
+import projectsData from "@/data/projects.json";
+import manifest from "@/data/manifest.json";
 
 // The table serves both the résumé and the CV, so a bullet shows if it is
 // eligible for either. Project-only and archive-only (`views: []`) records
@@ -16,6 +18,17 @@ for (const u of Object.values(umbrellasData as Record<string, any>)) {
   if (u.draft && !import.meta.env.DEV) continue;
   for (const r of u.records || []) umbrellaHrefFor.set(String(r.id), `/projects/${u.slug}`);
 }
+
+// A role with no umbrella page (single-project employers: DS+R, Pratt) links
+// to the one published project page that lists its record — Roles rows only.
+const pagesFor = new Map<string, string[]>();
+for (const p of Object.values(projectsData as Record<string, any>)) {
+  const published = (manifest as any).projects[p.slug] && !p.snapshot_only && !p.unlisted;
+  if (!published || (p.draft && !import.meta.env.DEV)) continue;
+  for (const r of p.records || []) pagesFor.set(String(r.id), [...(pagesFor.get(String(r.id)) || []), `/projects/${p.slug}`]);
+}
+const roleHref = (id: string) =>
+  umbrellaHrefFor.get(id) ?? (pagesFor.get(id)?.length === 1 ? pagesFor.get(id)![0] : undefined);
 
 const raw = await getCollection(
   "bullets",
@@ -72,7 +85,7 @@ type Bullet = {
 
 const bullets: Bullet[] = raw.flatMap((entry) => {
   const base = {
-    bulletId: entry.data.id || entry.id,
+    bulletId: bulletIdOf(entry),
     category: (entry.data.category || "").toLowerCase(),
     company: entry.data.company || "",
     role: entry.data.role || "",
@@ -342,8 +355,11 @@ const hasSizes = bullets.some((b) => b.size);
                 data-bullet-id={r.bulletId}
               >
                 <td>
-                  {umbrellaHrefFor.has(r.bulletId) ? (
-                    <a href={umbrellaHrefFor.get(r.bulletId)} set:html={formatInline(r.where)} />
+                  {(sec.label === "Roles" ? roleHref(r.bulletId) : umbrellaHrefFor.get(r.bulletId)) ? (
+                    <a
+                      href={sec.label === "Roles" ? roleHref(r.bulletId) : umbrellaHrefFor.get(r.bulletId)}
+                      set:html={formatInline(r.where)}
+                    />
                   ) : (
                     <Fragment set:html={formatInline(r.where)} />
                   )}

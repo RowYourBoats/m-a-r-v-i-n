@@ -4,7 +4,7 @@ import Base from "@/layouts/Base.astro";
 import manifest from "@/data/manifest.json";
 import projectsData from "@/data/projects.json";
 import umbrellasData from "@/data/umbrellas.json";
-import { recordText, type Size } from "@/lib/bullet-text";
+import { recordText, bulletIdOf, type Size } from "@/lib/bullet-text";
 import { getCollection, render } from "astro:content";
 import { orderItems, orderKey } from "@/lib/order-items";
 import { formatInline } from "@/lib/format-inline";
@@ -24,7 +24,7 @@ const visible = (entry: any) => !!entry && (!entry.draft || isDev);
 
 // Kept records by bullet id, for the description fallback.
 const bulletsById = new Map(
-  (await getCollection("bullets")).map((e) => [String(e.data.id ?? ""), e.body || ""]),
+  (await getCollection("bullets")).map((e) => [bulletIdOf(e), e.body || ""]),
 );
 
 // The page's prose: its authored description wins. Only when that is empty

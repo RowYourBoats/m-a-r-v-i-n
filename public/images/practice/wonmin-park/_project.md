@@ -23,6 +23,9 @@ credits:
 videos: []
 projects:
   statements:
+    records:
+      - id: "bbb2cf"
+        relationship: direct
     name: Artist & Project Statements
     description: >-
       A selection of artist statements, project descriptions and press texts developed with Wonmin

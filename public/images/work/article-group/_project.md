@@ -19,6 +19,9 @@ characteristic: []
 personal: false
 description: >-
   Through Article Group, diagrams and animated data visualisation for Swami Sivasubramanian's 2025 re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Reinforcement-learning gyms, agent comparisons and fine-tuning each had to read on a stage screen in the seconds a speaker gives them.
+records:
+  - id: "e76494"
+    relationship: direct
 credits:
   - role: Designer
     name: Marvin de Jong

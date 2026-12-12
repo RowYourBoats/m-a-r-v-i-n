@@ -18,6 +18,11 @@ credits:
     name: Marvin de Jong
 projects:
   MWC-Barcelona:
+    records:
+      - id: "0fd19e"
+        relationship: direct
+      - id: "b060c6"
+        relationship: contextual
     name: MWC Barcelona
     description: >-
       Designed the keynote for OPPO's Mobile World Congress keynote — a hardware launch presentation pairing motion

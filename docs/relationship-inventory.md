@@ -29,8 +29,16 @@ Source data: 63 bullets in `src/content/bullets/` (synced from Kept, 7a36d1e),
   April 2026 is right; the PreCog bullet's "October 2025" is a Kept edit.
 - Projects with no record: Marvin writes them one by one.
 
-Pilot encoded: Herman Miller, IonQ (both umbrella pages, draft), NotTooClose,
-Controlled Instability Studies.
+Phase 3 encoded (2026-12-12): every ● line in section 2. Umbrella pages
+(all `draft: true` until Marvin publishes): herman-miller, ionq, verizon,
+moma, studio. Single-project employers (DS+R, Pratt) have no umbrella page;
+their résumé role rows link straight to the project page. DS+R's umbrella
+description moved onto `dsr-competition-materials`. Parsons interaction
+studio is a draft page (fallback: 97d713 Large) awaiting the curriculum.
+
+Not encoded, for Marvin's later review: every ◐ and ○ line. Essays and tool
+docs (Perdido, Controlled Instability, Wonmin Park positioning, Kept/Until)
+can't carry `records` yet: that's the writing collection, not `_project.md`.
 
 ## Key
 

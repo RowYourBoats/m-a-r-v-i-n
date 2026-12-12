@@ -21,6 +21,11 @@ credits:
 videos: []
 projects:
   design-system:
+    records:
+      - id: "081ca9"
+        relationship: contextual
+      - id: "d83d35"
+        relationship: direct
     name: Design System
     description: >-
       Lecture posters (Jiri Pelcl, the Green Week series), thesis show graphics for BFA Photography's Babylone — U.S.A.,

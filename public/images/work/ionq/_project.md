@@ -17,7 +17,6 @@ description: >-
   My work encompassed the development of its visual identity, the representation of quantum computing,
   product introductions, publications and exhibitions.
 page: true
-draft: true
 records:
   - id: "c59be0"
     relationship: contextual

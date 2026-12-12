@@ -28,6 +28,9 @@ description: >
   by 2160. We are 8,847,003. / We have become almost indistinguishable. 7680 by 4320. We are invisible. We have lost
   meaning. You will never see us again. / Awareness and caring will fade. The spectacle will remain. / I will fade into
   a blur. The nothingness you desire of me."
+records:
+  - id: "4bb0c9"
+    relationship: contextual
 credits:
   - role: Design
     name: Marvin de Jong

@@ -16,12 +16,21 @@ sector: cultural-institution
 characteristic: []
 personal: false
 description: ""
+page: true
+draft: true
+records:
+  - id: "aa9ee6"
+    relationship: contextual
+    fallback: large
 credits:
   - role: Design
     name: Marvin de Jong
 videos: []
 projects:
   teens-program:
+    records:
+      - id: "1580c8"
+        relationship: contextual
     name: Teens Program
     description: >-
       The 2015 MoMA Teens brochure — communicating the museum's free programming to high-school audiences across New
@@ -31,6 +40,9 @@ projects:
       - publication-design
       - typography
   marron-dossiers:
+    records:
+      - id: "1580c8"
+        relationship: contextual
     name: Marron Research Committee Dossiers
     description: >-
       An ebook templating framework for MoMA's Marron Research Committee Dossiers — a then-new series of scholarly

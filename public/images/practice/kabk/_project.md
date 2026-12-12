@@ -12,6 +12,9 @@ sector: personal
 characteristic: []
 personal: true
 description: Posters exploring legibility, layering, and 'handschrift.'
+records:
+  - id: "37b6ed"
+    relationship: contextual
 credits:
   - role: Design
     name: Marvin de Jong
