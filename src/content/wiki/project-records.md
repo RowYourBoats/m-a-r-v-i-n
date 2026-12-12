@@ -40,7 +40,7 @@ Nothing else from Kept renders. Shorter descriptions are the aim, especially whe
 
 ## Umbrella pages — `page: true`
 
-On an umbrella `_project.md` (one with a `projects:` map), `page: true` creates `/projects/<umbrella-slug>`: the umbrella's description (or its fallback record — usually the role scope), its date range, and a list of its sub-projects. Sub-project pages then link their client name to it. Data goes to `src/data/umbrellas.json`.
+On an umbrella `_project.md` (one with a `projects:` map), `page: true` creates `/projects/<umbrella-slug>`: the umbrella's description (or its fallback record — usually the role scope), its date range, and one Work-style card per sub-project. The card image is the sub-project's `cover:` (a filename from that project), else its first ★ selected item, else the item that opens its page. Sub-project pages then link their client name to it. Data goes to `src/data/umbrellas.json`.
 
 Umbrella descriptions were invisible before this (sub-projects don't inherit them).
 

@@ -6,7 +6,7 @@ import projectsData from "@/data/projects.json";
 import umbrellasData from "@/data/umbrellas.json";
 import { recordText, type Size } from "@/lib/bullet-text";
 import { getCollection, render } from "astro:content";
-import { orderItems } from "@/lib/order-items";
+import { orderItems, orderKey } from "@/lib/order-items";
 import { formatInline } from "@/lib/format-inline";
 
 const { slug } = Astro.params;
@@ -83,6 +83,21 @@ const umbrellaChildren = umbrellaPage
     )
   : [];
 
+// One card per sub-project, like the Work grid: explicit `cover:` filename,
+// else the first ★ selected item, else the item that opens the project page.
+const coverFor = (p: any) => {
+  const own = orderItems(
+    allManifestItems.filter((i: any) => i.project === p.slug),
+    projects[p.slug]?.order || [],
+  );
+  const byCover = p.cover ? own.find((i: any) => orderKey(i) === p.cover) : undefined;
+  return byCover ?? own.find((i: any) => i.selected) ?? own[0] ?? null;
+};
+const umbrellaCards = umbrellaChildren.map((p: any) => ({ project: p, item: coverFor(p) }));
+// Same SSR masonry seed as /work (Base.astro refines it after load).
+const seedSpan = (item: any) =>
+  item?.width && item?.height ? Math.ceil(((600 * item.height) / item.width + 32) / 8) : undefined;
+
 // Sub-project → its umbrella page, when that page exists for this visitor.
 const parentUmbrella = projectFull?.umbrella ? (umbrellasData as any)[projectFull.umbrella] : null;
 const umbrellaHref = visible(parentUmbrella) ? `/projects/${parentUmbrella.slug}` : null;
@@ -146,11 +161,39 @@ if (mainTag) {
         )}
         <p class="detail-meta">{umbrellaPage.date_range}</p>
       </header>
-      <ul class="umbrella-projects">
-        {umbrellaChildren.map((p: any) => (
-          <li><a href={`/projects/${p.slug}`} set:html={formatInline(p.name)} /></li>
+      <div class="grid umbrella-grid">
+        {umbrellaCards.map(({ project: p, item }: any) => (
+          <a
+            class="grid-item"
+            href={`/projects/${p.slug}`}
+            style={seedSpan(item) ? `grid-row-end: span ${seedSpan(item)}` : undefined}
+          >
+            {item?.type === "video" ? (
+              <div
+                class="thumb-video"
+                style={item.width && item.height ? `aspect-ratio: ${item.width} / ${item.height}` : undefined}
+              >
+                <iframe src={item.video} loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+              </div>
+            ) : item?.width && item?.height ? (
+              <Image
+                src={item.src}
+                width={item.width}
+                height={item.height}
+                widths={[480, 768, 1200, 1800]}
+                sizes="(max-width: 680px) 100vw, 50vw"
+                alt={item.description || item.title}
+                loading="lazy"
+                decoding="async"
+                class="thumb thumb--portrait"
+              />
+            ) : item ? (
+              <img src={item.src} alt={item.description || item.title} loading="lazy" decoding="async" class="thumb thumb--portrait" />
+            ) : null}
+            <p class="label" set:html={formatInline(p.name)} />
+          </a>
         ))}
-      </ul>
+      </div>
     </article>
   ) : docEntry && DocContent ? (
     <article class="appdoc-page">

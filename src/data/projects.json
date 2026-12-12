@@ -32,6 +32,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -223,6 +224,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -273,6 +275,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -333,6 +336,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -391,6 +395,7 @@
       "editorial"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -448,6 +453,7 @@
       "photography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -499,6 +505,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -553,6 +560,7 @@
       "stationery"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -617,6 +625,7 @@
       "stationery"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -686,6 +695,7 @@
       "installation"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -744,6 +754,7 @@
       "merch"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -804,6 +815,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -864,6 +876,7 @@
       "web"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -927,6 +940,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -980,6 +994,7 @@
       "logo"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1036,6 +1051,7 @@
       "photography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [
       "IonQ Product Family",
       "IonQ Ion Trap Technology Visual",
@@ -1152,6 +1168,7 @@
       "photography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1202,6 +1219,7 @@
       "diagram"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1251,6 +1269,7 @@
       "diagram"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1299,6 +1318,7 @@
       "iconography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1348,6 +1368,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1396,6 +1417,7 @@
       "logo"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1441,6 +1463,7 @@
       "illustration"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1487,6 +1510,7 @@
       "product-render"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1532,6 +1556,7 @@
       "web"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1577,6 +1602,7 @@
       "product-render"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1621,6 +1647,7 @@
       "stationery"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1665,6 +1692,7 @@
       "identity"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1713,6 +1741,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1761,6 +1790,7 @@
       "publication-design"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1808,6 +1838,7 @@
       "installation"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1858,6 +1889,7 @@
       "retail"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -1978,6 +2010,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2030,6 +2063,7 @@
       "poster"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2085,6 +2119,7 @@
       "web"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2185,6 +2220,7 @@
       "web"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2234,6 +2270,7 @@
       "publication-design"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2284,6 +2321,7 @@
       "publication-design"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2334,6 +2372,7 @@
       "stationery"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2383,6 +2422,7 @@
       "publication-design"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2433,6 +2473,7 @@
       "signage"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2532,6 +2573,7 @@
       "digital"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2657,6 +2699,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [
       "verizon-cover.png",
       "ChicagoEntrance.jpg",
@@ -2827,6 +2870,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2895,6 +2939,7 @@
       "art-direction"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -2957,6 +3002,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3014,6 +3060,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3087,6 +3134,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3147,6 +3195,7 @@
       "retail"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3201,6 +3250,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3254,6 +3304,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3318,6 +3369,7 @@
       "signage"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3369,6 +3421,7 @@
       "interactive"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3420,6 +3473,7 @@
       "interactive"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3475,6 +3529,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3524,6 +3579,7 @@
       "proposal"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -3565,6 +3621,7 @@
     "scale": null,
     "image_tags": [],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3625,6 +3682,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3691,6 +3749,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3733,6 +3792,7 @@
     "scale": null,
     "image_tags": [],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3811,6 +3871,7 @@
     "scale": null,
     "image_tags": [],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3864,6 +3925,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3909,6 +3971,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3951,6 +4014,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -3993,6 +4057,7 @@
       "publication-design"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4029,6 +4094,7 @@
     "scale": null,
     "image_tags": [],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4102,6 +4168,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4141,6 +4208,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4192,6 +4260,7 @@
       "study"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4282,6 +4351,7 @@
       "3d"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4327,6 +4397,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": true,
@@ -4371,6 +4442,7 @@
       "study"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": true,
@@ -4412,6 +4484,7 @@
       "study"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4456,6 +4529,7 @@
       "photography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4504,6 +4578,7 @@
       "typography"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4559,6 +4634,7 @@
       "web"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4605,6 +4681,7 @@
       "riso"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4652,6 +4729,7 @@
       "poster"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4696,6 +4774,7 @@
       "poster"
     ],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": true,
     "snapshot_only": false,
@@ -4739,6 +4818,7 @@
     "scale": null,
     "image_tags": [],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,
@@ -4785,6 +4865,7 @@
     "scale": null,
     "image_tags": [],
     "lead_images": [],
+    "cover": "",
     "order": [],
     "personal": false,
     "snapshot_only": false,

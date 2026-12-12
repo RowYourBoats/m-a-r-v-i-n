@@ -155,6 +155,8 @@ for (const tier of TIERS) {
           ...facets(subEntry),
           image_tags: subEntry.image_tags || [],
           lead_images: subEntry.lead_images || [],
+          // Card image on the umbrella page: a filename from this project.
+          cover: subEntry.cover || "",
           order: subEntry.order || [],
           personal: subEntry.personal ?? umbrella.personal ?? personalDefault,
           snapshot_only: subEntry.snapshot_only === true,
@@ -199,6 +201,7 @@ for (const tier of TIERS) {
         ...facets(umbrella),
         image_tags: umbrella.image_tags || [],
         lead_images: umbrella.lead_images || [],
+        cover: umbrella.cover || "",
         order: umbrella.order || [],
         personal: umbrella.personal ?? personalDefault,
         snapshot_only: umbrella.snapshot_only === true,
