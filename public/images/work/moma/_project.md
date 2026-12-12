@@ -40,6 +40,10 @@ projects:
       - interface
       - publication-design
   picasso-sculpture:
+    draft: true
+    records:
+      - id: "1580c8"
+        relationship: contextual
     name: Picasso Sculpture
     description: >-
       Setting the wall text for MoMA's Picasso Sculpture — the first US survey of Picasso's sculptural work in nearly

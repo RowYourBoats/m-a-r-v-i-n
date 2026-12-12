@@ -20,6 +20,11 @@ description: >-
   Studies in Unreal Engine and TouchDesigner since 2026, including the distortion of handwritten
   letterforms through tracked gestures and a real-time smoke simulation viewed through a
   gesture-controlled camera.
+records:
+  - id: "0816d7"
+    relationship: contextual
+  - id: "b48e1f"
+    relationship: adjacent
 credits:
   - role: Design
     name: Marvin de Jong

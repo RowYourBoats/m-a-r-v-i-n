@@ -1,0 +1,44 @@
+{
+  "herman-miller": {
+    "name": "Herman Miller",
+    "slug": "herman-miller",
+    "client": "Herman Miller",
+    "date_range": "2017-2019",
+    "roles": [
+      "Global Brand Designer"
+    ],
+    "tier": "work",
+    "draft": true,
+    "description": "",
+    "records": [
+      {
+        "id": "d3882b",
+        "relationship": "contextual",
+        "fallback": "large"
+      }
+    ]
+  },
+  "ionq": {
+    "name": "IonQ",
+    "slug": "ionq",
+    "client": "IonQ",
+    "date_range": "2023-2025",
+    "roles": [
+      "Creative Director (Remote)"
+    ],
+    "tier": "work",
+    "draft": true,
+    "description": "From 2023 to 2025, I was IonQ’s creative director, working closely with its product marketing team. My work encompassed the development of its visual identity, the representation of quantum computing, product introductions, publications and exhibitions.",
+    "records": [
+      {
+        "id": "c59be0",
+        "relationship": "contextual",
+        "fallback": "large"
+      },
+      {
+        "id": "c4a96d",
+        "relationship": "contextual"
+      }
+    ]
+  }
+}

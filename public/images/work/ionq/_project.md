@@ -16,11 +16,23 @@ description: >-
   From 2023 to 2025, I was IonQ’s creative director, working closely with its product marketing team.
   My work encompassed the development of its visual identity, the representation of quantum computing,
   product introductions, publications and exhibitions.
+page: true
+draft: true
+records:
+  - id: "c59be0"
+    relationship: contextual
+    fallback: large
+  - id: "c4a96d"
+    relationship: contextual
 credits:
   - role: Creative Direction
     name: Marvin de Jong
 projects:
   brand:
+    records:
+      - id: "eb326f"
+        relationship: direct
+        fallback: large
     name: Brand
     description: >-
       When I joined IonQ in 2023, its visual identity consisted largely of a logo and typeface
@@ -92,6 +104,9 @@ projects:
       - role: Creative Director
         name: Marvin de Jong
   brand-guidelines:
+    records:
+      - id: "eb326f"
+        relationship: direct
     name: Brand Guidelines
     unlisted: true
     description: >-
@@ -106,6 +121,9 @@ projects:
       - role: Creative Director
         name: Marvin de Jong
   data-visualization:
+    records:
+      - id: "6f5c8a"
+        relationship: contextual
     name: Data Visualization
     description: >-
       Visualizations of algorithmic qubit (#AQ) benchmarks, technological roadmaps, error correction
@@ -119,6 +137,9 @@ projects:
       - role: Design
         name: Marvin de Jong
   diagrams:
+    records:
+      - id: "6f5c8a"
+        relationship: contextual
     name: Diagrams
     description: >-
       Diagrams developed to represent trapped-ion quantum computing, including ion trap mechanics, the
@@ -140,6 +161,9 @@ projects:
       - role: Creative Director
         name: Marvin de Jong
   expo:
+    records:
+      - id: "7fa938"
+        relationship: direct
     name: Expo
     description: >-
       Booth and stage design, keynote presentations and microsites for SuperCompute, Quantum Korea and
@@ -165,6 +189,7 @@ projects:
       - role: Design
         name: Marvin de Jong
   illustrations:
+    draft: true
     name: Illustrations
     description: >-
       Working with an illustrator, I developed a more consistent visual language for IonQ’s editorial
@@ -177,6 +202,7 @@ projects:
       - role: Design
         name: Marvin de Jong
   product:
+    draft: true
     name: Product
     description: >-
       The photograph of IonQ’s chip was extensively retouched and became a recurring image at events.

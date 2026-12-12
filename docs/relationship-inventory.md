@@ -7,6 +7,31 @@ and phase 3 encodes the accepted ones in `_project.md` by bullet id.
 Source data: 63 bullets in `src/content/bullets/` (synced from Kept, 7a36d1e),
 81 project slugs in `src/data/projects.json`, 6 essay/tool docs.
 
+## Decisions so far (2026-12-12)
+
+- Links live in `_project.md` by bullet id; Kept stays the record source.
+  Implemented: see `src/content/wiki/project-records.md`.
+- Description wins; a designated record (`fallback`) stands in only when the
+  description is empty; no other Kept prose renders. Success = shorter
+  descriptions.
+- Role context: no repeated paragraph on sub-pages; the client name links to
+  an umbrella page (`page: true`) carrying the role text and project list.
+- A record spanning several projects is *contextual* on each (Marvin's
+  convention, e.g. 246808 on the three exhibitions).
+- c4a96d (IonQ production breadth) = IonQ context.
+- Studio context applies to OPPO, not AWS (made inside Article Group's
+  three-person team; an Article Group record would be its context).
+- ad99f6 goes nowhere.
+- `draft: true` for ready-but-unpublished pages: brand-system,
+  ionq-illustrations, ionq-product, moma-picasso-sculpture now; Google
+  (confidential) and Parsons (curriculum) are candidates.
+- Dates: yale-thesis → 2015, uppercase-soul → 2014 (fixed). Ouroboros
+  April 2026 is right; the PreCog bullet's "October 2025" is a Kept edit.
+- Projects with no record: Marvin writes them one by one.
+
+Pilot encoded: Herman Miller, IonQ (both umbrella pages, draft), NotTooClose,
+Controlled Instability Studies.
+
 ## Key
 
 - **D** direct: the record describes this project.

@@ -20,6 +20,11 @@ description: >-
   Handwritten Hangul was placed within a three-dimensional environment in which musical inputs
   affected the letterforms and their presentation. A single state of the system was reproduced as a
   black-and-white poster for the exhibition.
+records:
+  - id: "f7a0a6"
+    relationship: direct
+  - id: "0816d7"
+    relationship: contextual
 credits:
   - role: Design
     name: Marvin de Jong

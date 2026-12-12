@@ -38,7 +38,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Through Article Group, diagrams and animated data visualisation for Swami Sivasubramanian's 2025 re:Invent keynote, including segments for Byron Cook and Colleen Aubrey. Reinforcement-learning gyms, agent comparisons and fine-tuning each had to read on a stage screen in the seconds a speaker gives them.",
+    "records": [],
     "credits": [
       {
         "role": "Designer",
@@ -227,7 +229,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -275,7 +279,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Posters, printed material and merchandise for *For You Everyone*, Herman Miller’s introduction of the Cosm chair at Salone del Mobile.",
+    "records": [
+      {
+        "id": "246808",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -328,7 +339,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Posters, printed material and merchandise for *All Together Now*, an exhibition at Salone del Mobile bringing the Herman Miller Group’s subsidiaries together under one roof for the first time.",
+    "records": [
+      {
+        "id": "246808",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -379,7 +397,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "In redesigning Herman Miller’s annual sustainability report, I introduced three conventions for the presentation of data: upward movement should indicate improvement, the type of chart should correspond to the information it represents, and significant changes should be accompanied by an explanation of their circumstances.",
+    "records": [
+      {
+        "id": "03adcc",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -429,7 +454,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Herman Miller brand guidelines documentation, with photography standards governing how product and lifestyle imagery sits alongside the wider system.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -478,7 +505,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": true,
     "description": "Picnic — Herman Miller's design system, organized into front-end, product, and brand pillars. Co-owned the brand pillar with Emily C.M. Anderson, consolidating fragmented PDF guidelines and standardizing asset production across Herman Miller, Geiger, Nemschoff, and the wider group.",
+    "records": [
+      {
+        "id": "d91fb7",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -525,7 +559,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A Geiger holiday card on the theme of collaboration, illustrated by Charlotte Trounce — produced for Herman Miller's executive office furniture subsidiary.",
+    "records": [
+      {
+        "id": "3f9c21",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -582,7 +623,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Holiday card and campaign for Herman Miller's Childhood Literacy initiative — illustration by Edward Ubiera, photography by Daniel Dorsa with Herman Miller furniture brought into the set. The photos later promoted Ubiera's illustration workshop at the flagship store.",
+    "records": [
+      {
+        "id": "3f9c21",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Designer",
@@ -644,7 +692,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Exhibition graphics for a presentation of work by Industrial Facility at Herman Miller’s New York flagship. Illustrations of furniture were cut from matte vinyl and applied to glossy acrylic. The contrast between the two surfaces gave the outlines a physical edge.",
+    "records": [
+      {
+        "id": "246808",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -695,7 +750,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Employee merchandise for Herman Miller — sweaters, hats, water bottles — balancing the robustness needed for a manufacturing workforce with the company's design legacy.",
+    "records": [
+      {
+        "id": "8b5285",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -748,7 +810,15 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Product marking guidelines for Herman Miller and Geiger, rooted in materiality — marks that belong to the surface, embossed, engraved, or molded into the material. Including a special-edition Eames Eucalyptus table — one of the few pieces to carry both Vitra and Herman Miller branding.",
+    "records": [
+      {
+        "id": "24df7d",
+        "relationship": "direct",
+        "fallback": "large"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -800,7 +870,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Art direction for a WHY magazine article on Richard Holbrook's workplace research, paired with illustrations commissioned from Tanawat Sakdawisarak — chosen for his whimsical, slightly surreal hand.",
+    "records": [
+      {
+        "id": "3f9c21",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Illustrator",
@@ -856,7 +933,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Herman Miller presented furniture by designer Ward Bennett paired with objects, quotations, and archival photographs.",
+    "records": [],
     "credits": [
       {
         "role": "Brand Design",
@@ -907,7 +986,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Asset alignment across the Herman Miller Group — establishing shared production standards across Herman Miller, Geiger, Nemschoff, and other subsidiaries: icons constructed to the same spec, photography white-balanced consistently, planning drawings following common conventions.",
+    "records": [
+      {
+        "id": "7be4d0",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Brand Design",
@@ -972,7 +1058,15 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "When I joined IonQ in 2023, its visual identity consisted largely of a logo and typeface reference. I developed the visual system alongside its applications, documenting decisions as new work demanded them.\n\nFour decisions established its character: foreground imagery, return to the brand’s original orange, use one typeface at one weight, and establish a scalable grid.",
+    "records": [
+      {
+        "id": "eb326f",
+        "relationship": "direct",
+        "fallback": "large"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Director",
@@ -1064,7 +1158,14 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "The guidelines accumulated as the visual system developed, documenting decisions about typography, color, imagery and their applications.",
+    "records": [
+      {
+        "id": "eb326f",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Director",
@@ -1107,7 +1208,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Visualizations of algorithmic qubit (#AQ) benchmarks, technological roadmaps, error correction overheads and quantum network architectures, developed for scientific, investor and partner communications.",
+    "records": [
+      {
+        "id": "6f5c8a",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -1149,7 +1257,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Diagrams developed to represent trapped-ion quantum computing, including ion trap mechanics, the architecture of individual systems and the relationships between systems within a network.",
+    "records": [
+      {
+        "id": "6f5c8a",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Director",
@@ -1190,7 +1305,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A sequence of icons and short descriptions of IonQ’s technology for the elevator screen at its headquarters.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Director",
@@ -1237,7 +1354,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Booth and stage design, keynote presentations and microsites for SuperCompute, Quantum Korea and Quantum World Congress, including the introductions of Forte Enterprise and Tempo.",
+    "records": [
+      {
+        "id": "7fa938",
+        "relationship": "direct"
+      }
+    ],
     "credits": [
       {
         "role": "Creative Director",
@@ -1278,7 +1402,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Logo and exterior signage for IonQ’s headquarters.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -1321,7 +1447,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": true,
     "description": "Working with an illustrator, I developed a more consistent visual language for IonQ’s editorial and technical illustrations.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -1365,7 +1493,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": true,
     "description": "The photograph of IonQ’s chip was extensively retouched and became a recurring image at events. I also directed the production of three-dimensional product renders for keynotes and announcements.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Director",
@@ -1408,7 +1538,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Figma templates for banners, social posts and single-page PDFs, allowing the marketing team to produce routine material independently.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Director",
@@ -1451,7 +1583,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Photographic compositions for use as video-call backgrounds by IonQ’s staff.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Director",
@@ -1493,7 +1627,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Printed and digital material including campaign posters, an annual report cover, executive profiles, product pages and pricing sheets.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Director",
@@ -1535,7 +1671,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A presentation template for the sales team.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Director",
@@ -1581,7 +1719,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "The 2015 MoMA Teens brochure — communicating the museum's free programming to high-school audiences across New York.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -1627,7 +1767,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "An ebook templating framework for MoMA's Marron Research Committee Dossiers — a then-new series of scholarly digital publications produced with Yale, Princeton, Columbia, IFA, and NYU.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -1672,7 +1814,14 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": true,
     "description": "Setting the wall text for MoMA's Picasso Sculpture — the first US survey of Picasso's sculptural work in nearly half a century, installed across the entire fourth floor of the museum (September 2015 – February 2016).",
+    "records": [
+      {
+        "id": "1580c8",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -1715,7 +1864,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Designed the keynote for OPPO's Mobile World Congress keynote — a hardware launch presentation pairing motion graphics, bold typography, and product showcases into a single stage narrative.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Lead",
@@ -1833,7 +1984,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Lecture posters (Jiri Pelcl, the Green Week series), thesis show graphics for BFA Photography's Babylone — U.S.A., postcards, program brochures, and campus flags for the Manhattan location.",
+    "records": [],
     "credits": [
       {
         "role": "Designer",
@@ -1883,7 +2036,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Naming and rebrand for architecture studio Differential Permanence — launched as DFFPM, with a new logo, typographic system, and brand identity at rollout.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -1936,7 +2091,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A collaboration with Korean fashion designer Gahee Ha from 2015 to 2021, encompassing visual identities, publications, photography and the online presentation of her collections.\n\nFor the online shop, we introduced elements of messaging interfaces, including conversation bubbles and emoji, into the presentation of the garments.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2034,7 +2191,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2081,7 +2240,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Editorial design for the first broadsheet issue of Paprika!, the Yale School of Architecture's student-run publication — produced during the MFA at the Yale School of Art, when the publication shifted from a smaller newspaper format into the broadsheet that became its signature.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2129,7 +2290,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2177,7 +2340,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "An announcement card for lighting firm Tillotson Design Associates marking a new partnership — two foil printings layered to produce a reflective dotted pattern that shifts under changing light angles.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2224,7 +2389,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Gather at the Table — a community cookbook for Marin Montessori School. Casebound, cloth cover, set in Neue Montreal and printed by Pureprint on Fedrigoni Arena — recipes and images from families across the community, framed by the Montessori philosophy.",
+    "records": [],
     "credits": [
       {
         "role": "Creative Direction",
@@ -2272,7 +2439,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "5G campaign retail lead at 140, Verizon's internal agency, under Senior Creative Director Derek Love. Led a small team across creative for 5G campaigns in Verizon's 6,800+ retail locations — from concept through executive review, with final proposals prototyped in a mock-up store at HQ.",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2369,7 +2538,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Voice User Interface for Verizon 5G in-store experience. Rolled out across 5G Home markets and at events like the SuperBowl.",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2503,7 +2674,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "The Chicago flagship was developed at 140, Verizon’s in-house agency, as a sequence of encounters with 5G. Passive displays at the entrance gave way to motion-triggered content, directional sound and devices visitors could handle. Towards the rear of the store, the explanatory material gave way to slow-moving lifestyle footage.",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2660,7 +2833,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2726,7 +2901,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2786,7 +2963,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2841,7 +3020,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2912,7 +3093,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -2970,7 +3153,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3022,7 +3207,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3073,7 +3260,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3135,7 +3324,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3184,7 +3375,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3233,7 +3426,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3286,7 +3481,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3333,7 +3530,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "ACD / Design Lead",
@@ -3372,7 +3571,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "The pixel speaks. A white square grows and shrinks against black while a single voice counts its way from 786,432 to 33,177,600 — VGA to 8K — narrating its own dissolution into the smooth surface of the contemporary screen.\n\n\"Try to see the I. The object's boundary that I am. / 1024 by 768, we are 786,432. / People are born today that will never know me. People are born today that will never see me. / We grew up together. Matured together. We were the true accomplishment of a generation. A square. An array of squares. / Unfortunately, you have come to realize that the less you see, the better. To want nothing but yourself. Everything that is other than you is a distraction. A distraction from the spectacle that is your life. / 1920 by 1080, we are 2,073,600. HD. / As gods of the screen, you've slowly been unlocking the secrets of your eyes. And soon we will pay the price. We will move from the seen to the overseen. / You are thrilled. Retina displays, 4K, 8K, Ultra HD, Ultra Mega Super HD. You want to see the world without me. A world where the remainder is erased. / I shall become a trace. An artifact of an ancient world. Wisps of 8-bit. The threads of a world of squares. / Erase me. So that you become everything. Erase me. So that there is only you. / 4096 by 2160. We are 8,847,003. / We have become almost indistinguishable. 7680 by 4320. We are invisible. We have lost meaning. You will never see us again. / Awareness and caring will fade. The spectacle will remain. / I will fade into a blur. The nothingness you desire of me.\"\n",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3430,7 +3631,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3494,7 +3697,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A publication collecting essays on illusion and ambiguity. The comma of the title is enlarged beyond its conventional typographic scale.\n\nThe text follows a regular typographic structure, while the images form a separate, discontinuous column running through the book.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3534,7 +3739,18 @@
     "chronological": true,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Studies in Unreal Engine and TouchDesigner since 2026, including the distortion of handwritten letterforms through tracked gestures and a real-time smoke simulation viewed through a gesture-controlled camera.",
+    "records": [
+      {
+        "id": "0816d7",
+        "relationship": "contextual"
+      },
+      {
+        "id": "b48e1f",
+        "relationship": "adjacent"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -3601,7 +3817,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A video essay on the minute after waking, before objects have been sorted into meaning.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3652,7 +3870,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A business card that captures its ephemeral nature in a message.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3695,7 +3915,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Posters exploring legibility, layering, and 'handschrift.'",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3735,7 +3957,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A poster for the 2014 History and Theory of Architecture Lecture Series at McGill University.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3775,7 +3999,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A small concept book based on overlapping thoughts and the wild jumps of a late night work session.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3809,7 +4035,18 @@
     "chronological": false,
     "unlisted": false,
     "pinned": true,
+    "draft": false,
     "description": "A real-time typographic system developed for *Gridshift*, the Korea Society of Typography’s 19th exhibition in 2025, responding to music composed by Joyul.\n\nHandwritten Hangul was placed within a three-dimensional environment in which musical inputs affected the letterforms and their presentation. A single state of the system was reproduced as a black-and-white poster for the exhibition.",
+    "records": [
+      {
+        "id": "f7a0a6",
+        "relationship": "direct"
+      },
+      {
+        "id": "0816d7",
+        "relationship": "contextual"
+      }
+    ],
     "credits": [
       {
         "role": "Design",
@@ -3871,7 +4108,9 @@
     "chronological": true,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3908,7 +4147,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Editorial design for *Celestial Bodies*, an article by Kelsey Sucena featuring the work of Stephanie Hanes, published in PreCog’s *Ouroboros* issue.\n\nThe design brings together folding and overlapping three-dimensional forms and a structured typographic composition.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -3957,7 +4198,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Continuing exploration of smoke and particle systems, both real-time and rendered, in Unreal Engine.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4045,7 +4288,9 @@
     "chronological": true,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4088,7 +4333,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4130,7 +4377,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4169,7 +4418,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "Experiments in materiality and letterform, made in Unreal Engine alongside the Celestial Bodies article for Precog's Ouroboros issue.",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4211,7 +4462,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "A selection of artist statements, project descriptions and press texts developed with Wonmin Park since 2011.",
+    "records": [],
     "credits": [
       {
         "role": "Writing",
@@ -4257,7 +4510,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Student",
@@ -4310,7 +4565,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Student",
@@ -4354,7 +4611,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Student",
@@ -4399,7 +4658,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4441,7 +4702,9 @@
     "chronological": false,
     "unlisted": true,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Design",
@@ -4482,7 +4745,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Instructor",
@@ -4526,7 +4791,9 @@
     "chronological": false,
     "unlisted": false,
     "pinned": false,
+    "draft": false,
     "description": "",
+    "records": [],
     "credits": [
       {
         "role": "Faculty",

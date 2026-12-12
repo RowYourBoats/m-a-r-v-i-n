@@ -18,12 +18,21 @@ sector: furniture
 characteristic: []
 personal: false
 description: ""
+page: true
+draft: true
+records:
+  - id: "d3882b"
+    relationship: contextual
+    fallback: large
 credits:
   - role: Design
     name: Marvin de Jong
 videos: []
 projects:
   for-you-everyone:
+    records:
+      - id: "246808"
+        relationship: contextual
     name: For You Everyone
     description: >-
       Posters, printed material and merchandise for *For You Everyone*, Herman Miller’s introduction
@@ -38,6 +47,9 @@ projects:
       - role: Brand Creative Director
         name: Emily C M Anderson
   all-together-now:
+    records:
+      - id: "246808"
+        relationship: contextual
     name: All Together Now
     description: >-
       Posters, printed material and merchandise for *All Together Now*, an exhibition at Salone del
@@ -54,6 +66,9 @@ projects:
       - role: Brand Creative Director
         name: Emily C M Anderson
   better-world-report:
+    records:
+      - id: "03adcc"
+        relationship: direct
     name: Better World Report
     description: >-
       In redesigning Herman Miller’s annual sustainability report, I introduced three conventions for
@@ -76,6 +91,10 @@ projects:
     image_tags:
       - photography
   brand-system:
+    draft: true
+    records:
+      - id: "d91fb7"
+        relationship: direct
     name: Brand System
     description: >-
       Picnic — Herman Miller's design system, organized into front-end, product, and brand pillars. Co-owned the brand
@@ -87,6 +106,9 @@ projects:
       - design-system
       - typography
   geiger-holiday-card:
+    records:
+      - id: "3f9c21"
+        relationship: contextual
     name: Geiger Holiday Card
     description: >-
       A Geiger holiday card on the theme of collaboration, illustrated by Charlotte Trounce — produced for Herman
@@ -102,6 +124,9 @@ projects:
       - role: illustrator
         name: Charlotte Trounce
   herman-miller-cares:
+    records:
+      - id: "3f9c21"
+        relationship: contextual
     name: Herman Miller Cares
     description: >-
       Holiday card and campaign for Herman Miller's Childhood Literacy initiative — illustration by Edward Ubiera,
@@ -122,6 +147,9 @@ projects:
       - role: Photography
         name: Daniel Dorsa
   industrial-facility:
+    records:
+      - id: "246808"
+        relationship: contextual
     name: Industrial Facility
     description: >-
       Exhibition graphics for a presentation of work by Industrial Facility at Herman Miller’s New
@@ -139,6 +167,9 @@ projects:
       - role: Brand Creative Director
         name: Emily C M Anderson
   merch:
+    records:
+      - id: "8b5285"
+        relationship: direct
     name: Merch
     description: >-
       Employee merchandise for Herman Miller — sweaters, hats, water bottles — balancing the robustness needed for a
@@ -152,6 +183,10 @@ projects:
       - role: Brand Creative Director
         name: Emily C M Anderson
   product-marking:
+    records:
+      - id: "24df7d"
+        relationship: direct
+        fallback: large
     name: Product Marking
     description: >-
       Product marking guidelines for Herman Miller and Geiger, rooted in materiality — marks that belong to the surface,
@@ -168,6 +203,9 @@ projects:
       - role: Brand Creative Director
         name: Emily C M Anderson
   hot-prospect:
+    records:
+      - id: "3f9c21"
+        relationship: contextual
     name: Hot Prospect
     description: >-
       Art direction for a WHY magazine article on Richard Holbrook's workplace research, paired with illustrations
@@ -198,6 +236,9 @@ projects:
       - role: Brand Creative Director
         name: Emily C M Anderson
   herman-miller-group:
+    records:
+      - id: "7be4d0"
+        relationship: direct
     name: Herman Miller Group
     description: >-
       Asset alignment across the Herman Miller Group — establishing shared production standards across Herman Miller,
