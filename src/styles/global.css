@@ -700,6 +700,15 @@ video {
   white-space: nowrap;
 }
 .cv-table thead th:hover { color: var(--color-accent); }
+/* Résumé and CV views have no filter bar: the header takes the filter bar's
+   sticky slot directly under the nav, and isn't sortable (no hover cue). */
+.cv-table--resume thead th,
+.cv-table--cv thead th {
+  top: calc(var(--pad) + 1.5em - 2px);
+  cursor: default;
+}
+.cv-table--resume thead th:hover,
+.cv-table--cv thead th:hover { color: inherit; }
 .cv-sort-arrow { margin-left: 0.25em; color: var(--color-accent); }
 
 .cv-table td {
