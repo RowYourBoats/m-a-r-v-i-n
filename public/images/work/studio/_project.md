@@ -23,6 +23,27 @@ records:
   - id: "b060c6"
     relationship: contextual
     fallback: large
+# The page's own cut, independent of Work/Practice `selected` and of folders:
+# any project or essay carrying one of the studio role's records can be listed
+# here (build-projects checks). Affiliated but unselected items are logged by
+# `npm run build-data`. Drafts show in dev only.
+selection:
+  - heading: Commissioned
+    items:
+      - studio-google-xr-space
+      - studio-google-boutique-retail
+      - aws
+      - studio-marin-montessori
+      - oppo-MWC-Barcelona
+      - studio-dffpm
+      - studio-gahi
+  - heading: Self-initiated
+    items:
+      - practice/controlled-instability/controlled-instability
+      - NotTooClose
+      - controlled-instability-studies
+      - tools/kept-app/kept
+      - tools/until/until
 credits:
   - role: Creative Direction
     name: Marvin de Jong

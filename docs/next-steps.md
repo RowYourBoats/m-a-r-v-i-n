@@ -21,10 +21,18 @@ Reference: `docs/relationship-inventory.md` (all matches and decisions),
 
 ## 2. Decide
 
-- [ ] **Studio page contents.** It shows everything in `work/studio/`,
-      including The Politic (2014) and Paprika (2015), which predate the
-      studio's June 2015 start, and Miller-Atre. Keep, move to another
-      folder, or mark `unlisted`?
+- [x] **Studio page contents.** The page now has its own `selection`
+      (Commissioned / Self-initiated), drawn from items carrying the studio
+      role's records rather than from `work/studio/`. Review the cut; the
+      build logs what's affiliated but left out (Tillotson, Comma, Cup, A Pixel
+      Monologue).
+- [ ] **Studio affiliation of The Politic, Paprika, Miller-Atre.** They stay
+      in `work/studio/` and on Work, but carry no studio record, so they
+      can't be selected. Whether they belong to the role is a historical
+      question; answer it in Kept, then link the record.
+- [ ] **Smoke.** A self-initiated real-time project with no record. The role
+      scope (`b060c6`) mentions "self-initiated projects in real-time
+      engines"; link it contextually, or wait for a record of its own?
 - [ ] **Footer "Résumé" link.** It now duplicates the Resume nav item.
       Remove it from `src/lib/site-links.ts`?
 - [ ] **Product Marking.** Show its Kept Large text alongside the

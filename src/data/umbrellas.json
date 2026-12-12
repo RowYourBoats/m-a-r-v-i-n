@@ -16,7 +16,8 @@
         "relationship": "contextual",
         "fallback": "large"
       }
-    ]
+    ],
+    "selection": null
   },
   "ionq": {
     "name": "IonQ",
@@ -39,7 +40,8 @@
         "id": "c4a96d",
         "relationship": "contextual"
       }
-    ]
+    ],
+    "selection": null
   },
   "moma": {
     "name": "MoMA",
@@ -58,7 +60,8 @@
         "relationship": "contextual",
         "fallback": "large"
       }
-    ]
+    ],
+    "selection": null
   },
   "studio": {
     "name": "m-a-r-v-i-n studio",
@@ -76,6 +79,66 @@
         "id": "b060c6",
         "relationship": "contextual",
         "fallback": "large"
+      }
+    ],
+    "selection": [
+      {
+        "heading": "Commissioned",
+        "items": [
+          {
+            "kind": "project",
+            "ref": "studio-google-xr-space"
+          },
+          {
+            "kind": "project",
+            "ref": "studio-google-boutique-retail"
+          },
+          {
+            "kind": "project",
+            "ref": "aws"
+          },
+          {
+            "kind": "project",
+            "ref": "studio-marin-montessori"
+          },
+          {
+            "kind": "project",
+            "ref": "oppo-MWC-Barcelona"
+          },
+          {
+            "kind": "project",
+            "ref": "studio-dffpm"
+          },
+          {
+            "kind": "project",
+            "ref": "studio-gahi"
+          }
+        ]
+      },
+      {
+        "heading": "Self-initiated",
+        "items": [
+          {
+            "kind": "writing",
+            "ref": "practice/controlled-instability/controlled-instability"
+          },
+          {
+            "kind": "project",
+            "ref": "NotTooClose"
+          },
+          {
+            "kind": "project",
+            "ref": "controlled-instability-studies"
+          },
+          {
+            "kind": "writing",
+            "ref": "tools/kept-app/kept"
+          },
+          {
+            "kind": "writing",
+            "ref": "tools/until/until"
+          }
+        ]
       }
     ]
   },
@@ -96,6 +159,7 @@
         "relationship": "contextual",
         "fallback": "large"
       }
-    ]
+    ],
+    "selection": null
   }
 }

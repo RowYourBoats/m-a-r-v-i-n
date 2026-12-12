@@ -7,6 +7,9 @@ tags:
   - real-time
   - process
 pinned: true
+records:
+  - id: "0816d7"
+    relationship: contextual
 layout: gallery
 excerpt: The form stays anchored but never settles.
 cover: NotTooClose.png

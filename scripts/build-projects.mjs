@@ -65,17 +65,23 @@ const asArray = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
 // YAML number). Every id must name a real bullet, and an entry may designate
 // at most one fallback — checked after the fan-out, failing like fmErrors.
 const bulletsDir = path.join(root, "src/content/bullets");
-const bulletIds = new Set(
+// id → role key (company | role | date): the records of one résumé role share
+// all three. Read by regex, not YAML: an unquoted id like 867e26 would parse
+// as a number.
+const fmLine = (text, key) => (text.match(new RegExp(`^${key}:\\s*['"]?(.*?)['"]?\\s*$`, "m")) || [])[1] || "";
+const bulletRole = new Map(
   fs.existsSync(bulletsDir)
     ? fs.readdirSync(bulletsDir)
         .filter((f) => f.endsWith(".md") && !f.startsWith("_"))
         .map((f) => {
-          const m = fs.readFileSync(path.join(bulletsDir, f), "utf8").match(/^id:\s*['"]?([^'"\s]+)/m);
-          return m ? m[1] : null;
+          const text = fs.readFileSync(path.join(bulletsDir, f), "utf8");
+          const id = fmLine(text, "id");
+          return id ? [id, [fmLine(text, "company"), fmLine(text, "role"), fmLine(text, "date")].join(" | ")] : null;
         })
         .filter(Boolean)
     : [],
 );
+const bulletIds = new Set(bulletRole.keys());
 const recordErrors = [];
 const normRecords = (records, label) => {
   const out = (records || []).map((r) => ({ ...r, id: String(r.id) }));
@@ -182,13 +188,17 @@ for (const tier of TIERS) {
           draft: umbrella.draft === true,
           description: umbrella.description || "",
           records: normRecords(umbrella.records, `${tier}/${clientEntry.name}`),
+          // Raw here; resolved and checked against the role after the fan-out.
+          selection: umbrella.selection || null,
         };
-      } else if (umbrella.records) {
+      } else {
         // Umbrella-level records with no page still validate.
-        normRecords(umbrella.records, `${tier}/${clientEntry.name}`);
+        if (umbrella.records) normRecords(umbrella.records, `${tier}/${clientEntry.name}`);
+        if (umbrella.selection) recordErrors.push(`  ${tier}/${clientEntry.name}: selection needs page: true`);
       }
     } else {
       // Simple project: the client folder is the project.
+      if (umbrella.selection) recordErrors.push(`  ${tier}/${clientEntry.name}: selection is for umbrella pages only`);
       projects[umbrellaSlug] = {
         name: umbrella.name || clientEntry.name,
         slug: umbrellaSlug,
@@ -229,6 +239,55 @@ if (fmErrors.length) {
 
 for (const slug of Object.keys(umbrellas)) {
   if (projects[slug]) recordErrors.push(`  umbrella page "${slug}" collides with a project slug`);
+}
+
+// Essays (the `writing` collection: any non-underscore .md under
+// public/images) may carry `records` too. Index them by collection id — the
+// path without extension, as Astro's glob loader slugs it — validating ids
+// like any project's.
+const essayRecords = new Map();
+const walkEssays = (dir) => {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (e.name.startsWith(".")) continue;
+    const full = path.join(dir, e.name);
+    if (e.isDirectory()) walkEssays(full);
+    else if (e.name.endsWith(".md") && !e.name.startsWith("_")) {
+      const id = path.relative(imagesDir, full).replace(/\\/g, "/").replace(/\.md$/, "").toLowerCase().replace(/\s+/g, "-");
+      const { data } = parseFrontmatter(fs.readFileSync(full, "utf8"));
+      essayRecords.set(id, normRecords(data.records, id));
+    }
+  }
+};
+walkEssays(imagesDir);
+
+// Umbrella selections. Affiliation and visibility stay separate: an item
+// belongs to the role when it carries one of the role's records (any bullet
+// sharing company, role and date with a record the umbrella lists), wherever
+// its folder is; the selection is the editorial cut of those, in order. A
+// sub-project with no such record (folder alone) can't be selected.
+for (const u of Object.values(umbrellas)) {
+  if (!u.selection) continue;
+  const roleKeys = new Set(u.records.map((r) => bulletRole.get(r.id)).filter(Boolean));
+  const ofRole = (records) => (records || []).some((r) => roleKeys.has(bulletRole.get(r.id)));
+  const affiliated = [
+    ...Object.values(projects).filter((p) => ofRole(p.records)).map((p) => p.slug),
+    ...[...essayRecords].filter(([, recs]) => ofRole(recs)).map(([id]) => id),
+  ];
+  const seen = new Set();
+  u.selection = u.selection.map((section) => ({
+    heading: section.heading || "",
+    items: section.items.map((ref) => {
+      const kind = projects[ref] ? "project" : essayRecords.has(ref) ? "writing" : null;
+      if (!kind) recordErrors.push(`  ${u.slug} selection: "${ref}" — no project slug or essay id`);
+      else if (!affiliated.includes(ref))
+        recordErrors.push(`  ${u.slug} selection: "${ref}" carries none of the role's records`);
+      if (seen.has(ref)) recordErrors.push(`  ${u.slug} selection: "${ref}" listed twice`);
+      seen.add(ref);
+      return { kind, ref };
+    }),
+  }));
+  const unselected = affiliated.filter((ref) => !seen.has(ref));
+  if (unselected.length) console.log(`umbrella ${u.slug}: affiliated, not selected — ${unselected.join(", ")}`);
 }
 if (recordErrors.length) {
   console.error(`\n✖ ${recordErrors.length} record link issue(s):`);

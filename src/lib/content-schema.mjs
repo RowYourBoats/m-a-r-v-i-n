@@ -76,6 +76,24 @@ export function sharedDocFields(z) {
     client: z.string().optional(),
     // Background / UI videos (Vimeo). See videoFrontmatter.
     videos: z.array(videoFrontmatter(z)).optional(),
+    // Links to Kept records (bullets) by their 6-char id, on projects and
+    // essays alike. Relationships are data, not prose: nothing here renders
+    // text on its own. The one exception is `fallback` — that record's text at
+    // that size stands in for an empty project description. Essays (Kept,
+    // Until…) carry records so a role's umbrella page can select them.
+    // See src/content/wiki/project-records.md.
+    records: z
+      .array(
+        z
+          .object({
+            // Coerce: an all-digit id (`246808`) parses as a YAML number.
+            id: z.coerce.string().regex(/^[0-9a-f]{6}$/, "expected a 6-char bullet id"),
+            relationship: z.enum(["direct", "contextual", "adjacent"]),
+            fallback: z.enum(["small", "medium", "large"]).optional(),
+          })
+          .strict(),
+      )
+      .optional(),
   };
 }
 
@@ -117,23 +135,24 @@ export function projectOnlyFields(z) {
     // listing its sub-projects. Sub-project pages then link their client name
     // to it.
     page: z.boolean().optional(),
-    description: z.string().optional(),
-    // Links to Kept records (bullets) by their 6-char id. Relationships are
-    // data, not prose: nothing here renders text on its own. The one exception
-    // is `fallback` — that record's text at that size stands in for the
-    // description when the description is empty. See src/content/wiki/project-records.md.
-    records: z
+    // Umbrella page only: the page's own editorial selection, in sections, in
+    // order. Each item is a project slug or an essay id (`tools/until/until`).
+    // Selection is separate from affiliation: an item qualifies by carrying
+    // one of the role's Kept records (build-projects checks this), not by
+    // its folder; the selection then decides what shows and in what order.
+    // Without it, the page lists the umbrella's sub-projects.
+    selection: z
       .array(
         z
           .object({
-            // Coerce: an all-digit id (`246808`) parses as a YAML number.
-            id: z.coerce.string().regex(/^[0-9a-f]{6}$/, "expected a 6-char bullet id"),
-            relationship: z.enum(["direct", "contextual", "adjacent"]),
-            fallback: z.enum(["small", "medium", "large"]).optional(),
+            heading: z.string().optional(),
+            items: z.array(z.string()).min(1),
           })
           .strict(),
       )
       .optional(),
+    description: z.string().optional(),
+    // `records` lives in sharedDocFields (projects and essays both carry it).
     // Umbrella sub-project map. Each value is itself a project-shaped record;
     // validated loosely here (the fan-out in build-projects.mjs owns the detail),
     // with sub-entries validated separately by that script.

@@ -11,7 +11,7 @@ The goal is a rich network under an economical surface: links are data, and almo
 
 ## `records`
 
-On any project, sub-project or umbrella:
+On any project, sub-project or umbrella, and in an essay's frontmatter (Kept, Until, Controlled Instability carry them):
 
 ```yaml
 records:
@@ -43,6 +43,25 @@ Nothing else from Kept renders. Shorter descriptions are the aim, especially whe
 On an umbrella `_project.md` (one with a `projects:` map), `page: true` creates `/projects/<umbrella-slug>`: the umbrella's description (or its fallback record — usually the role scope), its date range, and one Work-style card per sub-project. The card image is the sub-project's `cover:` (a filename from that project), else its first ★ selected item, else the item that opens its page. Sub-project pages then link their client name to it, and on `/resume` any row whose record the umbrella lists (its role scope, usually) links its "where" cell to it. Data goes to `src/data/umbrellas.json`.
 
 Umbrella descriptions were invisible before this (sub-projects don't inherit them).
+
+## Umbrella selection — `selection`
+
+By default an umbrella page lists its folder's sub-projects. An umbrella that represents a role rather than a folder (the studio) sets its own editorial cut instead:
+
+```yaml
+selection:
+  - heading: Commissioned
+    items: [aws, studio-dffpm, oppo-MWC-Barcelona]
+  - heading: Self-initiated
+    items: [NotTooClose, tools/kept-app/kept]   # project slugs or essay ids
+```
+
+Affiliation and selection are separate layers:
+
+- **Affiliation** comes from records, not folders. An item belongs to the role when it carries any record of that role: a bullet with the same `company`, `role` and `date` as a record the umbrella lists. OPPO's keynote (in `work/oppo/`) and Kept (an essay in `tools/`) qualify; Paprika, sitting in `work/studio/` with no record, does not.
+- **Selection** is the visible cut: which affiliated items show, in which sections, in which order. It's independent of Work/Practice `selected`.
+
+`build-projects` fails if a selected item is unknown, listed twice or unaffiliated, and logs the affiliated items left out (`umbrella studio: affiliated, not selected — …`), so the cut can be reviewed against the network. Drafts in the selection show in dev only; unlisted and snapshot-only projects never show.
 
 ## Drafts — `draft: true`
 

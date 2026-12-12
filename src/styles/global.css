@@ -300,6 +300,14 @@ video {
 .umbrella-grid {
   margin-top: var(--pad);
 }
+/* With a `selection`, the page is several headed sections (Commissioned,
+   Self-initiated…); the heading sits close to its own grid. */
+.umbrella-section-heading {
+  margin-top: var(--pad);
+}
+.umbrella-section-heading + .umbrella-grid {
+  margin-top: var(--pad-sm);
+}
 
 /* ---- Hero feed (homepage) ---- */
 .hero-feed {

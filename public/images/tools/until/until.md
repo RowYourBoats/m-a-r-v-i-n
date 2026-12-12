@@ -5,6 +5,9 @@ tags: [tool, interactive, web]
 excerpt: A simple task tracker, scratchpad, and project organizer organized by horizons instead of calendars.
 cover: "until-macbook.png"
 selected: true
+records:
+  - id: "31d43a"
+    relationship: contextual
 order:
   - until-macbook.png
   - until-mobile.png

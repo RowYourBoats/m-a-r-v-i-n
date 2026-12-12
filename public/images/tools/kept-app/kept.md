@@ -5,6 +5,9 @@ tags: [tool, interactive, web]
 excerpt: A local-first career garden — my career as a pile of plain-text files.
 cover: "kept-dashboard.png"
 selected: true
+records:
+  - id: "31d43a"
+    relationship: contextual
 ---
 
 Kept is a local-first archive of my career.

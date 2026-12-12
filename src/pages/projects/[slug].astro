@@ -72,15 +72,11 @@ if (!umbrellaPage && (projectFull?.snapshot_only || (!docEntry && !project && !p
   return Astro.redirect("/work");
 }
 
+// A project gets a card when its page would render for this visitor.
+const listable = (p: any) =>
+  !!p && visible(p) && !p.unlisted && !p.snapshot_only && (projects[p.slug] || p.draft);
 const umbrellaChildren = umbrellaPage
-  ? Object.values(projectsData as any).filter(
-      (p: any) =>
-        p.umbrella === umbrellaPage.slug &&
-        visible(p) &&
-        !p.unlisted &&
-        !p.snapshot_only &&
-        (projects[p.slug] || p.draft),
-    )
+  ? Object.values(projectsData as any).filter((p: any) => p.umbrella === umbrellaPage.slug && listable(p))
   : [];
 
 // One card per sub-project, like the Work grid: explicit `cover:` filename,
@@ -93,7 +89,47 @@ const coverFor = (p: any) => {
   const byCover = p.cover ? own.find((i: any) => orderKey(i) === p.cover) : undefined;
   return byCover ?? own.find((i: any) => i.selected) ?? own[0] ?? null;
 };
-const umbrellaCards = umbrellaChildren.map((p: any) => ({ project: p, item: coverFor(p) }));
+const projectCard = (p: any) => ({ href: `/projects/${p.slug}`, label: p.name, item: coverFor(p) });
+
+// An essay card (Kept, Until…): its frontmatter `cover`, else its first
+// uploaded companion image — the same rule as the Practice feed.
+const writingEntries = umbrellaPage?.selection ? await getCollection("writing") : [];
+const essayCard = (id: string) => {
+  const entry = writingEntries.find((e) => e.id === id);
+  // build-projects resolved this id from the file path; if Astro's id differs,
+  // fail the build rather than drop the card silently.
+  if (!entry) throw new Error(`umbrella ${umbrellaPage.slug}: no writing entry "${id}"`);
+  const imgs = (allManifestItems as any[]).filter((i) => i.essay_of === id);
+  const base = (src: string) => decodeURIComponent((src || "").split("/").pop() || "");
+  const item =
+    (entry.data.cover && imgs.find((i) => base(i.src) === entry.data.cover)) ||
+    imgs.find((i) => (i.src || "").startsWith("https://")) ||
+    imgs[0] ||
+    null;
+  return { href: `/writing/${id}`, label: entry.data.title, item };
+};
+
+// The page's sections. With a `selection` (umbrella _project.md), its own
+// editorial cut of the role's projects and essays, in order — affiliation was
+// checked at build. Without one, a single unheaded section of its sub-projects.
+const umbrellaSections: { heading: string; cards: any[] }[] = umbrellaPage?.selection
+  ? umbrellaPage.selection
+      .map((s: any) => ({
+        heading: s.heading,
+        cards: s.items
+          .map(({ kind, ref }: any) =>
+            kind === "writing"
+              ? essayCard(ref)
+              : listable((projectsData as any)[ref])
+                ? projectCard((projectsData as any)[ref])
+                : null,
+          )
+          .filter(Boolean),
+      }))
+      .filter((s: any) => s.cards.length)
+  : umbrellaPage
+    ? [{ heading: "", cards: umbrellaChildren.map(projectCard) }]
+    : [];
 // Same SSR masonry seed as /work (Base.astro refines it after load).
 const seedSpan = (item: any) =>
   item?.width && item?.height ? Math.ceil(((600 * item.height) / item.width + 32) / 8) : undefined;
@@ -161,39 +197,44 @@ if (mainTag) {
         )}
         <p class="detail-meta">{umbrellaPage.date_range}</p>
       </header>
-      <div class="grid umbrella-grid">
-        {umbrellaCards.map(({ project: p, item }: any) => (
-          <a
-            class="grid-item"
-            href={`/projects/${p.slug}`}
-            style={seedSpan(item) ? `grid-row-end: span ${seedSpan(item)}` : undefined}
-          >
-            {item?.type === "video" ? (
-              <div
-                class="thumb-video"
-                style={item.width && item.height ? `aspect-ratio: ${item.width} / ${item.height}` : undefined}
-              >
-                <iframe src={item.video} loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-              </div>
-            ) : item?.width && item?.height ? (
-              <Image
-                src={item.src}
-                width={item.width}
-                height={item.height}
-                widths={[480, 768, 1200, 1800]}
-                sizes="(max-width: 680px) 100vw, 50vw"
-                alt={item.description || item.title}
-                loading="lazy"
-                decoding="async"
-                class="thumb thumb--portrait"
-              />
-            ) : item ? (
-              <img src={item.src} alt={item.description || item.title} loading="lazy" decoding="async" class="thumb thumb--portrait" />
-            ) : null}
-            <p class="label" set:html={formatInline(p.name)} />
-          </a>
-        ))}
-      </div>
+      {umbrellaSections.map((section) => (
+      <section class="umbrella-section">
+        {section.heading && <h2 class="detail-meta umbrella-section-heading">{section.heading}</h2>}
+        <div class="grid umbrella-grid">
+          {section.cards.map(({ href, label, item }: any) => (
+            <a
+              class="grid-item"
+              href={href}
+              style={seedSpan(item) ? `grid-row-end: span ${seedSpan(item)}` : undefined}
+            >
+              {item?.type === "video" ? (
+                <div
+                  class="thumb-video"
+                  style={item.width && item.height ? `aspect-ratio: ${item.width} / ${item.height}` : undefined}
+                >
+                  <iframe src={item.video} loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              ) : item?.width && item?.height ? (
+                <Image
+                  src={item.src}
+                  width={item.width}
+                  height={item.height}
+                  widths={[480, 768, 1200, 1800]}
+                  sizes="(max-width: 680px) 100vw, 50vw"
+                  alt={item.description || item.title}
+                  loading="lazy"
+                  decoding="async"
+                  class="thumb thumb--portrait"
+                />
+              ) : item ? (
+                <img src={item.src} alt={item.description || item.title} loading="lazy" decoding="async" class="thumb thumb--portrait" />
+              ) : null}
+              <p class="label" set:html={formatInline(label)} />
+            </a>
+          ))}
+        </div>
+      </section>
+      ))}
     </article>
   ) : docEntry && DocContent ? (
     <article class="appdoc-page">
