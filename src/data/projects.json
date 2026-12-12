@@ -3347,99 +3347,6 @@
     "videos": [],
     "umbrella": "verizon"
   },
-  "NotTooClose": {
-    "name": "너무 가까이 말고 / Not Too Close",
-    "slug": "NotTooClose",
-    "client": "personal",
-    "aliases": [],
-    "date_range": "2025",
-    "roles": [],
-    "category": "experience",
-    "image_folders": [
-      "practice/NotTooClose"
-    ],
-    "market": "personal",
-    "project_type": [],
-    "sector": "personal",
-    "characteristic": [],
-    "role": null,
-    "scale": null,
-    "image_tags": [],
-    "lead_images": [],
-    "order": [],
-    "personal": true,
-    "snapshot_only": false,
-    "chronological": false,
-    "unlisted": false,
-    "pinned": true,
-    "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was shown as a poster in the exhibition: a single fixed frame of something that doesn't hold still.",
-    "credits": [
-      {
-        "role": "Design",
-        "name": "Marvin de Jong"
-      }
-    ],
-    "videos": [
-      {
-        "title": "Not Too Close",
-        "year": 2025,
-        "video_mode": "ui",
-        "url": "https://player.vimeo.com/video/1122071930",
-        "content": [
-          "study"
-        ],
-        "characteristics": [
-          "real-time",
-          "3d"
-        ],
-        "description": "너무 가까이 말고",
-        "selected": true
-      }
-    ]
-  },
-  "snu": {
-    "name": "SNU",
-    "slug": "snu",
-    "client": "personal",
-    "aliases": [],
-    "date_range": "2013",
-    "roles": [],
-    "category": "print",
-    "image_folders": [
-      "practice/SNU"
-    ],
-    "market": "personal",
-    "project_type": [
-      "publication-design"
-    ],
-    "sector": "education",
-    "characteristic": [],
-    "role": null,
-    "scale": null,
-    "image_tags": [
-      "data-visualization",
-      "editorial",
-      "illustration",
-      "print",
-      "publication-design",
-      "typography"
-    ],
-    "lead_images": [],
-    "order": [],
-    "personal": true,
-    "snapshot_only": true,
-    "chronological": false,
-    "unlisted": false,
-    "pinned": false,
-    "description": "",
-    "credits": [
-      {
-        "role": "Design",
-        "name": "Marvin de Jong"
-      }
-    ],
-    "videos": []
-  },
   "a-pixel-monologue": {
     "name": "A Pixel Monologue",
     "slug": "a-pixel-monologue",
@@ -3877,6 +3784,56 @@
     ],
     "videos": []
   },
+  "NotTooClose": {
+    "name": "너무 가까이 말고 / Not Too Close",
+    "slug": "NotTooClose",
+    "client": "personal",
+    "aliases": [],
+    "date_range": "2025",
+    "roles": [],
+    "category": "experience",
+    "image_folders": [
+      "practice/NotTooClose"
+    ],
+    "market": "personal",
+    "project_type": [],
+    "sector": "personal",
+    "characteristic": [],
+    "role": null,
+    "scale": null,
+    "image_tags": [],
+    "lead_images": [],
+    "order": [],
+    "personal": true,
+    "snapshot_only": false,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": true,
+    "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was shown as a poster in the exhibition: a single fixed frame of something that doesn't hold still.",
+    "credits": [
+      {
+        "role": "Design",
+        "name": "Marvin de Jong"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Not Too Close",
+        "year": 2025,
+        "video_mode": "ui",
+        "url": "https://player.vimeo.com/video/1122071930",
+        "content": [
+          "study"
+        ],
+        "characteristics": [
+          "real-time",
+          "3d"
+        ],
+        "description": "너무 가까이 말고",
+        "selected": true
+      }
+    ]
+  },
   "one-offs": {
     "name": "One Off",
     "slug": "one-offs",
@@ -4097,6 +4054,49 @@
     ],
     "videos": []
   },
+  "snu": {
+    "name": "SNU",
+    "slug": "snu",
+    "client": "personal",
+    "aliases": [],
+    "date_range": "2013",
+    "roles": [],
+    "category": "print",
+    "image_folders": [
+      "practice/SNU"
+    ],
+    "market": "personal",
+    "project_type": [
+      "publication-design"
+    ],
+    "sector": "education",
+    "characteristic": [],
+    "role": null,
+    "scale": null,
+    "image_tags": [
+      "data-visualization",
+      "editorial",
+      "illustration",
+      "print",
+      "publication-design",
+      "typography"
+    ],
+    "lead_images": [],
+    "order": [],
+    "personal": true,
+    "snapshot_only": true,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": false,
+    "description": "",
+    "credits": [
+      {
+        "role": "Design",
+        "name": "Marvin de Jong"
+      }
+    ],
+    "videos": []
+  },
   "space": {
     "name": "Space",
     "slug": "space",
@@ -4275,7 +4275,7 @@
       "Yale University",
       "Yale"
     ],
-    "date_range": "2013",
+    "date_range": "2015",
     "roles": [
       "MFA, Graphic Design"
     ],
@@ -4372,7 +4372,7 @@
       "Yale University",
       "Yale"
     ],
-    "date_range": "2020",
+    "date_range": "2014",
     "roles": [
       "MFA, Graphic Design"
     ],

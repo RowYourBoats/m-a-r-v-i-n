@@ -31,7 +31,7 @@ projects:
       - typography
   thesis:
     name: Thesis
-    date_range: "2013"
+    date_range: "2015"
     unlisted: true
     image_tags:
       - 3d
@@ -55,7 +55,7 @@ projects:
       - riso
   uppercase-soul:
     name: Uppercase Soul
-    date_range: "2020"
+    date_range: "2014"
     image_tags:
       - editorial
       - illustration
