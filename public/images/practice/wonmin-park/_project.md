@@ -14,8 +14,9 @@ sector: design-studio
 characteristic: []
 personal: true
 description: >-
-  During Wonmin Park's career I have helped him craft messages, edit artist statements and press releases, named his
-  furniture series, and defined/positioned his design philosophy.
+  Since 2011, I have worked with Wonmin Park on writing about his work, including artist statements,
+  exhibition texts and press material. Our collaboration has also included the naming of furniture
+  series, among them Haze and Plain Cuts.
 credits:
   - role: Writing
     name: Marvin de Jong
@@ -24,7 +25,8 @@ projects:
   statements:
     name: Artist & Project Statements
     description: >-
-      Statements and press texts for the designer Wonmin Park, from 2011, including the names of his Haze and Plain Cuts series. Writing about someone else's work, so others don't define it for them first.
+      A selection of artist statements, project descriptions and press texts developed with Wonmin
+      Park since 2011.
     image_tags:
       - editorial
       - essay

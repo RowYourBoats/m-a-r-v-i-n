@@ -14,8 +14,12 @@ sector: personal
 characteristic: []
 personal: true
 description: >-
-  A book collecting a series of essays on illusion and ambiguity. The comma is scaled up to become an ambiguous shape,
-  the text is classically set while the images are treated like a scroll forming one column that breaks and interrupts.
+  A publication collecting essays on illusion and ambiguity. The comma of the title is enlarged beyond
+  its conventional typographic scale.
+
+
+  The text follows a regular typographic structure, while the images form a separate, discontinuous
+  column running through the book.
 credits:
   - role: Design
     name: Marvin de Jong

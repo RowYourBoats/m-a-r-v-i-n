@@ -40,8 +40,12 @@ projects:
     name: Gahi
     client: Gahi
     description: >-
-      Creative direction for Korean fashion brand Gahi (formerly Hagahi) — identity, catalogues, photoshoots, and a
-      trend-forward e-commerce site using conversation bubbles and emoji as interface elements.
+      A collaboration with Korean fashion designer Gahee Ha from 2015 to 2021, encompassing visual
+      identities, publications, photography and the online presentation of her collections.
+
+
+      For the online shop, we introduced elements of messaging interfaces, including conversation
+      bubbles and emoji, into the presentation of the garments.
     date_range: 2015-2021
     image_tags:
       - identity

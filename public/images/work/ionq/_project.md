@@ -13,9 +13,9 @@ sector: quantum-computing
 characteristic: []
 personal: false
 description: >-
-  Sole creative director, working closely with Director of Product Marketing Trevor Chaloux and project manager Britt
-  Tayrien. No other creative on staff — owned the brand end-to-end, from strategy and guidelines through execution
-  across every touchpoint.
+  From 2023 to 2025, I was IonQ’s creative director, working closely with its product marketing team.
+  My work encompassed the development of its visual identity, the representation of quantum computing,
+  product introductions, publications and exhibitions.
 credits:
   - role: Creative Direction
     name: Marvin de Jong
@@ -23,7 +23,13 @@ projects:
   brand:
     name: Brand
     description: >-
-      When I joined IonQ in 2023 the brand was a logo and a typeface. Quantum computing has no natural picture, so the work became building a few dependable ones: a chip photograph retouched until it could carry an event, a diagram language for ion traps and networks, one orange to stand apart from IBM Quantum, one face at one weight. The guidelines were written as each decision was made, not in advance.
+      When I joined IonQ in 2023, its visual identity consisted largely of a logo and typeface
+      reference. I developed the visual system alongside its applications, documenting decisions as
+      new work demanded them.
+
+
+      Four decisions established its character: foreground imagery, return to the brand’s original
+      orange, use one typeface at one weight, and establish a scalable grid.
     image_tags:
       - deck
       - iconography
@@ -89,9 +95,8 @@ projects:
     name: Brand Guidelines
     unlisted: true
     description: >-
-      The full brand toolkit, built from a single logo-and-typeface sheet into a comprehensive guidelines document —
-      palette pared to orange to differentiate from IBM Quantum, type simplified to one face and one weight, decisions
-      documented incrementally as the design work demanded them.
+      The guidelines accumulated as the visual system developed, documenting decisions about
+      typography, color, imagery and their applications.
     image_tags:
       - data-visualization
       - deck
@@ -103,9 +108,9 @@ projects:
   data-visualization:
     name: Data Visualization
     description: >-
-      IonQ's data visualization language for technical content. #AQ benchmarks, roadmap timelines, error correction
-      overheads, and quantum network architectures developed across investor presentations, partner marketing, and
-      scientific narratives.
+      Visualizations of algorithmic qubit (#AQ) benchmarks, technological roadmaps, error correction
+      overheads and quantum network architectures, developed for scientific, investor and partner
+      communications.
     image_tags:
       - data-visualization
       - deck
@@ -116,9 +121,8 @@ projects:
   diagrams:
     name: Diagrams
     description: >-
-      A systematic approach to diagrams across IonQ's communications — giving shape to ion trap mechanics, quantum
-      architectures, and system relationships that resist easy depiction, deployed across decks and technical
-      documentation.
+      Diagrams developed to represent trapped-ion quantum computing, including ion trap mechanics, the
+      architecture of individual systems and the relationships between systems within a network.
     image_tags:
       - deck
       - diagram
@@ -128,8 +132,8 @@ projects:
   elevator-screen:
     name: Elevator Screen
     description: >-
-      Motion content for IonQ's HQ elevator screen — a small-format daily touchpoint cycling iconography and IonQ's key
-      differentiators.
+      A sequence of icons and short descriptions of IonQ’s technology for the elevator screen at its
+      headquarters.
     image_tags:
       - iconography
     credits:
@@ -138,9 +142,8 @@ projects:
   expo:
     name: Expo
     description: >-
-      End-to-end creative for IonQ's major event presences — SuperCompute, Quantum Korea, and Quantum World Congress —
-      spanning booth and stage design, keynote storytelling, microsites, and product reveals including Forte Enterprise
-      and Tempo.
+      Booth and stage design, keynote presentations and microsites for SuperCompute, Quantum Korea and
+      Quantum World Congress, including the introductions of Forte Enterprise and Tempo.
     image_tags:
       - booth
       - event
@@ -154,7 +157,8 @@ projects:
         name: Marvin de Jong
   facade:
     name: Facade
-    description: Logo and exterior signage treatment for IonQ's HQ facade — extending the rebuilt brand from screen to street.
+    description: >-
+      Logo and exterior signage for IonQ’s headquarters.
     image_tags:
       - logo
     credits:
@@ -163,8 +167,8 @@ projects:
   illustrations:
     name: Illustrations
     description: >-
-      Definition of IonQ's illustration style — working with an illustrator to clean up and systematize the existing
-      visual language, producing diagrammatic and editorial illustration for technical content.
+      Working with an illustrator, I developed a more consistent visual language for IonQ’s editorial
+      and technical illustrations.
     image_tags:
       - diagram
       - editorial
@@ -175,8 +179,9 @@ projects:
   product:
     name: Product
     description: >-
-      Product imaging for IonQ — extensive retouching of the main chip image until it became a primary asset across
-      events, plus product renders directed with a 3D designer for keynotes and announcements.
+      The photograph of IonQ’s chip was extensively retouched and became a recurring image at events.
+      I also directed the production of three-dimensional product renders for keynotes and
+      announcements.
     image_tags:
       - deck
       - identity
@@ -188,8 +193,8 @@ projects:
   templates:
     name: Templates
     description: >-
-      A Figma template system enabling IonQ's marketing team to self-serve routine production — online banners, social
-      posts, one-pager PDFs — reducing the design team's involvement in day-to-day output.
+      Figma templates for banners, social posts and single-page PDFs, allowing the marketing team to
+      produce routine material independently.
     image_tags:
       - deck
       - identity
@@ -200,8 +205,7 @@ projects:
   zoom-backgrounds:
     name: Zoom Backgrounds
     description: >-
-      Zoom backgrounds for the IonQ team — photographic compositions extending the brand into everyday remote-work
-      surfaces.
+      Photographic compositions for use as video-call backgrounds by IonQ’s staff.
     image_tags:
       - 3d
       - photography
@@ -212,8 +216,8 @@ projects:
   one-pagers:
     name: One Pagers
     description: >-
-      Promotional and corporate one-pagers — campaign posters, annual report cover, executive profiles, product pages,
-      and pricing sheets.
+      Printed and digital material including campaign posters, an annual report cover, executive
+      profiles, product pages and pricing sheets.
     credits:
       - role: Creative Director
         name: Marvin de Jong
@@ -222,7 +226,8 @@ projects:
       - stationery
   deck:
     name: Deck Templates
-    description: A presentation template put together for the sales team.
+    description: >-
+      A presentation template for the sales team.
     image_tags:
       - deck
       - identity

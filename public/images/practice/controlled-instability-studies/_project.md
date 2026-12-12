@@ -17,7 +17,9 @@ characteristic:
   - stationery
 personal: true
 description: >-
-  Studies in Unreal Engine and TouchDesigner, 2026–. Handwritten letterforms that bend with a hand gesture; smoke a hand can steer. Earlier work always closed somewhere — a print, a recording, a loop. These stay open while someone stands in front of them.
+  Studies in Unreal Engine and TouchDesigner since 2026, including the distortion of handwritten
+  letterforms through tracked gestures and a real-time smoke simulation viewed through a
+  gesture-controlled camera.
 credits:
   - role: Design
     name: Marvin de Jong

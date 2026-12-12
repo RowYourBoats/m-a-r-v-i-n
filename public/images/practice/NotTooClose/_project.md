@@ -13,9 +13,13 @@ characteristic: []
 pinned: true
 personal: true
 description: >-
-  *Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.
+  A real-time typographic system developed for *Gridshift*, the Korea Society of Typography’s 19th
+  exhibition in 2025, responding to music composed by Joyul.
 
-  The system distorts letterforms and the composition in response to the music. A black-and-white still from the system was shown as a poster in the exhibition: a single fixed frame of something that doesn't hold still.
+
+  Handwritten Hangul was placed within a three-dimensional environment in which musical inputs
+  affected the letterforms and their presentation. A single state of the system was reproduced as a
+  black-and-white poster for the exhibition.
 credits:
   - role: Design
     name: Marvin de Jong

@@ -26,8 +26,8 @@ projects:
   for-you-everyone:
     name: For You Everyone
     description: >-
-      Applications for **For You Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer,
-      and merch under Emily C.M. Anderson.
+      Posters, printed material and merchandise for *For You Everyone*, Herman Miller’s introduction
+      of the Cosm chair at Salone del Mobile.
     image_tags:
       - illustration
       - publication-design
@@ -40,8 +40,9 @@ projects:
   all-together-now:
     name: All Together Now
     description: >-
-      Exhibition graphics for **All Together Now** at Salone del Mobile. Herman Miller's Milan show bringing all
-      subsidiaries under one roof for the first time. Posters, flyer, and merch under Emily C.M. Anderson.
+      Posters, printed material and merchandise for *All Together Now*, an exhibition at Salone del
+      Mobile bringing the Herman Miller Group’s subsidiaries together under one roof for the first
+      time.
     image_tags:
       - event
       - exhibition
@@ -55,7 +56,10 @@ projects:
   better-world-report:
     name: Better World Report
     description: >-
-      Herman Miller's annual sustainability report. Its charts mixed conventions, so the redesign fixed one rule — up always means better — matched each chart type to the claim it supports, and annotated turning points with why, not only when.
+      In redesigning Herman Miller’s annual sustainability report, I introduced three conventions for
+      the presentation of data: upward movement should indicate improvement, the type of chart should
+      correspond to the information it represents, and significant changes should be accompanied by an
+      explanation of their circumstances.
     image_tags:
       - data-visualization
       - editorial
@@ -120,9 +124,9 @@ projects:
   industrial-facility:
     name: Industrial Facility
     description: >-
-      Exhibition graphics for the NYC flagship show celebrating Herman Miller's partnership with product design duo
-      Industrial Facility — illustrations of HM products cut in matte vinyl and applied to acrylic, where the material
-      contrast gave the outlines a sculptural dimension.
+      Exhibition graphics for a presentation of work by Industrial Facility at Herman Miller’s New
+      York flagship. Illustrations of furniture were cut from matte vinyl and applied to glossy
+      acrylic. The contrast between the two surfaces gave the outlines a physical edge.
     image_tags:
       - editorial
       - event

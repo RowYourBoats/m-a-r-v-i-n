@@ -135,7 +135,10 @@ projects:
   chicago:
     name: Chicago
     description: >-
-      Verizon's Chicago 5G flagship, made from the ground up at 140, Verizon's in-house agency. The store was sequenced like a story: passive displays at the door, motion-triggered moments and directional audio mid-floor, devices to hold, and slow-motion lifestyle footage at the back.
+      The Chicago flagship was developed at 140, Verizon’s in-house agency, as a sequence of
+      encounters with 5G. Passive displays at the entrance gave way to motion-triggered content,
+      directional sound and devices visitors could handle. Towards the rear of the store, the
+      explanatory material gave way to slow-moving lifestyle footage.
     image_tags:
       - campaign
       - documentation
