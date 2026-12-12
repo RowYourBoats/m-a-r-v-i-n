@@ -51,9 +51,19 @@ Mirror semantics: adds new bullets, overwrites changed ones, deletes repo bullet
 
 Authored in Kept. Lists which presentations a record *may* appear in: `resume`, `cv`, `project`. Eligibility, not selection — a project page still links its records explicitly (see [Project records](/wiki/project-records)). `views: []` = archive-only. A missing `views` field is treated as eligible everywhere. The schema is a strict enum, so a typo fails the build.
 
-`/resume` shows a bullet when its views include `resume` or `cv` (the table serves both). Project-only records stay off it.
+## `/resume` views
 
-## `/resume` rendering
+One page, three presentations of the same records, each with its own URL:
+
+| URL | View | Selection | Presentation |
+|---|---|---|---|
+| `/resume` | resume | `views` includes `resume` | Experience grouped by institution (role row with its role scope, then that role's projects), Teaching, Education, Skills, Awards. Shortest size per record. No filters, search or sorting. |
+| `/resume?view=cv` | cv | `views` includes `cv` | Education, Teaching, Exhibitions, Publications & Writing, Talks, Awards, then Professional Practice (roles listed without the role paragraph, projects short), Skills. No filters. |
+| `/resume?view=all` | all | `views` includes `resume` or `cv` | The full table below, with search, company/category filters, size selector and column sorting. |
+
+Views are editorial; categories are only groupings within them. Section order for résumé and CV is `VIEW_SECTIONS` in `src/pages/resume.astro`. Within a role, projects follow the bullet's `order`, then filename. Role rows link their institution to its umbrella page (or single project page).
+
+## `/resume?view=all` rendering
 
 Section classification:
 

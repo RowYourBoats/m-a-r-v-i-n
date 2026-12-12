@@ -597,6 +597,20 @@ video {
   font-weight: 400;
   margin-bottom: 0.25em;
 }
+/* Résumé / CV / All: the page's primary views, styled like the Work filter
+   bar (lowercase, accent on the current one). Links, so each view has a URL. */
+.cv-views {
+  font-size: 1em;
+  font-weight: 400;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--pad);
+  margin-bottom: 0.25em;
+  text-transform: lowercase;
+}
+.cv-views a[aria-current="page"] {
+  color: var(--color-accent);
+}
 .cv-sub {
   font-size: 0.75em;
   opacity: 0.4;

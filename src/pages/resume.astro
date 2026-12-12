@@ -7,9 +7,17 @@ import umbrellasData from "@/data/umbrellas.json";
 import projectsData from "@/data/projects.json";
 import manifest from "@/data/manifest.json";
 
-// The table serves both the résumé and the CV, so a bullet shows if it is
-// eligible for either. Project-only and archive-only (`views: []`) records
-// stay out; records with no `views` field at all are treated as eligible.
+// Three presentations of the same records, one interface: `?view=resume`
+// (default), `?view=cv`, `?view=all`. A view decides selection, grouping,
+// ordering, description length and which controls appear; the records and
+// the table stay the same. Eligibility comes from each bullet's Kept `views`.
+// All = everything eligible for the résumé or the CV (project-only and
+// `views: []` records stay out). No `views` field = eligible everywhere.
+const VIEWS = ["resume", "cv", "all"] as const;
+type View = (typeof VIEWS)[number];
+const viewParam = Astro.url.searchParams.get("view") || "";
+const view: View = (VIEWS as readonly string[]).includes(viewParam) ? (viewParam as View) : "resume";
+const VIEW_LABEL: Record<View, string> = { resume: "resume", cv: "cv", all: "all" };
 const TABLE_VIEWS = ["resume", "cv"] as const;
 // Records listed on an umbrella page (`page: true`; role scopes, mostly) link
 // their "where" cell to it, when that page exists for this visitor.
@@ -81,6 +89,7 @@ type Bullet = {
   tags: string[];
   text: string;
   order?: number;
+  views?: string[];
 };
 
 const bullets: Bullet[] = raw.flatMap((entry) => {
@@ -93,6 +102,7 @@ const bullets: Bullet[] = raw.flatMap((entry) => {
     date: entry.data.date || "",
     tags: (entry.data.tags || []).map(cleanTag),
     order: entry.data.order,
+    views: entry.data.views,
   };
   const parsed = parseBody(entry.body || "");
   const hasSized = parsed.sized.small.length || parsed.sized.medium.length || parsed.sized.large.length;
@@ -125,6 +135,8 @@ type Row = {
   how: string;
   tags: string[];
   order?: number;
+  // Explicit link for the "where" cell (résumé/CV role rows).
+  href?: string;
 };
 
 const normalizeWork = (b: Bullet): Row => ({
@@ -141,7 +153,9 @@ const normalizeWork = (b: Bullet): Row => ({
   order: b.order,
 });
 
-const DATE_PAT = /(?:January|February|March|April|May|June|July|August|September|October|November|December|Spring|Fall|Summer|Winter)\s+\d{4}|\b\d{4}\b/;
+// A date, or a year range ("2011–2013", "2014–present"), so a range isn't split
+// into a "when" year and a stray "–2013" in the next cell.
+const DATE_PAT = /(?:January|February|March|April|May|June|July|August|September|October|November|December|Spring|Fall|Summer|Winter)\s+\d{4}|\b\d{4}(?:\s*[–-]\s*(?:\d{4}|present))?\b/i;
 
 // Exhibition/publication bullets follow `<title>, <venue>, <location>, <date>.
 // <description>`. The title is the leading emphasis-wrapped span (**…**, *…*,
@@ -150,7 +164,7 @@ const DATE_PAT = /(?:January|February|March|April|May|June|July|August|September
 const normalizeExhibition = (b: Bullet): Row => {
   const text = (b.text || "").trim();
   let what = "", rest = "";
-  const em = text.match(/^(\*{1,3}.+?\*{1,3})\s*[,—–-]?\s*([\s\S]*)$/);
+  const em = text.match(/^(\*{1,3}.+?\*{1,3})\s*[,.—–-]?\s*([\s\S]*)$/);
   if (em) {
     what = em[1];
     rest = em[2].trim();
@@ -171,7 +185,9 @@ const normalizeExhibition = (b: Bullet): Row => {
     when = dm[0];
     how = rest.slice(dm.index! + dm[0].length).replace(/^[.,\s]+/, "").trim();
   } else {
-    where = rest.replace(/[.\s]+$/, "").trim();
+    // No date: a short remainder is a venue, a sentence is a description.
+    if (rest.length > 60) how = rest;
+    else where = rest.replace(/[.\s]+$/, "").trim();
   }
   return {
     id: b.id, bulletId: b.bulletId, size: b.size, group: "",
@@ -193,7 +209,13 @@ const normalizeEducation = (b: Bullet): Row => {
     where = a?.trim() || "";
     what = b2?.trim() || "";
   }
-  return { id: b.id, bulletId: b.bulletId, size: b.size, group: "", where, when, whenSort: dateSortKey(when), what, how: "", tags: b.tags, order: b.order };
+  // Most education bullets end ", 2013" / ", Spring 2011" instead of " — 2013".
+  let date = when;
+  if (!date) {
+    const tail = what.match(/,\s*([^,]*\d{4}[^,]*)$/);
+    if (tail) { date = tail[1].trim(); what = what.slice(0, tail.index).trim(); }
+  }
+  return { id: b.id, bulletId: b.bulletId, size: b.size, group: "", where, when: date, whenSort: dateSortKey(date), what, how: "", tags: b.tags, order: b.order };
 };
 
 const normalizeSkill = (b: Bullet): Row => {
@@ -275,6 +297,87 @@ for (const sec of sections) {
   }
 }
 
+// ---- Résumé and CV ----
+// Both read short: each record shows once, at the shortest size it has.
+// Experience is grouped by institution — the role row, then that role's
+// projects — instead of the All table's separate Roles / Projects sections.
+const inView = (b: Bullet) => !b.views || b.views.includes(view);
+const shortest = (list: Bullet[]): Bullet[] => {
+  const byRecord = new Map<string, Bullet[]>();
+  for (const b of list) byRecord.set(b.bulletId, [...(byRecord.get(b.bulletId) || []), b]);
+  return [...byRecord.values()].flatMap((rows) => {
+    for (const size of ["small", "medium", "large", ""]) {
+      const hit = rows.filter((r) => r.size === size);
+      if (hit.length) return hit;
+    }
+    return rows;
+  });
+};
+const sortDated = (rows: Row[]) =>
+  rows.sort((a, b) => {
+    const d = (b.whenSort || "").localeCompare(a.whenSort || "");
+    if (d !== 0) return d;
+    return (a.order ?? Infinity) - (b.order ?? Infinity);
+  });
+
+const practiceRows = (list: Bullet[], roleText: boolean): Row[] => {
+  const exp = shortest(list.filter((b) => b.category === "experience"));
+  const isRole = (b: Bullet) => b.size === "large" && !b.project;
+  const byCompany = new Map<string, { roles: Bullet[]; projects: Bullet[]; start: string }>();
+  for (const b of exp) {
+    const g = byCompany.get(b.company) ?? { roles: [], projects: [], start: "" };
+    (isRole(b) ? g.roles : g.projects).push(b);
+    if (dateSortKey(b.date) > g.start) g.start = dateSortKey(b.date);
+    byCompany.set(b.company, g);
+  }
+  const rows: Row[] = [];
+  for (const [, g] of [...byCompany].sort((a, b) => b[1].start.localeCompare(a[1].start))) {
+    for (const r of g.roles) {
+      rows.push({ ...normalizeWork(r), what: r.role, how: roleText ? normalizeWork(r).how : "", href: roleHref(r.bulletId) });
+    }
+    g.projects.sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity));
+    g.projects.forEach((p, i) => {
+      const row = normalizeWork(p);
+      // Under a role row the institution and dates are already given.
+      const lead = g.roles.length === 0 && i === 0;
+      rows.push({
+        ...row,
+        where: lead ? row.where : "",
+        when: lead ? row.when : "",
+        whenSort: lead ? row.whenSort : "",
+        // An unnamed project would just repeat the role above it.
+        what: p.project || (lead ? p.role : ""),
+      });
+    });
+  }
+  return rows;
+};
+
+const byCats = (cats: string[], normalize: (b: Bullet) => Row) =>
+  sortDated(shortest(bullets.filter((b) => inView(b) && cats.includes(b.category))).map(normalize));
+
+const VIEW_SECTIONS: Record<"resume" | "cv", () => Section[]> = {
+  resume: () => [
+    { label: "Experience", rows: practiceRows(bullets.filter(inView), true), hasSizer: false },
+    { label: "Teaching", rows: byCats(["teaching"], normalizeTeaching), hasSizer: false },
+    { label: "Education", rows: byCats(["education"], normalizeEducation), hasSizer: false },
+    { label: "Skills", rows: shortest(bullets.filter((b) => inView(b) && b.category === "skill")).map(normalizeSkill), hasSizer: false },
+    { label: "Awards", rows: byCats(["award"], normalizeAward), hasSizer: false },
+  ],
+  cv: () => [
+    { label: "Education", rows: byCats(["education"], normalizeEducation), hasSizer: false },
+    { label: "Teaching", rows: byCats(["teaching"], normalizeTeaching), hasSizer: false },
+    { label: "Exhibitions", rows: byCats(["exhibition"], normalizeExhibition), hasSizer: false },
+    { label: "Publications & Writing", rows: byCats(["publication", "writing"], normalizeExhibition), hasSizer: false },
+    { label: "Talks", rows: byCats(["talks"], normalizeExhibition), hasSizer: false },
+    { label: "Awards", rows: byCats(["award"], normalizeAward), hasSizer: false },
+    { label: "Professional Practice", rows: practiceRows(bullets.filter(inView), false), hasSizer: false },
+    { label: "Skills", rows: shortest(bullets.filter((b) => inView(b) && b.category === "skill")).map(normalizeSkill), hasSizer: false },
+  ],
+};
+const shownSections: Section[] =
+  view === "all" ? sections : VIEW_SECTIONS[view]().filter((sec) => sec.rows.length > 0);
+
 const companies = [...new Set(bullets.filter((b) => b.category !== "teaching").map((b) => b.company).filter(Boolean))].sort();
 
 // Curated dropdown options. Mirrors the on-page sections so two categories
@@ -288,19 +391,26 @@ const categoryOptions: { value: string; label: string }[] = [
   { value: "skill", label: "skills" },
 ];
 const total = sections.reduce((n, s) => n + s.rows.length, 0);
+const isAll = view === "all";
+const pageTitle = { resume: "Resume", cv: "CV", all: "Resume, CV & archive" }[view] + " — Marvin de Jong";
 const hasSizes = bullets.some((b) => b.size);
 ---
 
-<Base title="Resume — Marvin de Jong" section="resume">
+<Base title={pageTitle} section="resume">
   <div class="page-intro prose">
     <IntroContent />
   </div>
 
   <div class="cv-head">
-    <h1 class="cv-title">table</h1>
-    <p class="cv-sub">{total} bullets</p>
+    <h1 class="cv-views">
+      {VIEWS.map((v) => (
+        <a href={v === "resume" ? "/resume" : `/resume?view=${v}`} aria-current={v === view ? "page" : undefined}>{VIEW_LABEL[v]}</a>
+      ))}
+    </h1>
+    {isAll && <p class="cv-sub">{total} bullets</p>}
   </div>
 
+  {isAll && (
   <div class="cv-filters">
     <input type="text" id="cv-search" placeholder="search" autocomplete="off" />
     <select id="cv-company">
@@ -319,9 +429,10 @@ const hasSizes = bullets.some((b) => b.size);
       </select>
     )}
   </div>
+  )}
 
   <div class="cv-table-wrap">
-    <table class="cv-table" id="cv-table">
+    <table class={`cv-table cv-table--${view}`} id="cv-table" data-view={view}>
       <colgroup>
         <col class="cv-col-where" />
         <col class="cv-col-when" />
@@ -330,14 +441,13 @@ const hasSizes = bullets.some((b) => b.size);
       </colgroup>
       <thead>
         <tr>
-          <th data-col="0">where<span class="cv-sort-arrow"></span></th>
-          <th data-col="1">when<span class="cv-sort-arrow"></span></th>
-          <th data-col="2">what<span class="cv-sort-arrow"></span></th>
-          <th data-col="3">how<span class="cv-sort-arrow"></span></th>
+          {["where", "when", "what", "how"].map((h, i) =>
+            isAll ? <th data-col={i}>{h}<span class="cv-sort-arrow"></span></th> : <th>{h}</th>
+          )}
         </tr>
       </thead>
       <tbody>
-        {sections.map((sec) => (
+        {shownSections.map((sec) => (
           <>
             <tr class="cv-section-row" data-section={sec.label}>
               <td colspan="4">
@@ -355,9 +465,9 @@ const hasSizes = bullets.some((b) => b.size);
                 data-bullet-id={r.bulletId}
               >
                 <td>
-                  {(sec.label === "Roles" ? roleHref(r.bulletId) : umbrellaHrefFor.get(r.bulletId)) ? (
+                  {(isAll ? (sec.label === "Roles" ? roleHref(r.bulletId) : umbrellaHrefFor.get(r.bulletId)) : r.href) && r.where ? (
                     <a
-                      href={sec.label === "Roles" ? roleHref(r.bulletId) : umbrellaHrefFor.get(r.bulletId)}
+                      href={isAll ? (sec.label === "Roles" ? roleHref(r.bulletId) : umbrellaHrefFor.get(r.bulletId)) : r.href}
                       set:html={formatInline(r.where)}
                     />
                   ) : (
@@ -489,6 +599,8 @@ const hasSizes = bullets.some((b) => b.size);
       var categorySel = document.getElementById("cv-category");
 
       function applyFilters() {
+        // Résumé and CV have no filter controls: their selection is editorial.
+        if (!searchBox) return;
         var q = (searchBox.value || "").toLowerCase().trim();
         var company = companySel.value;
         var category = categorySel.value;
