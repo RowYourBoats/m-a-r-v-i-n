@@ -248,7 +248,7 @@ console.log(`projects.json: ${Object.keys(projects).length} projects →`, path.
 const allTags = new Set();
 const allClients = new Set();
 for (const p of Object.values(projects)) {
-  if (p.snapshot_only) continue; // exclude from primary filter schema
+  if (p.snapshot_only || p.draft) continue; // exclude from primary filter schema (drafts are unpublished)
   for (const f of FACETS) {
     for (const v of asArray(p[f])) if (v) allTags.add(v);
   }
