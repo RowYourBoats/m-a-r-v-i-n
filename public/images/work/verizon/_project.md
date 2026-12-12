@@ -18,7 +18,6 @@ description: >-
   across creative for 5G campaigns, new store concepts, and retail innovation in Verizon's 6,800+ retail locations —
   from concept through executive review, with final proposals prototyped in a mock-up store at HQ.
 page: true
-draft: true
 records:
   - id: "867e26"
     relationship: contextual

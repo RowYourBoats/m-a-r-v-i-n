@@ -17,7 +17,6 @@ characteristic: []
 personal: false
 description: ""
 page: true
-draft: true
 records:
   - id: "aa9ee6"
     relationship: contextual
