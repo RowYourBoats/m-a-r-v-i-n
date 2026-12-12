@@ -22,7 +22,12 @@ const TABLE_VIEWS = ["resume", "cv"] as const;
 // Records listed on an umbrella page (`page: true`; role scopes, mostly) link
 // their "where" cell to it, when that page exists for this visitor.
 const umbrellaHrefFor = new Map<string, string>();
+// Every record listed on an umbrella, draft or not: such a record belongs to
+// its umbrella page and must never fall back to a single project page (the
+// studio role is also linked from OPPO, which is not its home).
+const onUmbrella = new Set<string>();
 for (const u of Object.values(umbrellasData as Record<string, any>)) {
+  for (const r of u.records || []) onUmbrella.add(String(r.id));
   if (u.draft && !import.meta.env.DEV) continue;
   for (const r of u.records || []) umbrellaHrefFor.set(String(r.id), `/projects/${u.slug}`);
 }
@@ -36,7 +41,8 @@ for (const p of Object.values(projectsData as Record<string, any>)) {
   for (const r of p.records || []) pagesFor.set(String(r.id), [...(pagesFor.get(String(r.id)) || []), `/projects/${p.slug}`]);
 }
 const roleHref = (id: string) =>
-  umbrellaHrefFor.get(id) ?? (pagesFor.get(id)?.length === 1 ? pagesFor.get(id)![0] : undefined);
+  umbrellaHrefFor.get(id) ??
+  (!onUmbrella.has(id) && pagesFor.get(id)?.length === 1 ? pagesFor.get(id)![0] : undefined);
 
 const raw = await getCollection(
   "bullets",
