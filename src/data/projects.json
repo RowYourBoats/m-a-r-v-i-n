@@ -2503,6 +2503,112 @@
     "videos": [],
     "umbrella": "studio"
   },
+  "studio-google-boutique-retail": {
+    "name": "Google Boutique Retail Concept",
+    "slug": "studio-google-boutique-retail",
+    "client": "m-a-r-v-i-n studio",
+    "aliases": [
+      "m-a-r-v-i-n studio",
+      "m-a-r-v-i-n (studio)"
+    ],
+    "date_range": "2015-present",
+    "roles": [
+      "Creative Director / Owner"
+    ],
+    "category": "experience",
+    "image_folders": [
+      "work/studio/google-boutique-retail"
+    ],
+    "market": "b2b",
+    "project_type": [
+      "publication-design"
+    ],
+    "sector": "design-studio",
+    "characteristic": [
+      "real-time"
+    ],
+    "role": null,
+    "scale": null,
+    "image_tags": [],
+    "lead_images": [],
+    "cover": "",
+    "order": [],
+    "personal": false,
+    "snapshot_only": false,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": false,
+    "draft": true,
+    "description": "",
+    "records": [
+      {
+        "id": "838e33",
+        "relationship": "direct",
+        "fallback": "large"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Creative Direction",
+        "name": "Marvin de Jong"
+      }
+    ],
+    "videos": [],
+    "umbrella": "studio"
+  },
+  "studio-google-xr-space": {
+    "name": "Google XR Experience Space",
+    "slug": "studio-google-xr-space",
+    "client": "m-a-r-v-i-n studio",
+    "aliases": [
+      "m-a-r-v-i-n studio",
+      "m-a-r-v-i-n (studio)"
+    ],
+    "date_range": "2015-present",
+    "roles": [
+      "Creative Director / Owner"
+    ],
+    "category": "experience",
+    "image_folders": [
+      "work/studio/google-xr-space"
+    ],
+    "market": "b2b",
+    "project_type": [
+      "publication-design"
+    ],
+    "sector": "design-studio",
+    "characteristic": [
+      "real-time"
+    ],
+    "role": null,
+    "scale": null,
+    "image_tags": [],
+    "lead_images": [],
+    "cover": "",
+    "order": [],
+    "personal": false,
+    "snapshot_only": false,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": false,
+    "draft": true,
+    "description": "",
+    "records": [
+      {
+        "id": "ab82bb",
+        "relationship": "direct",
+        "fallback": "large"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Creative Direction",
+        "name": "Marvin de Jong"
+      }
+    ],
+    "videos": [],
+    "umbrella": "studio"
+  },
   "verizon-5G-campaigns": {
     "name": "5G Campaigns",
     "slug": "verizon-5G-campaigns",

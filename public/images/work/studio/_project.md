@@ -161,4 +161,20 @@ projects:
     image_tags:
       - editorial
       - publication-design
+  # Confidential: draft pages with no images. Publish only if Google takes
+  # the work forward (then add images and remove draft).
+  google-boutique-retail:
+    name: Google Boutique Retail Concept
+    draft: true
+    records:
+      - id: "838e33"
+        relationship: direct
+        fallback: large
+  google-xr-space:
+    name: Google XR Experience Space
+    draft: true
+    records:
+      - id: "ab82bb"
+        relationship: direct
+        fallback: large
 ---
