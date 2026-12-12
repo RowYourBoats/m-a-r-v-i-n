@@ -354,6 +354,8 @@ const items = curatedCatalogue.map((raw) => {
   // Project-level unlisted: hide all items from the Work/Practice index but
   // keep /projects/[slug] reachable (e.g. for share links).
   if (proj?.unlisted) item.hidden_from_feed = true;
+  // Draft: page is dev-only, so its items never reach the feeds either.
+  if (proj?.draft) item.hidden_from_feed = true;
   // Project-level pin: float all of this project's items to the top of the
   // index feed, as one cluster. The page-level sort handles ordering — see
   // src/lib/feed-sort.ts.
@@ -465,7 +467,7 @@ for (const [slug, proj] of Object.entries(registry)) {
       projectTags: projectTagsFor(proj),
       year: vidYear,
       personal: !!proj.personal,
-      hidden_from_feed: !!proj.unlisted,
+      hidden_from_feed: !!proj.unlisted || !!proj.draft,
       pinned: !!proj.pinned,
     }));
   }

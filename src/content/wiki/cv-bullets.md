@@ -17,6 +17,7 @@ role: Global Brand Designer
 project: Picnic — the Herman Miller Design System (brand pillar)
 date: May 2017 – June 2019
 id: d91fb7                  # 6-char hex — matches filename suffix
+views: [resume, cv, project] # eligibility — see below
 order: 1                    # optional — lifts this bullet within a same-date group
 tags:
   - brand-standards
@@ -45,6 +46,12 @@ npm run sync-bullets -- --apply # mirror into src/content/bullets
 ```
 
 Mirror semantics: adds new bullets, overwrites changed ones, deletes repo bullets no longer in the source (so renames propagate). Source resolves from `--src=<path>`, then `$BULLETS_SRC`, then the default `G:\My Drive\Claude Coding\Kept-Data\input\bullets` (Windows). On Mac, pass `--src`. No junction or symlink needed.
+
+## `views` (eligibility)
+
+Authored in Kept. Lists which presentations a record *may* appear in: `resume`, `cv`, `project`. Eligibility, not selection — a project page still links its records explicitly (see [Project records](/wiki/project-records)). `views: []` = archive-only. A missing `views` field is treated as eligible everywhere. The schema is a strict enum, so a typo fails the build.
+
+`/resume` shows a bullet when its views include `resume` or `cv` (the table serves both). Project-only records stay off it.
 
 ## `/resume` rendering
 

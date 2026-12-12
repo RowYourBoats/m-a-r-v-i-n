@@ -110,7 +110,30 @@ export function projectOnlyFields(z) {
     snapshot_only: z.boolean().optional(),
     chronological: z.boolean().optional(),
     unlisted: z.boolean().optional(),
+    // Ready but unpublished: the page renders in dev, 404s in production, and
+    // its items stay out of the feeds. Not inherited by sub-projects.
+    draft: z.boolean().optional(),
+    // Umbrella only: give the umbrella its own page at /projects/<slug>,
+    // listing its sub-projects. Sub-project pages then link their client name
+    // to it.
+    page: z.boolean().optional(),
     description: z.string().optional(),
+    // Links to Kept records (bullets) by their 6-char id. Relationships are
+    // data, not prose: nothing here renders text on its own. The one exception
+    // is `fallback` — that record's text at that size stands in for the
+    // description when the description is empty. See src/content/wiki/project-records.md.
+    records: z
+      .array(
+        z
+          .object({
+            // Coerce: an all-digit id (`246808`) parses as a YAML number.
+            id: z.coerce.string().regex(/^[0-9a-f]{6}$/, "expected a 6-char bullet id"),
+            relationship: z.enum(["direct", "contextual", "adjacent"]),
+            fallback: z.enum(["small", "medium", "large"]).optional(),
+          })
+          .strict(),
+      )
+      .optional(),
     // Umbrella sub-project map. Each value is itself a project-shaped record;
     // validated loosely here (the fan-out in build-projects.mjs owns the detail),
     // with sub-entries validated separately by that script.

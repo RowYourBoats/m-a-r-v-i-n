@@ -3,6 +3,8 @@ import { Image } from "astro:assets";
 import Base from "@/layouts/Base.astro";
 import manifest from "@/data/manifest.json";
 import projectsData from "@/data/projects.json";
+import umbrellasData from "@/data/umbrellas.json";
+import { recordText, type Size } from "@/lib/bullet-text";
 import { getCollection, render } from "astro:content";
 import { orderItems } from "@/lib/order-items";
 import { formatInline } from "@/lib/format-inline";
@@ -14,6 +16,33 @@ const { projects, items: allManifestItems } = manifest as any;
 // entry — so an image-less project still resolves rather than redirecting on a
 // missing manifest entry.
 const projectFull = (projectsData as any)[slug!];
+const isDev = import.meta.env.DEV;
+
+// Drafts (`draft: true`) are ready-but-unpublished: full render in dev, 404 in
+// production. Same gate as /wiki.
+const visible = (entry: any) => !!entry && (!entry.draft || isDev);
+
+// Kept records by bullet id, for the description fallback.
+const bulletsById = new Map(
+  (await getCollection("bullets")).map((e) => [String(e.data.id ?? ""), e.body || ""]),
+);
+
+// The page's prose: its authored description wins. Only when that is empty
+// does a record marked `fallback: <size>` supply text. Records never add
+// prose beyond that; the links are data for navigation.
+const descriptionParas = (entry: any): string[] => {
+  const own = (entry?.description || "").trim();
+  if (own) return own.split(/\n\s*\n/).map((p: string) => p.trim());
+  const fb = (entry?.records || []).find((r: any) => r.fallback);
+  if (!fb) return [];
+  return recordText(bulletsById.get(fb.id) || "", fb.fallback as Size);
+};
+
+// Umbrella page (`page: true` on an umbrella _project.md): its own prose plus
+// the list of its sub-projects. A sub-project is listed when its page would
+// render for this visitor.
+const umbrellaPage = (umbrellasData as any)[slug!] ?? null;
+if (umbrellaPage && !visible(umbrellaPage)) return new Response("not found", { status: 404 });
 
 // Two render modes, in precedence order:
 //   1. Markdown doc — a `_project.md` with `layout: doc`, rendered via the
@@ -37,15 +66,35 @@ const DocContent = docEntry ? (await render(docEntry)).Content : null;
 // manifest is stale. Anything else without a doc body or manifest record
 // (unknown slug, no published images) redirects too.
 const project = projects[slug!];
-if (projectFull?.snapshot_only || (!docEntry && !project)) return Astro.redirect("/work");
+if (projectFull?.draft && !isDev) return new Response("not found", { status: 404 });
+// A draft may have no images yet: it still renders (header only) in dev.
+if (!umbrellaPage && (projectFull?.snapshot_only || (!docEntry && !project && !projectFull?.draft))) {
+  return Astro.redirect("/work");
+}
+
+const umbrellaChildren = umbrellaPage
+  ? Object.values(projectsData as any).filter(
+      (p: any) =>
+        p.umbrella === umbrellaPage.slug &&
+        visible(p) &&
+        !p.unlisted &&
+        !p.snapshot_only &&
+        (projects[p.slug] || p.draft),
+    )
+  : [];
+
+// Sub-project → its umbrella page, when that page exists for this visitor.
+const parentUmbrella = projectFull?.umbrella ? (umbrellasData as any)[projectFull.umbrella] : null;
+const umbrellaHref = visible(parentUmbrella) ? `/projects/${parentUmbrella.slug}` : null;
+const paras = descriptionParas(projectFull ?? project);
 
 // manifest.projects drops `image_folders`, so the tier (work / practice /
 // tools / teaching) comes from projects.json. Practice and tools (folded into
 // Practice) light up Practice; everything else belongs to /work.
-const tier = projectFull?.image_folders?.[0]?.split("/")[0] ?? "work";
+const tier = umbrellaPage?.tier ?? projectFull?.image_folders?.[0]?.split("/")[0] ?? "work";
 const navSection = tier === "practice" || tier === "tools" ? "practice" : "work";
 
-const pageTitle = `${docEntry ? projectFull.name : project.title} — Marvin de Jong`;
+const pageTitle = `${umbrellaPage ? umbrellaPage.name : docEntry || !project ? projectFull.name : project.title} — Marvin de Jong`;
 
 // Order media by the explicit `order` list from _project.md (surfaced through
 // projects.json by build-projects.mjs), then alphabetically by filename/title.
@@ -86,15 +135,30 @@ if (mainTag) {
 ---
 
 <Base title={pageTitle} section={navSection}>
-  {docEntry && DocContent ? (
+  {umbrellaPage ? (
+    <article>
+      <header class="project-header">
+        <h1>{umbrellaPage.name}</h1>
+        {descriptionParas(umbrellaPage).length > 0 && (
+          <div class="description">
+            {descriptionParas(umbrellaPage).map((para: string) => <p set:html={formatInline(para)} />)}
+          </div>
+        )}
+        <p class="detail-meta">{umbrellaPage.date_range}</p>
+      </header>
+      <ul class="umbrella-projects">
+        {umbrellaChildren.map((p: any) => (
+          <li><a href={`/projects/${p.slug}`} set:html={formatInline(p.name)} /></li>
+        ))}
+      </ul>
+    </article>
+  ) : docEntry && DocContent ? (
     <article class="appdoc-page">
       <header class="project-header">
         <h1>{projectFull.name}</h1>
-        {projectFull.description && (
+        {paras.length > 0 && (
           <div class="description">
-            {projectFull.description.split(/\n\s*\n/).map((para: string) => (
-              <p set:html={formatInline(para.trim())} />
-            ))}
+            {paras.map((para: string) => <p set:html={formatInline(para)} />)}
           </div>
         )}
       </header>
@@ -112,15 +176,18 @@ if (mainTag) {
   ) : (
     <Fragment>
       <header class="project-header">
-        <h1>{project.title}</h1>
-        {project.description && (
+        <h1>{project?.title ?? projectFull.name}</h1>
+        {paras.length > 0 && (
           <div class="description">
-            {project.description.split(/\n\s*\n/).map((para: string) => (
-              <p set:html={formatInline(para.trim())} />
-            ))}
+            {paras.map((para: string) => <p set:html={formatInline(para)} />)}
           </div>
         )}
-        {project.client && <p class="detail-meta">{project.client}{project.year ? ` — ${project.year}` : ""}</p>}
+        {(project?.client ?? projectFull?.client) && (
+          <p class="detail-meta">
+            {umbrellaHref ? <a href={umbrellaHref}>{project?.client ?? projectFull.client}</a> : (project?.client ?? projectFull.client)}
+            {project?.year ? ` — ${project.year}` : ""}
+          </p>
+        )}
       </header>
 
       <div class="project-media">
@@ -151,7 +218,7 @@ if (mainTag) {
         ))}
       </div>
 
-      {project.credits && project.credits.length > 0 && (
+      {project?.credits && project.credits.length > 0 && (
         <div class="detail-credits">
           {project.credits.map((c: any) => (
             <div><span class="detail-credit-role">{c.role}</span> {c.name}</div>

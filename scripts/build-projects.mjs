@@ -61,6 +61,31 @@ const cataloguePath = path.join(root, "public/images/image_catalogue.json");
 const FACETS = ["market", "project_type", "sector", "characteristic"];
 const asArray = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
 
+// Kept record links. Ids normalise to strings (an all-digit id parses as a
+// YAML number). Every id must name a real bullet, and an entry may designate
+// at most one fallback — checked after the fan-out, failing like fmErrors.
+const bulletsDir = path.join(root, "src/content/bullets");
+const bulletIds = new Set(
+  fs.existsSync(bulletsDir)
+    ? fs.readdirSync(bulletsDir)
+        .filter((f) => f.endsWith(".md") && !f.startsWith("_"))
+        .map((f) => {
+          const m = fs.readFileSync(path.join(bulletsDir, f), "utf8").match(/^id:\s*['"]?([^'"\s]+)/m);
+          return m ? m[1] : null;
+        })
+        .filter(Boolean)
+    : [],
+);
+const recordErrors = [];
+const normRecords = (records, label) => {
+  const out = (records || []).map((r) => ({ ...r, id: String(r.id) }));
+  for (const r of out) {
+    if (!bulletIds.has(r.id)) recordErrors.push(`  ${label}: record ${r.id} — no bullet with this id`);
+  }
+  if (out.filter((r) => r.fallback).length > 1) recordErrors.push(`  ${label}: more than one fallback record`);
+  return out;
+};
+
 function parseFrontmatter(text) {
   const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!match) return { data: {}, body: "" };
@@ -71,6 +96,10 @@ function parseFrontmatter(text) {
 
 const TIERS = ["work", "practice", "tools", "teaching"];
 const projects = {};
+// Umbrellas that opt into their own page (`page: true`). Sub-projects are
+// found through their `umbrella` field in projects.json; this holds only the
+// umbrella's own fields.
+const umbrellas = {};
 
 for (const tier of TIERS) {
   const tierDir = path.join(imagesDir, tier);
@@ -132,11 +161,29 @@ for (const tier of TIERS) {
           chronological: subEntry.chronological === true || umbrella.chronological === true,
           unlisted: subEntry.unlisted === true || umbrella.unlisted === true,
           pinned: subEntry.pinned === true || umbrella.pinned === true,
+          draft: subEntry.draft === true,
           description: subEntry.description || "",
+          records: normRecords(subEntry.records, `${tier}/${clientEntry.name} > ${subKey}`),
           credits: subEntry.credits || umbrella.credits || [],
           videos: subEntry.videos || [],
           umbrella: umbrellaSlug,
         };
+      }
+      if (umbrella.page === true) {
+        umbrellas[umbrellaSlug] = {
+          name: umbrella.name || clientEntry.name,
+          slug: umbrellaSlug,
+          client: umbrella.client || clientEntry.name,
+          date_range: umbrella.date_range || "",
+          roles: umbrella.roles || [],
+          tier,
+          draft: umbrella.draft === true,
+          description: umbrella.description || "",
+          records: normRecords(umbrella.records, `${tier}/${clientEntry.name}`),
+        };
+      } else if (umbrella.records) {
+        // Umbrella-level records with no page still validate.
+        normRecords(umbrella.records, `${tier}/${clientEntry.name}`);
       }
     } else {
       // Simple project: the client folder is the project.
@@ -158,7 +205,9 @@ for (const tier of TIERS) {
         chronological: umbrella.chronological === true,
         unlisted: umbrella.unlisted === true,
         pinned: umbrella.pinned === true,
+        draft: umbrella.draft === true,
         description: umbrella.description || body || "",
+        records: normRecords(umbrella.records, `${tier}/${clientEntry.name}`),
         credits: umbrella.credits || [],
         videos: umbrella.videos || [],
       };
@@ -175,7 +224,19 @@ if (fmErrors.length) {
   process.exit(1);
 }
 
+for (const slug of Object.keys(umbrellas)) {
+  if (projects[slug]) recordErrors.push(`  umbrella page "${slug}" collides with a project slug`);
+}
+if (recordErrors.length) {
+  console.error(`\n✖ ${recordErrors.length} record link issue(s):`);
+  console.error(recordErrors.join("\n"));
+  process.exit(1);
+}
+
 fs.writeFileSync(projectsPath, JSON.stringify(projects, null, 2) + "\n");
+const umbrellasPath = path.join(root, "src/data/umbrellas.json");
+fs.writeFileSync(umbrellasPath, JSON.stringify(umbrellas, null, 2) + "\n");
+console.log(`umbrellas.json: ${Object.keys(umbrellas).length} umbrella page(s) →`, path.relative(root, umbrellasPath));
 console.log(`projects.json: ${Object.keys(projects).length} projects →`, path.relative(root, projectsPath));
 
 // Schema: filter buttons on /archive draw from one flat list (no grouping
