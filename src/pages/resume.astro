@@ -3,11 +3,20 @@ import Base from "@/layouts/Base.astro";
 import { getCollection, getEntry, render } from "astro:content";
 import { formatInline } from "@/lib/format-inline";
 import { parseBody, stripRoleScopePrefix } from "@/lib/bullet-text";
+import umbrellasData from "@/data/umbrellas.json";
 
 // The table serves both the résumé and the CV, so a bullet shows if it is
 // eligible for either. Project-only and archive-only (`views: []`) records
 // stay out; records with no `views` field at all are treated as eligible.
 const TABLE_VIEWS = ["resume", "cv"] as const;
+// Records listed on an umbrella page (`page: true`; role scopes, mostly) link
+// their "where" cell to it, when that page exists for this visitor.
+const umbrellaHrefFor = new Map<string, string>();
+for (const u of Object.values(umbrellasData as Record<string, any>)) {
+  if (u.draft && !import.meta.env.DEV) continue;
+  for (const r of u.records || []) umbrellaHrefFor.set(String(r.id), `/projects/${u.slug}`);
+}
+
 const raw = await getCollection(
   "bullets",
   ({ id, data }) =>
@@ -269,7 +278,7 @@ const total = sections.reduce((n, s) => n + s.rows.length, 0);
 const hasSizes = bullets.some((b) => b.size);
 ---
 
-<Base title="Resume — Marvin de Jong" section="marvin">
+<Base title="Resume — Marvin de Jong" section="resume">
   <div class="page-intro prose">
     <IntroContent />
   </div>
@@ -332,7 +341,13 @@ const hasSizes = bullets.some((b) => b.size);
                 data-group={r.group}
                 data-bullet-id={r.bulletId}
               >
-                <td><Fragment set:html={formatInline(r.where)} /></td>
+                <td>
+                  {umbrellaHrefFor.has(r.bulletId) ? (
+                    <a href={umbrellaHrefFor.get(r.bulletId)} set:html={formatInline(r.where)} />
+                  ) : (
+                    <Fragment set:html={formatInline(r.where)} />
+                  )}
+                </td>
                 <td class="cv-nowrap" data-sort={r.whenSort}>{r.when}</td>
                 <td><Fragment set:html={formatInline(r.what)} /></td>
                 <td><Fragment set:html={formatInline(r.how)} /></td>
