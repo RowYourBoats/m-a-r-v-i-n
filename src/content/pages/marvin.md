@@ -3,7 +3,6 @@ title: Marvin
 sections: 
    - kind: text
      body: "Marvin de Jong is a Dutch graphic designer based in San Francisco. He maintains an independent practice alongside commissioned and in-house design work."
-   - kind: contact
    - kind: filmstrip
      assets:
        - src: https://player.vimeo.com/video/1187652525?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1
