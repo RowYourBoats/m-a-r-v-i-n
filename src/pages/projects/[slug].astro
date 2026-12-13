@@ -174,14 +174,24 @@ const toUIVideoUrl = (url: string) => {
   return params.length ? `${base}?${params.join("&")}` : base;
 };
 
-// 2 related items from OTHER projects sharing the main tag
+// Related: up to 4 OTHER projects sharing the main tag, as plain title links.
+// Only projects whose page renders for this visitor (no unlisted, draft or
+// unrouted ones); ranked by how many of their items carry the tag, then by
+// title, so a page always shows the same links.
 const allItems = (manifest as any).items as any[];
-let related: any[] = [];
+let related: { href: string; title: string }[] = [];
 if (mainTag) {
-  related = allItems
-    .filter((i) => i.project !== slug && i.type === "image" && i.src && (i.tags || []).includes(mainTag))
-    .sort(() => Math.random() - 0.5)
-    .slice(0, 2);
+  const counts = new Map<string, number>();
+  for (const i of allItems) {
+    if (i.project === slug || !(i.tags || []).includes(mainTag)) continue;
+    if (!listable((projectsData as any)[i.project]) || !projects[i.project]) continue;
+    counts.set(i.project, (counts.get(i.project) || 0) + 1);
+  }
+  const titleOf = (s: string) => projects[s]?.title ?? (projectsData as any)[s].name;
+  related = [...counts]
+    .sort((a, b) => b[1] - a[1] || titleOf(a[0]).localeCompare(titleOf(b[0])))
+    .slice(0, 4)
+    .map(([s]) => ({ href: `/projects/${s}`, title: titleOf(s) }));
 }
 ---
 
@@ -313,26 +323,11 @@ if (mainTag) {
       {mainTag && related.length > 0 && (
         <section>
           <p class="detail-meta">More {mainTag}</p>
-          <div class="detail-related">
-            {related.map((s) => (
-              <a href={`/projects/${s.project}`}>
-                {s.width && s.height ? (
-                  <Image
-                    src={s.src}
-                    width={s.width}
-                    height={s.height}
-                    widths={[300, 600, 900]}
-                    sizes="300px"
-                    alt={s.description || s.title}
-                    class="detail-related-thumb"
-                    loading="lazy"
-                  />
-                ) : (
-                  <img src={s.src} alt={s.description || s.title} class="detail-related-thumb" loading="lazy" />
-                )}
-              </a>
+          <ul class="detail-related">
+            {related.map((r) => (
+              <li><a href={r.href} set:html={formatInline(r.title)} /></li>
             ))}
-          </div>
+          </ul>
         </section>
       )}
     </Fragment>

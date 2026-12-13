@@ -430,23 +430,11 @@ video {
   opacity: 0.5;
 }
 
+/* "More <tag>": project titles as plain links, one per line. */
 .detail-related {
-  column-count: 2;
-  column-gap: var(--pad);
-}
-
-.detail-related-thumb {
-  width: 100%;
-  height: auto;
-  display: block;
-  margin-bottom: var(--pad);
-  break-inside: avoid;
-  cursor: pointer;
-}
-
-.detail-related-thumb:hover {
-  opacity: 0.7;
-  transition: opacity 0.15s;
+  list-style: none;
+  margin: var(--pad-sm) 0 0;
+  padding: 0;
 }
 
 /* ---- Prose (multi-paragraph body copy) ---- */
@@ -878,9 +866,6 @@ video {
     padding: 0;
   }
 
-  .detail-related {
-    column-count: 1;
-  }
 
   .profile--spread {
     grid-template-columns: 1fr;
