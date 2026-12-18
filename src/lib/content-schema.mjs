@@ -131,6 +131,13 @@ export function projectOnlyFields(z) {
     // Ready but unpublished: the page renders in dev, 404s in production, and
     // its items stay out of the feeds. Not inherited by sub-projects.
     draft: z.boolean().optional(),
+    // A project with no images to show: confidential, never built, or its
+    // documentation lost. build-manifest gives it one outlined card with this
+    // word in it, so it can appear in the feeds. It gets a page only when it
+    // has a description (or a Kept `fallback` record); otherwise the card is
+    // not a link. Project-level `selected: true` puts that card in the
+    // Selected cut. See src/content/wiki/content-model.md.
+    placeholder: z.enum(["confidential", "unrealized", "lost"]).optional(),
     // Umbrella only: give the umbrella its own page at /projects/<slug>,
     // listing its sub-projects. Sub-project pages then link their client name
     // to it.

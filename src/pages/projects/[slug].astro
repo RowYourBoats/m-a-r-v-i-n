@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import PlaceholderBox from "@/components/PlaceholderBox.astro";
 import Base from "@/layouts/Base.astro";
 import manifest from "@/data/manifest.json";
 import projectsData from "@/data/projects.json";
@@ -68,13 +69,17 @@ const DocContent = docEntry ? (await render(docEntry)).Content : null;
 const project = projects[slug!];
 if (projectFull?.draft && !isDev) return new Response("not found", { status: 404 });
 // A draft may have no images yet: it still renders (header only) in dev.
-if (!umbrellaPage && (projectFull?.snapshot_only || (!docEntry && !project && !projectFull?.draft))) {
+// A placeholder project with no description has nothing to show (`no_page`).
+if (!umbrellaPage && (projectFull?.snapshot_only || project?.no_page || (!docEntry && !project && !projectFull?.draft))) {
   return Astro.redirect("/work");
 }
 
 // A project gets a card when its page would render for this visitor.
 const listable = (p: any) =>
   !!p && visible(p) && !p.unlisted && !p.snapshot_only && (projects[p.slug] || p.draft);
+// …and it links when that page has something on it: a placeholder project
+// with no description is listed as a plain card, not a link.
+const hasPage = (p: any) => listable(p) && !projects[p.slug]?.no_page;
 const umbrellaChildren = umbrellaPage
   ? Object.values(projectsData as any).filter((p: any) => p.umbrella === umbrellaPage.slug && listable(p))
   : [];
@@ -89,7 +94,7 @@ const coverFor = (p: any) => {
   const byCover = p.cover ? own.find((i: any) => orderKey(i) === p.cover) : undefined;
   return byCover ?? own.find((i: any) => i.selected) ?? own[0] ?? null;
 };
-const projectCard = (p: any) => ({ href: `/projects/${p.slug}`, label: p.name, item: coverFor(p) });
+const projectCard = (p: any) => ({ href: hasPage(p) ? `/projects/${p.slug}` : undefined, label: p.name, item: coverFor(p) });
 
 // An essay card (Kept, Until…): its frontmatter `cover`, else its first
 // uploaded companion image — the same rule as the Practice feed.
@@ -150,14 +155,17 @@ const pageTitle = `${umbrellaPage ? umbrellaPage.name : docEntry || !project ? p
 // Order media by the explicit `order` list from _project.md (surfaced through
 // projects.json by build-projects.mjs), then alphabetically by filename/title.
 // Same rule as essays (see src/lib/order-items.ts) so the two stay consistent.
+const ownItems = allManifestItems.filter((i: any) => i.project === slug);
+// A placeholder project's one item is its feed card, not media: the page shows
+// the description only. Its tags still count toward the related links.
 const items = orderItems(
-  allManifestItems.filter((i: any) => i.project === slug),
+  ownItems.filter((i: any) => i.type !== "placeholder"),
   (project && project.order) || [],
 );
 
 // Tag frequency across items in this project → main tag + other tags
 const tagCounts = new Map<string, number>();
-for (const it of items) {
+for (const it of ownItems) {
   for (const t of (it.tags || [])) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
 }
 const sortedTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => t);
@@ -184,7 +192,7 @@ if (mainTag) {
   const counts = new Map<string, number>();
   for (const i of allItems) {
     if (i.project === slug || !(i.tags || []).includes(mainTag)) continue;
-    if (!listable((projectsData as any)[i.project]) || !projects[i.project]) continue;
+    if (!hasPage((projectsData as any)[i.project]) || !projects[i.project]) continue;
     counts.set(i.project, (counts.get(i.project) || 0) + 1);
   }
   const titleOf = (s: string) => projects[s]?.title ?? (projectsData as any)[s].name;
@@ -211,13 +219,17 @@ if (mainTag) {
       <section class="umbrella-section">
         {section.heading && <h2 class="detail-meta umbrella-section-heading">{section.heading}</h2>}
         <div class="grid umbrella-grid">
-          {section.cards.map(({ href, label, item }: any) => (
-            <a
+          {section.cards.map(({ href, label, item }: any) => {
+            const Card: any = href ? "a" : "div";
+            return (
+            <Card
               class="grid-item"
               href={href}
               style={seedSpan(item) ? `grid-row-end: span ${seedSpan(item)}` : undefined}
             >
-              {item?.type === "video" ? (
+              {item?.type === "placeholder" ? (
+                <PlaceholderBox word={item.placeholder} />
+              ) : item?.type === "video" ? (
                 <div
                   class="thumb-video"
                   style={item.width && item.height ? `aspect-ratio: ${item.width} / ${item.height}` : undefined}
@@ -240,8 +252,9 @@ if (mainTag) {
                 <img src={item.src} alt={item.description || item.title} loading="lazy" decoding="async" class="thumb thumb--portrait" />
               ) : null}
               <p class="label" set:html={formatInline(label)} />
-            </a>
-          ))}
+            </Card>
+            );
+          })}
         </div>
       </section>
       ))}

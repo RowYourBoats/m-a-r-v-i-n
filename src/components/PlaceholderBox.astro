@@ -1,0 +1,13 @@
+---
+// The card for a project with no images to show (`placeholder:` in its
+// _project.md): an outlined box in the quiet tone with the word in the middle.
+// Used by the Work/Practice feeds, umbrella-page grids and the home filmstrip.
+// Style: .placeholder-box in src/styles/global.css.
+interface Props {
+  word: string;
+  class?: string;
+}
+const { word, class: extra } = Astro.props;
+---
+
+<div class:list={["placeholder-box", extra]}>{word}</div>

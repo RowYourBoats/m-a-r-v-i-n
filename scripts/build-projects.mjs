@@ -100,6 +100,15 @@ function parseFrontmatter(text) {
   return { data, body };
 }
 
+// Placeholder projects (no images: confidential, unrealized, lost). Only
+// emitted when set, so every other registry entry stays byte-identical.
+// `selected` matters only here: it's the placeholder card's Selected pick
+// (an image's pick lives in the catalogue, a video's on its entry).
+const placeholderFields = (entry) =>
+  entry.placeholder
+    ? { placeholder: entry.placeholder, selected: entry.selected === true }
+    : {};
+
 const TIERS = ["work", "practice", "tools", "teaching"];
 const projects = {};
 // Umbrellas that opt into their own page (`page: true`). Sub-projects are
@@ -170,6 +179,7 @@ for (const tier of TIERS) {
           unlisted: subEntry.unlisted === true || umbrella.unlisted === true,
           pinned: subEntry.pinned === true || umbrella.pinned === true,
           draft: subEntry.draft === true,
+          ...placeholderFields(subEntry),
           description: subEntry.description || "",
           records: normRecords(subEntry.records, `${tier}/${clientEntry.name} > ${subKey}`),
           credits: subEntry.credits || umbrella.credits || [],
@@ -219,6 +229,7 @@ for (const tier of TIERS) {
         unlisted: umbrella.unlisted === true,
         pinned: umbrella.pinned === true,
         draft: umbrella.draft === true,
+        ...placeholderFields(umbrella),
         description: umbrella.description || body || "",
         records: normRecords(umbrella.records, `${tier}/${clientEntry.name}`),
         credits: umbrella.credits || [],

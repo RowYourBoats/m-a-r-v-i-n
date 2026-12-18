@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import Base from "@/layouts/Base.astro";
 import PortfolioPageScript from "@/components/PortfolioPageScript.astro";
 import FilterBar from "@/components/FilterBar.astro";
+import PlaceholderBox from "@/components/PlaceholderBox.astro";
 import manifest from "@/data/manifest.json";
 import filters from "@/data/filters.json";
 import { pinnedFirst } from "@/lib/feed-sort";
@@ -74,11 +75,12 @@ function seedSpan(item: { width?: number; height?: number }) {
 
   <div class="grid" id="grid">
     {workItems.map((item) => {
-      // Items routed to FALLBACK_SLUG ("snapshot") or to a snapshot_only project
-      // have no project page (projects/[slug] redirects them away). Render them
-      // as a plain <div> so the card isn't a dead link.
+      // Items routed to FALLBACK_SLUG ("snapshot"), to a snapshot_only project,
+      // or to a placeholder project with no description (`no_page`) have no
+      // project page (projects/[slug] redirects them away). Render them as a
+      // plain <div> so the card isn't a dead link.
       const proj = (projects as any)[item.project];
-      const linked = proj && !proj.snapshot_only;
+      const linked = proj && !proj.snapshot_only && !proj.no_page;
       const Element: any = linked ? "a" : "div";
       return (
       <Element
@@ -90,7 +92,9 @@ function seedSpan(item: { width?: number; height?: number }) {
           hiddenByDefault(item) && "display: none",
         ].filter(Boolean).join("; ") || undefined}
       >
-        {item.type === "video" ? (
+        {item.type === "placeholder" ? (
+          <PlaceholderBox word={item.placeholder} />
+        ) : item.type === "video" ? (
           <div
             class="thumb-video"
             style={item.width && item.height ? `aspect-ratio: ${item.width} / ${item.height}` : undefined}

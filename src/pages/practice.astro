@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import Base from "@/layouts/Base.astro";
 import PortfolioPageScript from "@/components/PortfolioPageScript.astro";
 import FilterBar from "@/components/FilterBar.astro";
+import PlaceholderBox from "@/components/PlaceholderBox.astro";
 import manifest from "@/data/manifest.json";
 import filters from "@/data/filters.json";
 import { pinnedFirst } from "@/lib/feed-sort";
@@ -147,10 +148,11 @@ function seedSpan(item: { width?: number; height?: number }) {
         </div>
       </a>
     ) : (() => {
-      // Image items routed to a snapshot fallback or snapshot_only project
-      // have no project page — render as <div> so the card isn't a dead link.
+      // Items routed to a snapshot fallback, a snapshot_only project or a
+      // placeholder project with no description (`no_page`) have no project
+      // page — render as <div> so the card isn't a dead link.
       const proj = (manifest.projects as any)[f.item.project];
-      const linked = proj && !proj.snapshot_only;
+      const linked = proj && !proj.snapshot_only && !proj.no_page;
       const Element: any = linked ? "a" : "div";
       const isPortraitVideo = f.item.type === "video" && f.item.width > 0 && f.item.height > f.item.width;
       return (
@@ -160,7 +162,9 @@ function seedSpan(item: { width?: number; height?: number }) {
         data-tags={tagsOf(f)}
         style={styleOf(f, seedSpan(f.item))}
       >
-        {isPortraitVideo ? (
+        {f.item.type === "placeholder" ? (
+          <PlaceholderBox word={f.item.placeholder} />
+        ) : isPortraitVideo ? (
           <div
             class="media-frame--portrait"
             style={`--media-ratio: ${f.item.width / f.item.height}`}

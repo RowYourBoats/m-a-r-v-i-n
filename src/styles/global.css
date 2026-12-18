@@ -51,6 +51,11 @@
   --diagram-node-mid: #707070;
   --diagram-node-active: #000000;
   --diagram-edge-active: var(--color-accent);
+
+  /* Quiet tone — placeholder boxes (projects with no images). The line can be
+     faint; the word inside stays readable (#707070 on white ≈ 4.9:1). */
+  --color-quiet-line: #c0c0c0;
+  --color-quiet: #707070;
 }
 
 [data-theme="dark"] {
@@ -72,6 +77,9 @@
   --diagram-node-mid: #BCBCBE;
   --diagram-node-active: #ffffff;
   --diagram-edge-active: var(--color-accent);
+
+  --color-quiet-line: #404043;
+  --color-quiet: #bcbcbe;
 }
 
 /* ---- Base ---- */
@@ -395,6 +403,23 @@ video {
 .search-bar input::placeholder {
   color: var(--color-fg);
   opacity: 0.3;
+}
+
+/* ---- Placeholder box ----
+   A project with no images (confidential / unrealized / lost): an outline in
+   the quiet tone with the word centred inside. 4:3 by default; the filmstrip
+   thumb overrides the ratio to match its row. See PlaceholderBox.astro. */
+.placeholder-box {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  box-sizing: border-box;
+  border: 1px solid var(--color-quiet-line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-quiet);
+  font-size: var(--fs-secondary);
+  font-weight: 400;
 }
 
 /* ---- Video thumb ---- */

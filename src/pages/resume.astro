@@ -36,7 +36,8 @@ for (const u of Object.values(umbrellasData as Record<string, any>)) {
 // to the one published project page that lists its record — Roles rows only.
 const pagesFor = new Map<string, string[]>();
 for (const p of Object.values(projectsData as Record<string, any>)) {
-  const published = (manifest as any).projects[p.slug] && !p.snapshot_only && !p.unlisted;
+  const record = (manifest as any).projects[p.slug];
+  const published = record && !record.no_page && !p.snapshot_only && !p.unlisted;
   if (!published || (p.draft && !import.meta.env.DEV)) continue;
   for (const r of p.records || []) pagesFor.set(String(r.id), [...(pagesFor.get(String(r.id)) || []), `/projects/${p.slug}`]);
 }

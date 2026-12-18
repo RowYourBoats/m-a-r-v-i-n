@@ -115,6 +115,18 @@ Booleans on the umbrella (inherited by sub-projects) or on a single sub-project 
 
 Note the underscore in `snapshot_only` — the schema silently ignores unknown keys, so a typo like `snapshot-only:` fails without an error.
 
+### Projects with no images — `placeholder:`
+
+For work that's confidential, never got built, or whose documentation is lost: `placeholder: confidential | unrealized | lost`, on a simple project or a single sub-project entry (not inherited). The folder needs no images.
+
+- `build-manifest` emits one placeholder item for it: an outlined 4:3 box in the quiet tone (`--color-quiet-line` / `--color-quiet`) with the word centred inside, labelled with the project name. Its tags are the project's facets, so filter chips match it.
+- With a `description` (or a Kept `fallback` record), the card links to a page with the header, description, credits and related links, and no media.
+- Without one, the manifest record gets `no_page`: the card is a plain `<div>`, the URL redirects to `/work`, and umbrella pages list it unlinked.
+- Curation: it publishes only with a description or at least one project facet; the build logs any it hides.
+- Selected cut: `selected: true` on the entry puts the card in Selected (images take their pick from the catalogue).
+- `year` comes from the first year in `date_range`; with none, the card sorts last.
+- Shared markup: `src/components/PlaceholderBox.astro`. The home filmstrip doesn't take placeholders yet.
+
 A project can render its detail page from the markdown body instead of a media grid via `layout: doc` — see [Essays & tools](/wiki/essays-and-tools).
 
 `_project.md` has two consumers: `build-projects.mjs` reads it for the registry (the umbrella → sub-project fan-out into `projects.json`), and a `projects` content collection (`src/lib/projects-loader.ts`) reads it to render doc bodies through Astro's markdown pipeline. Both validate the frontmatter against one shared schema fragment (`src/lib/content-schema.mjs`) — the same module the essay (`writing`) collection uses, so projects and essays carry the same field shape and can't drift. Essays are the lean end of that shape; projects add the facets/sub-project map above.

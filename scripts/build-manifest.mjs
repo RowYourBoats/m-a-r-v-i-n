@@ -520,6 +520,57 @@ if (videoBuilders.length) {
   console.log(`videos: ${videoItems.length} total, ${withDims} with dims (${probed} freshly probed)`);
 }
 
+// Placeholder items: one per project flagged `placeholder:` (confidential,
+// unrealized, lost), a project with no images to show. The card is an outlined
+// 4:3 box with the word in it, labelled with the project name. Same curation
+// rule as images: it publishes only with a description (own or Kept
+// `fallback`) or at least one project tag. A placeholder without a description
+// gets `no_page` on its project record below: its card is not a link.
+const hasDescription = (proj) =>
+  !!String(proj.description || "").trim() || (proj.records || []).some((r) => r.fallback);
+const placeholderSkipped = [];
+let placeholderCount = 0;
+for (const [slug, proj] of Object.entries(registry)) {
+  if (!proj.placeholder) continue;
+  const projectTags = projectTagsFor(proj);
+  if (!hasDescription(proj) && projectTags.length === 0) {
+    placeholderSkipped.push(slug);
+    continue;
+  }
+  const m = String(proj.date_range || "").match(/\d{4}/);
+  const year = m ? parseInt(m[0], 10) : null;
+  if (year) projectYears.set(slug, Math.max(projectYears.get(slug) || 0, year));
+  const tier = (proj.image_folders?.[0] || "").split("/")[0];
+  const item = {
+    id: mkId(slugify(`${slug}-placeholder`)),
+    type: "placeholder",
+    placeholder: proj.placeholder,
+    title: proj.name,
+    // The project's facets double as the card's tags, so filter chips
+    // (retail, exhibition…) match it the way they match images.
+    tags: [...new Set(projectTags)],
+    project_tags: projectTags,
+    project: slug,
+    width: 4,
+    height: 3,
+  };
+  if (proj.date_range) item.date_range = proj.date_range;
+  if (year) item.year = year;
+  if (proj.personal) item.personal = true;
+  if (tier !== "work" && tier !== "practice") item.staging = true;
+  if (proj.unlisted || proj.draft) item.hidden_from_feed = true;
+  if (proj.pinned) item.pinned = true;
+  if (proj.selected) item.selected = true;
+  items.push(item);
+  placeholderCount++;
+}
+if (placeholderCount || placeholderSkipped.length) {
+  console.log(`placeholders: ${placeholderCount} published`);
+  if (placeholderSkipped.length) {
+    console.log(`  hidden (no description and no project tags): ${placeholderSkipped.sort().join(", ")}`);
+  }
+}
+
 // Report unrouted images grouped by folder so a misfiled or unregistered
 // folder is loud, not silently swallowed. These are curated but hidden until
 // their folder is registered in a project's image_folders.
@@ -558,6 +609,13 @@ for (const [slug, proj] of Object.entries(registry)) {
     order: proj.order || [],
     snapshot_only: proj.snapshot_only === true,
   };
+  // Conditional so the records of ordinary projects stay byte-identical.
+  if (proj.placeholder) {
+    projects[slug].placeholder = proj.placeholder;
+    // Nothing to show on a page: the card renders as a plain <div> and the
+    // route redirects, like snapshot_only.
+    if (!hasDescription(proj)) projects[slug].no_page = true;
+  }
 }
 
 if (droppedSlugs.length) {
