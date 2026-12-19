@@ -132,12 +132,19 @@ export function projectOnlyFields(z) {
     // its items stay out of the feeds. Not inherited by sub-projects.
     draft: z.boolean().optional(),
     // A project with no images to show: confidential, never built, or its
-    // documentation lost. build-manifest gives it one outlined card with this
-    // word in it, so it can appear in the feeds. It gets a page only when it
+    // documentation lost. build-manifest gives it one card, a solid box with
+    // this word in it (and in the caption), so it can appear in the feeds. It gets a page only when it
     // has a description (or a Kept `fallback` record); otherwise the card is
     // not a link. Project-level `selected: true` puts that card in the
     // Selected cut. See src/content/wiki/content-model.md.
     placeholder: z.enum(["confidential", "unrealized", "lost"]).optional(),
+    // The placeholder box's shape on Work/Practice, as `W:H` (e.g. "16:9",
+    // "2:3"): the shape the project's own images would have had. Default 4:3.
+    // Quote it in YAML. Only read when `placeholder` is set.
+    placeholder_ratio: z
+      .string()
+      .regex(/^\d+(\.\d+)?:\d+(\.\d+)?$/, 'expected a ratio like "16:9"')
+      .optional(),
     // Umbrella only: give the umbrella its own page at /projects/<slug>,
     // listing its sub-projects. Sub-project pages then link their client name
     // to it.

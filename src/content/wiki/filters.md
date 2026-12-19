@@ -29,6 +29,10 @@ The schema is a statement of intent; what renders is gated by real counts. At bu
 
 A chip can override the threshold with an optional `min` in its filters.json entry. Practice's `tools` chip (`matches: ["tool"]`) sets `min: 1`: there are only three or four tools, and `/tools` redirects to `/practice?tag=tools`, so the chip must render for that link to land on a pressed button. A chip with zero matches never renders, whatever its `min`.
 
+Practice's `writing` chip (`matches: ["essay"]`) also sets `min: 1`, so it stays even though only a handful of cards (three essays, plus projects whose images carry `essay`) match it.
+
+Order. By default each row is ordered automatically so chips that match mostly the same cards don't sit side by side (`spreadByOverlap` in `src/lib/filter-counts.ts`). A set with `"ordered": true` keeps its pinned row in the order listed instead. Practice uses it: moving-image, real-time, letter-form, writing, tools. Its expanded row (study, editorial, print, typography…) is still ordered automatically. Work has no `ordered` and stays automatic.
+
 ## Admin facet
 
 `/admin/images` (dev only) has a "site filters" select that mirrors this system: for each row it derives which public chip(s) the image would light up (flat union of format/characteristics/content/medium against the curated `matches`), shows live counts per chip in the option labels, and offers `no chip (n)` to surface images invisible to every public filter. Read-only reflection — the facet never edits `filters.json`.

@@ -106,7 +106,11 @@ function parseFrontmatter(text) {
 // (an image's pick lives in the catalogue, a video's on its entry).
 const placeholderFields = (entry) =>
   entry.placeholder
-    ? { placeholder: entry.placeholder, selected: entry.selected === true }
+    ? {
+        placeholder: entry.placeholder,
+        ...(entry.placeholder_ratio ? { placeholder_ratio: entry.placeholder_ratio } : {}),
+        selected: entry.selected === true,
+      }
     : {};
 
 const TIERS = ["work", "practice", "tools", "teaching"];

@@ -4,6 +4,7 @@ import Base from "@/layouts/Base.astro";
 import PortfolioPageScript from "@/components/PortfolioPageScript.astro";
 import FilterBar from "@/components/FilterBar.astro";
 import PlaceholderBox from "@/components/PlaceholderBox.astro";
+import { placeholderLabel } from "@/lib/placeholder";
 import manifest from "@/data/manifest.json";
 import filters from "@/data/filters.json";
 import { pinnedFirst } from "@/lib/feed-sort";
@@ -47,23 +48,12 @@ const { pinned: pinnedFilters, expanded: expandedFilters } = visibleFilters(
 // a bare /work paints the editorial cut with no flash and no wasted fetches.
 const selectedDefault = selectedIsDefault(workItems.filter((item: any) => item.selected).length);
 const hiddenByDefault = (item: any) => selectedDefault && !item.selected;
-// Eager-load the first 8 cards that are actually visible on first paint.
-const eagerIds = new Set(workItems.filter((item: any) => !hiddenByDefault(item)).slice(0, 8).map((item: any) => item.id));
+// Eager-load the first 3 cards that are actually visible on first paint (one
+// column: a card is about a screen tall, so 3 covers the first view). The rest
+// lazy-load; their space is reserved by width/height (images) or an inline
+// aspect-ratio (videos, placeholder boxes), so nothing jumps as they arrive.
+const eagerIds = new Set(workItems.filter((item: any) => !hiddenByDefault(item)).slice(0, 3).map((item: any) => item.id));
 const firstId = [...eagerIds][0];
-
-// SSR-seed `grid-row: span N` so masonry is roughly distributed before the
-// JS layout pass in Base.astro runs. Without it, every grid item starts as
-// an 8px-tall cell, so hundreds of items appear "near the viewport" at first
-// paint and the browser kicks off fetches for nearly all of them at once,
-// defeating loading="lazy". JS still refines the spans on DOMContentLoaded.
-const ROW_H = 8;
-const COL_W_REF = 600;
-const LABEL_H = 32;
-function seedSpan(item: { width?: number; height?: number }) {
-  if (!item.width || !item.height) return undefined;
-  const imgH = (COL_W_REF * item.height) / item.width;
-  return Math.ceil((imgH + LABEL_H) / ROW_H);
-}
 ---
 
 <Base title="Work — Marvin de Jong">
@@ -86,14 +76,12 @@ function seedSpan(item: { width?: number; height?: number }) {
       <Element
         class="grid-item"
         href={linked ? `/projects/${item.project}` : undefined}
+        data-project={item.project}
         data-tags={cardTags(item.tags, item.selected).join(",")}
-        style={[
-          seedSpan(item) && `grid-row-end: span ${seedSpan(item)}`,
-          hiddenByDefault(item) && "display: none",
-        ].filter(Boolean).join("; ") || undefined}
+        style={hiddenByDefault(item) ? "display: none" : undefined}
       >
         {item.type === "placeholder" ? (
-          <PlaceholderBox word={item.placeholder} />
+          <PlaceholderBox word={item.placeholder} width={item.width} height={item.height} />
         ) : item.type === "video" ? (
           <div
             class="thumb-video"
@@ -111,8 +99,8 @@ function seedSpan(item: { width?: number; height?: number }) {
             src={item.src}
             width={item.width}
             height={item.height}
-            widths={[480, 768, 1200, 1800]}
-            sizes="(max-width: 680px) 100vw, 50vw"
+            widths={[480, 768, 1200, 1800, 2400]}
+            sizes="100vw"
             alt={item.description || item.title}
             loading={eagerIds.has(item.id) ? "eager" : "lazy"}
             decoding="async"
@@ -129,7 +117,7 @@ function seedSpan(item: { width?: number; height?: number }) {
             class="thumb thumb--portrait"
           />
         )}
-        <p class="label">{item.title}</p>
+        <p class="label">{item.type === "placeholder" ? placeholderLabel(item.title, item.placeholder) : item.title}</p>
       </Element>
       );
     })}

@@ -12,6 +12,11 @@
 //   - ?tag=<label>     → a curated chip; unknown labels fall back to a
 //                        synthetic single-tag filter so legacy links work.
 // Browser-back from a project page restores the filter because it's in the URL.
+//
+// Keyboard: PageDown / → jump to the first card of the next project, PageUp /
+// ← to the start of the current one (or the previous one when already there).
+// Cards carry data-project; consecutive visible cards with the same value are
+// one project. Only visible cards count, so it follows the active filter.
 ---
 <script is:inline>
   (function () {
@@ -38,7 +43,6 @@
           var show = !matches || matches.some(function (m) { return tags.includes(m); });
           el.style.display = show ? "" : "none";
         });
-        window.relayoutMasonry && window.relayoutMasonry();
       }
 
       function select(btn) {
@@ -83,6 +87,85 @@
       }
     }
 
-    window.__portfolio = { initFilters: initFilters };
+    // Jump between projects with PageUp/PageDown and the arrow keys. The feed
+    // is a single column, so DOM order is visual order.
+    function initProjectKeys() {
+      var grid = document.getElementById("grid");
+      if (!grid) return;
+      var filters = document.getElementById("filters");
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      // Where a smooth scroll is heading, so repeated presses step on from
+      // there instead of from the mid-animation position.
+      var pendingY = null;
+      var pendingTimer = null;
+
+      // Bottom edge of the sticky header (nav + filter bar): a project starts
+      // right under it.
+      function stickyBottom() {
+        if (!filters) return 0;
+        var top = parseFloat(getComputedStyle(filters).top) || 0;
+        return top + filters.offsetHeight;
+      }
+
+      // Document y of the first visible card of each project, in order.
+      function projectStarts() {
+        var starts = [];
+        var prev = null;
+        grid.querySelectorAll(".grid-item").forEach(function (el) {
+          if (el.offsetParent === null) return; // hidden by a filter
+          var p = el.dataset.project || "";
+          if (p !== prev) starts.push(el.getBoundingClientRect().top + window.scrollY);
+          prev = p;
+        });
+        return starts;
+      }
+
+      function jump(dir) {
+        var offset = stickyBottom();
+        var ref = (pendingY !== null ? pendingY : window.scrollY) + offset;
+        var starts = projectStarts();
+        var target = null;
+        if (dir > 0) {
+          for (var i = 0; i < starts.length; i++) {
+            if (starts[i] > ref + 2) { target = starts[i]; break; }
+          }
+        } else {
+          for (var j = starts.length - 1; j >= 0; j--) {
+            if (starts[j] < ref - 2) { target = starts[j]; break; }
+          }
+          // Above the first project: back to the top of the page.
+          if (target === null && window.scrollY > 0) target = offset;
+        }
+        if (target === null) return false;
+        var y = Math.max(0, target - offset);
+        pendingY = y;
+        clearTimeout(pendingTimer);
+        // `scrollend` clears it; the timer is the fallback for browsers without
+        // it, long enough for a smooth scroll across a tall project.
+        pendingTimer = setTimeout(function () { pendingY = null; }, 2500);
+        window.scrollTo({ top: y, behavior: reduceMotion ? "auto" : "smooth" });
+        return true;
+      }
+
+      document.addEventListener("keydown", function (e) {
+        if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        var t = e.target;
+        if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+        var dir =
+          e.key === "PageDown" || e.key === "ArrowRight" ? 1 :
+          e.key === "PageUp" || e.key === "ArrowLeft" ? -1 : 0;
+        if (!dir) return;
+        // At either end there's nowhere to jump: leave the key to the browser.
+        if (jump(dir)) e.preventDefault();
+      });
+      window.addEventListener("scrollend", function () { pendingY = null; });
+    }
+
+    window.__portfolio = {
+      initFilters: function () {
+        initFilters();
+        initProjectKeys();
+      },
+    };
   })();
 </script>

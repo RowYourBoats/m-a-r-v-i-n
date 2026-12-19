@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import PlaceholderBox from "@/components/PlaceholderBox.astro";
+import { placeholderLabel } from "@/lib/placeholder";
 import Base from "@/layouts/Base.astro";
 import manifest from "@/data/manifest.json";
 import projectsData from "@/data/projects.json";
@@ -94,7 +95,11 @@ const coverFor = (p: any) => {
   const byCover = p.cover ? own.find((i: any) => orderKey(i) === p.cover) : undefined;
   return byCover ?? own.find((i: any) => i.selected) ?? own[0] ?? null;
 };
-const projectCard = (p: any) => ({ href: hasPage(p) ? `/projects/${p.slug}` : undefined, label: p.name, item: coverFor(p) });
+const projectCard = (p: any) => ({
+  href: hasPage(p) ? `/projects/${p.slug}` : undefined,
+  label: placeholderLabel(p.name, p.placeholder),
+  item: coverFor(p),
+});
 
 // An essay card (Kept, Until…): its frontmatter `cover`, else its first
 // uploaded companion image — the same rule as the Practice feed.
@@ -135,9 +140,6 @@ const umbrellaSections: { heading: string; cards: any[] }[] = umbrellaPage?.sele
   : umbrellaPage
     ? [{ heading: "", cards: umbrellaChildren.map(projectCard) }]
     : [];
-// Same SSR masonry seed as /work (Base.astro refines it after load).
-const seedSpan = (item: any) =>
-  item?.width && item?.height ? Math.ceil(((600 * item.height) / item.width + 32) / 8) : undefined;
 
 // Sub-project → its umbrella page, when that page exists for this visitor.
 const parentUmbrella = projectFull?.umbrella ? (umbrellasData as any)[projectFull.umbrella] : null;
@@ -222,13 +224,9 @@ if (mainTag) {
           {section.cards.map(({ href, label, item }: any) => {
             const Card: any = href ? "a" : "div";
             return (
-            <Card
-              class="grid-item"
-              href={href}
-              style={seedSpan(item) ? `grid-row-end: span ${seedSpan(item)}` : undefined}
-            >
+            <Card class="grid-item" href={href}>
               {item?.type === "placeholder" ? (
-                <PlaceholderBox word={item.placeholder} />
+                <PlaceholderBox word={item.placeholder} width={item.width} height={item.height} />
               ) : item?.type === "video" ? (
                 <div
                   class="thumb-video"
@@ -241,8 +239,8 @@ if (mainTag) {
                   src={item.src}
                   width={item.width}
                   height={item.height}
-                  widths={[480, 768, 1200, 1800]}
-                  sizes="(max-width: 680px) 100vw, 50vw"
+                  widths={[480, 768, 1200, 1800, 2400]}
+                  sizes="100vw"
                   alt={item.description || item.title}
                   loading="lazy"
                   decoding="async"

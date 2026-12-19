@@ -119,13 +119,15 @@ Note the underscore in `snapshot_only` — the schema silently ignores unknown k
 
 For work that's confidential, never got built, or whose documentation is lost: `placeholder: confidential | unrealized | lost`, on a simple project or a single sub-project entry (not inherited). The folder needs no images.
 
-- `build-manifest` emits one placeholder item for it: an outlined 4:3 box in the quiet tone (`--color-quiet-line` / `--color-quiet`) with the word centred inside, labelled with the project name. Its tags are the project's facets, so filter chips match it.
+- `build-manifest` emits one placeholder item for it: a solid box in `--color-placeholder` (the text colour; soften it there) with the word centred in it in the background colour, lowercase, and in the caption: "Google Retail (confidential)". Its tags are the project's facets, so filter chips match it.
+- `placeholder_ratio: 3:4` (any `W:H`) shapes the box like the missing work (a poster, a video, a square installation). Set it: a box shaped like the work looks chosen, a uniform one looks like a fallback. Default 4:3. Applies on Work, Practice and umbrella pages; the filmstrip takes its own `ratio`.
+- Never pinned: `pinned:` on a placeholder project is ignored (the build says so), so a solid block never heads a feed.
 - With a `description` (or a Kept `fallback` record), the card links to a page with the header, description, credits and related links, and no media.
 - Without one, the manifest record gets `no_page`: the card is a plain `<div>`, the URL redirects to `/work`, and umbrella pages list it unlinked.
 - Curation: it publishes only with a description or at least one project facet; the build logs any it hides.
 - Selected cut: `selected: true` on the entry puts the card in Selected (images take their pick from the catalogue).
 - `year` comes from the first year in `date_range`; with none, the card sorts last.
-- Shared markup: `src/components/PlaceholderBox.astro`. The home filmstrip doesn't take placeholders yet.
+- Shared markup: `src/components/PlaceholderBox.astro`. On the home filmstrip it's an asset of its own (`type: placeholder`); see [Editorial home & filmstrip](/wiki/editorial-home-and-filmstrip).
 
 A project can render its detail page from the markdown body instead of a media grid via `layout: doc` — see [Essays & tools](/wiki/essays-and-tools).
 

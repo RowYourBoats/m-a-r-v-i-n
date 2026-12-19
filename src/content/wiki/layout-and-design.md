@@ -31,8 +31,9 @@ Mobile (≤760px) flattens both `--fs-body` and `--fs-secondary` back to `--fs-b
 
 ## Layout classes
 
-- `.grid` — shared masonry feed: two columns by default, one at ≤680px. Cards retain their natural media proportions.
-- `.media-frame--portrait` — opt-in frame used only for Practice videos with known dimensions where height exceeds width. Equal `--pad` space on all four sides uses the page background (white in light mode). Centers in its card and caps the frame, including padding, at 110svh. Set `--media-ratio` from the video's width/height. Captions sit outside the frame. Images, square/landscape videos, and other pages retain their original styling.
+- `.grid` — the card feed on Work, Practice and umbrella pages: one column at every width, a plain vertical stack (flex column) in DOM order. No masonry (removed 2026-12; there's no layout script). Every card (image, video, placeholder box) runs the full content width at its own ratio, with no height cap; a portrait video is several screens tall by design. Space for lazy cards is reserved by image width/height or an inline `aspect-ratio`. Images request `sizes="100vw"` with widths up to 2400; on Work only the first 3 visible cards load eagerly.
+  Essay cards (Practice) are a row above 680px: title left, cover right, half each. The cover keeps its own shape, uncropped, so a portrait cover makes a tall card; the title is `6.5cqi` so the longest word fits its half. Below 680px they stack as before.
+  Keyboard: PageDown / → jump to the first card of the next project, PageUp / ← back (to the start of the current project, then the previous one, then the top of the page). Consecutive visible cards with the same `data-project` are one project, so it follows the active filter; it ignores keys typed into inputs or pressed with a modifier. Code: `initProjectKeys` in `src/components/PortfolioPageScript.astro`.
 - `.page` — the page shell: flex column, `--pad` gap and padding.
 - `.page-intro` — page-intro copy on `/work`, `/practice`, `/resume`. `max-width: 66.6667%` on desktop, full-width below 760px.
 - `.editorial` — editorial home column. Vertical flex, `--pad` gap. No max-width — filmstrips are intentionally full-bleed.

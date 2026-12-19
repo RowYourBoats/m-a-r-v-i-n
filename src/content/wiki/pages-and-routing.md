@@ -2,7 +2,7 @@
 title: Pages & routing
 section: Frontend
 order: 0
-summary: Route map, per-page data/sort, theme, masonry, Vimeo pausing.
+summary: Route map, per-page data/sort, theme, one-column feeds, Vimeo pausing.
 ---
 
 Output mode is `server` (SSR via the Vercel adapter). Pages are on-demand unless they opt into prerender.
@@ -12,7 +12,7 @@ Output mode is `server` (SSR via the Vercel adapter). Pages are on-demand unless
 | Route | What |
 |---|---|
 | `/` (Marvin) | Editorial home — bio prose + `sections` from `src/content/pages/marvin.md`. See [Editorial home & filmstrip](/wiki/editorial-home-and-filmstrip). |
-| `/work` | Full work archive: non-personal items, masonry grid, curated tag filters, newest first. |
+| `/work` | Full work archive: non-personal items, one-column feed, curated tag filters, newest first. |
 | `/practice` | Personal images + essays (including tools), curated filters. |
 | `/tools` | 301 redirect to `/practice?tag=tools`. Tools were folded into Practice; see [Essays & tools](/wiki/essays-and-tools). |
 | `/resume` | Intro + CV table (5 columns, size slider on Projects). See [CV bullets](/wiki/cv-bullets). |
@@ -45,9 +45,9 @@ Filter state lives in the URL (`?tag=X`), not component state. See [Filters](/wi
 - The nav `.theme-toggle` button flips `data-theme` and persists to `localStorage`. The glyph is a CSS `::before` (☽ in light, ☀ in dark).
 - All colors are CSS custom properties redefined under `[data-theme="dark"]`, so SVG diagrams and everything else re-theme automatically. See [Layout & design](/wiki/layout-and-design).
 
-## Masonry engine
+## Feed layout
 
-The grids are a single CSS grid; an inline script in `Base.astro` measures each `.grid-item` and assigns `grid-row-end: span N` to produce masonry. It re-runs on resize (debounced 100ms) and via `window.relayoutMasonry()` (called when filters change). A `ResizeObserver` on every item catches lazy-loaded images and font swaps; old browsers fall back to per-image load listeners. `/work` and `/practice` also SSR-seed the spans from each image's aspect ratio so lazy-loading doesn't all fire at once on first paint.
+The feeds are one column: `.grid` is a plain vertical stack, so there's no layout script and nothing to re-run when filters change (hidden cards are `display: none`). See [Layout & design](/wiki/layout-and-design).
 
 ## Off-screen Vimeo pausing
 

@@ -1,13 +1,22 @@
 ---
 // The card for a project with no images to show (`placeholder:` in its
-// _project.md): an outlined box in the quiet tone with the word in the middle.
-// Used by the Work/Practice feeds, umbrella-page grids and the home filmstrip.
-// Style: .placeholder-box in src/styles/global.css.
+// _project.md): a solid block shaped like the missing work, with its word
+// (confidential / unrealized / lost) centred in it in the page background
+// colour. The caption carries the word too (placeholderLabel in
+// src/lib/placeholder.ts), so the box is hidden from screen readers. Used by the Work/Practice feeds,
+// umbrella-page grids and the home filmstrip. Style: .placeholder-box in
+// src/styles/global.css.
 interface Props {
-  word: string;
-  class?: string;
+  word?: string;
+  // The box's shape, from the manifest item's width/height (the project's
+  // `placeholder_ratio`). Without them the CSS default (4:3) applies.
+  width?: number;
+  height?: number;
+  // Explicit sizing (the filmstrip sets width/height as percentages).
+  style?: string;
 }
-const { word, class: extra } = Astro.props;
+const { word, width, height, style } = Astro.props;
+const ratio = width && height ? `aspect-ratio: ${width} / ${height}` : "";
 ---
 
-<div class:list={["placeholder-box", extra]}>{word}</div>
+<div class="placeholder-box" style={[ratio, style].filter(Boolean).join("; ") || undefined} aria-hidden="true">{word}</div>

@@ -17,6 +17,10 @@
 //    separate groups, but the expanded chain seeds off the last pinned chip
 //    since they read as one row when expanded (and always on mobile).
 //
+// A set can opt out of step 2 for its pinned row with `"ordered": true` in
+// filters.json: the pinned chips then render in the order listed (Practice,
+// where the order is an editorial choice). Expanded chips are still spread.
+//
 // A chip can lower (or raise) its own threshold with an optional `min` in
 // filters.json, e.g. `tools`, which is a deliberate small set (three or four
 // cards) that /tools redirects to and so must always render.
@@ -156,7 +160,7 @@ function spreadByOverlap(
 }
 
 export function visibleFilters(
-  set: { pinned: FilterDef[]; expanded: FilterDef[] },
+  set: { pinned: FilterDef[]; expanded: FilterDef[]; ordered?: boolean },
   tagLists: string[][],
   min: number = MIN_FILTER_COUNT,
 ): { pinned: CountedFilter[]; expanded: CountedFilter[] } {
@@ -170,7 +174,7 @@ export function visibleFilters(
   const keep = (defs: FilterDef[]) =>
     defs.map(withSet).filter((f) => f.count >= (f.min ?? min) && f.count > 0);
 
-  const pinned = spreadByOverlap(keep(set.pinned), null);
+  const pinned = set.ordered ? keep(set.pinned) : spreadByOverlap(keep(set.pinned), null);
   const expanded = spreadByOverlap(
     keep(set.expanded),
     pinned[pinned.length - 1] || null,

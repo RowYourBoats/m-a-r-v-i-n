@@ -1,13 +1,18 @@
 ---
-// Filmstrip — primary asset + up to 5 assets total. Click a thumb to swap
-// directly; click anywhere on the primary stage to advance to the next asset
-// (cycles). The caption between thumbs and stage is the link to the active
-// asset's project_url. Video assets play muted by default with a sound
-// toggle. Asset shape mirrors src/content.config.ts → filmstripAsset.
+// Filmstrip — primary asset + up to 5 assets total. Same rule as the feeds:
+// clicking the media opens its project (the slide is an <a> to project_url).
+// Moving between slides is the ← → buttons, or the ← → keys for the
+// filmstrip most in view (cycles). The caption is also the link to the active
+// asset's project_url, and the keyboard/screen-reader path to it. Video assets play muted by default with a sound
+// toggle. A `placeholder` asset (a project with no images) is a solid box
+// centred on the stage, its word added to the caption. Asset shape mirrors
+// src/content.config.ts → filmstripAsset.
 
 interface Asset {
-  src: string;
-  type: "image" | "video";
+  src?: string;
+  type: "image" | "video" | "placeholder";
+  word?: string;
+  ratio?: string;
   poster?: string;
   project_url?: string;
   project_label?: string;
@@ -18,6 +23,8 @@ interface Props {
 }
 
 import vimeoPosters from "@/data/vimeo-posters.json";
+import PlaceholderBox from "@/components/PlaceholderBox.astro";
+import { placeholderLabel, parseRatio } from "@/lib/placeholder";
 
 const { assets } = Astro.props;
 
@@ -53,9 +60,28 @@ const normalizeVimeoSrc = (src: string) => {
   return `${base}?background=1&autoplay=1&muted=1&loop=1&playsinline=1`;
 };
 
+// Placeholder box on the 16:9 stage, centred at its own ratio: it fills BOX_H
+// of the stage's height, unless that makes it wider than BOX_W of its width (a
+// wide ratio), in which case width is the limit. Percentages of the slot. At
+// 1 / 1 a 16:9 box fills the stage and a 3:4 poster stands full height in the
+// middle. (A 60% inset was tried and dropped.)
+const STAGE = 16 / 9;
+const BOX_H = 1;
+const BOX_W = 1;
+const boxSize = (ratio?: string) => {
+  const [w, h] = parseRatio(ratio);
+  let hf = BOX_H;
+  let wf = (hf * (w / h)) / STAGE;
+  if (wf > BOX_W) {
+    wf = BOX_W;
+    hf = (wf * STAGE) / (w / h);
+  }
+  return `width: ${(wf * 100).toFixed(2)}%; height: ${(hf * 100).toFixed(2)}%`;
+};
+
 const norm = assets.map((a) => {
   const src = decode(a.src);
-  const id = vimeoIdFrom(src);
+  const id = a.type === "video" ? vimeoIdFrom(src) : null;
   const autoPoster = id ? (vimeoPosters as Record<string, string>)[id] : undefined;
   const finalSrc = a.type === "video" ? normalizeVimeoSrc(src) : src;
   return {
@@ -65,6 +91,8 @@ const norm = assets.map((a) => {
     // poster when present.
     poster: decode(a.poster) || autoPoster || "",
     project_url: decode(a.project_url),
+    // The word goes in the caption: "Google Retail (confidential)".
+    project_label: a.type === "placeholder" ? placeholderLabel(a.project_label || "", a.word) : a.project_label,
     isEmbed: a.type === "video" && isEmbedUrl(src),
   };
 });
@@ -81,12 +109,12 @@ const norm = assets.map((a) => {
       </div>
     )}
 
+    {/* Both caption elements are always rendered: the swap script shows the
+       link for an asset with a project_url and the plain text otherwise (a
+       placeholder project with no page has none). */}
     <p class="filmstrip-caption">
-      {norm[0].project_url ? (
-        <a href={norm[0].project_url} data-caption-link>{norm[0].project_label || ""}</a>
-      ) : (
-        <span data-caption-text>{norm[0].project_label || ""}</span>
-      )}
+      <a href={norm[0].project_url || undefined} data-caption-link hidden={!norm[0].project_url}>{norm[0].project_url ? norm[0].project_label || "" : ""}</a>
+      <span data-caption-text>{norm[0].project_url ? "" : norm[0].project_label || ""}</span>
     </p>
   </div>
 
@@ -109,6 +137,8 @@ const norm = assets.map((a) => {
             <img src={a.poster} alt="" loading="lazy" decoding="async" />
           ) : a.type === "image" ? (
             <img src={a.src} alt="" loading="lazy" decoding="async" />
+          ) : a.type === "placeholder" ? (
+            <span class="filmstrip-thumb-fill filmstrip-thumb-fill--placeholder" aria-hidden="true"></span>
           ) : (
             <span class="filmstrip-thumb-fill" aria-hidden="true"></span>
           )}
@@ -118,17 +148,33 @@ const norm = assets.map((a) => {
     ))}
   </ol>
 
-  <div class="filmstrip-stage" data-stage>
+  <div class="filmstrip-stage">
     {norm.map((a, i) => {
       // Three rendering paths:
       //   - image  → <img>
       //   - video file (.mp4 etc.) → <video> muted autoplay, sound toggle
       //   - embed (Vimeo / YouTube) → <iframe> + click-catcher overlay so
-      //     clicks reach the stage (iframes capture their own clicks).
-      const slotClass = `filmstrip-slot${i === 0 ? " is-active" : ""}${a.isEmbed ? " is-embed" : ""}`;
+      //     clicks reach the slide's link (iframes capture their own clicks).
+      //   - placeholder → a 16:9 slot like an embed (so it doesn't make the
+      //     stage taller than the videos), with the solid box centred at its
+      //     own ratio (see boxSize).
+      const slotClass = `filmstrip-slot${i === 0 ? " is-active" : ""}${a.isEmbed ? " is-embed" : ""}${a.type === "placeholder" ? " is-placeholder" : ""}`;
+      // A slide with a project is a link to it; one without (a placeholder
+      // project with no page) is a plain div. tabindex -1: the caption link is
+      // the keyboard stop, so the same link isn't tabbed to twice.
+      const Slot: any = a.project_url ? "a" : "div";
       return (
-        <div class={slotClass} data-i={i} data-label={a.project_label || ""} data-url={a.project_url || ""}>
-          {a.isEmbed ? (
+        <Slot
+          class={slotClass}
+          href={a.project_url || undefined}
+          tabindex={a.project_url ? "-1" : undefined}
+          data-i={i}
+          data-label={a.project_label || ""}
+          data-url={a.project_url || ""}
+        >
+          {a.type === "placeholder" ? (
+            <PlaceholderBox word={a.word} style={boxSize(a.ratio)} />
+          ) : a.isEmbed ? (
             <>
               <iframe
                 src={a.src}
@@ -157,7 +203,7 @@ const norm = assets.map((a) => {
               decoding="async"
             />
           )}
-        </div>
+        </Slot>
       );
     })}
     <button class="filmstrip-sound" data-sound type="button" aria-label="Toggle sound" hidden>
@@ -168,11 +214,11 @@ const norm = assets.map((a) => {
 
 <script>
   // Scoped to each [data-filmstrip] on the page. Thumbs jump directly; the
-  // stage advances cyclically on click. Caption is the keyboard/screen-reader
-  // path to project_url (the stage itself is just a sighted-mouse affordance,
-  // so it doesn't carry button semantics).
+  // ← → buttons step cyclically. Clicking the media follows the slide's own
+  // <a> (no handler needed). Caption is the keyboard/screen-reader path to
+  // project_url.
+  const strips: { el: HTMLElement; advance: () => void; previous: () => void }[] = [];
   document.querySelectorAll<HTMLElement>("[data-filmstrip]").forEach((fs) => {
-    const stage = fs.querySelector<HTMLElement>("[data-stage]");
     const slots = fs.querySelectorAll<HTMLElement>(".filmstrip-slot");
     const thumbs = fs.querySelectorAll<HTMLButtonElement>(".filmstrip-thumb");
     const captionLink = fs.querySelector<HTMLAnchorElement>("[data-caption-link]");
@@ -245,11 +291,7 @@ const norm = assets.map((a) => {
     fs.querySelector<HTMLButtonElement>("[data-prev]")?.addEventListener("click", previous);
     fs.querySelector<HTMLButtonElement>("[data-next]")?.addEventListener("click", advance);
 
-    stage?.addEventListener("click", (e) => {
-      // Sound toggle has its own behavior; don't also advance.
-      if ((e.target as HTMLElement).closest("[data-sound]")) return;
-      advance();
-    });
+    strips.push({ el: fs, advance, previous });
 
     if (soundBtn && soundLabel) {
       soundBtn.addEventListener("click", (e) => {
@@ -261,4 +303,31 @@ const norm = assets.map((a) => {
       });
     }
   });
+
+  // ← → keys move the filmstrip most in view: the one with the largest
+  // visible area, so a page with several strips moves the one being looked
+  // at. Same meaning as on Work/Practice, where ← → step between projects.
+  // Ignored while typing or with a modifier; nothing happens when no strip
+  // is on screen.
+  if (strips.length) {
+    document.addEventListener("keydown", (e) => {
+      if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      let best: (typeof strips)[number] | null = null;
+      let bestArea = 0;
+      for (const s of strips) {
+        const r = s.el.getBoundingClientRect();
+        const h = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+        const w = Math.min(r.right, window.innerWidth) - Math.max(r.left, 0);
+        const area = Math.max(0, h) * Math.max(0, w);
+        if (area > bestArea) { bestArea = area; best = s; }
+      }
+      if (!best) return;
+      e.preventDefault();
+      if (e.key === "ArrowRight") best.advance();
+      else best.previous();
+    });
+  }
 </script>

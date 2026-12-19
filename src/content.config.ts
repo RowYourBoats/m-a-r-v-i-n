@@ -69,13 +69,28 @@ const bullets = defineCollection({
 // Editorial-page sections. `text` is a short prose line that sits between
 // media blocks as a flow marker; `filmstrip` renders a primary + up to 4
 // thumbs (5 assets total, build fails past 5 via Zod .max(5)).
-const filmstripAsset = z.object({
-  src: z.string(),
-  type: z.enum(["image", "video"]),
-  poster: z.string().optional(),
-  project_url: z.string().optional(),
-  project_label: z.string().optional(),
-});
+// `type: placeholder` is a project with no images (confidential / unrealized /
+// lost): a solid box shaped by `ratio` (W:H, default 4:3), centred on the
+// stage, with `word` added to the caption. No `src`. Images and videos need a
+// `src`; placeholders need a `word`.
+const filmstripAsset = z
+  .object({
+    src: z.string().optional(),
+    type: z.enum(["image", "video", "placeholder"]),
+    word: z.enum(["confidential", "unrealized", "lost"]).optional(),
+    ratio: z.string().regex(/^\d+(\.\d+)?:\d+(\.\d+)?$/, 'expected a ratio like "16:9"').optional(),
+    poster: z.string().optional(),
+    project_url: z.string().optional(),
+    project_label: z.string().optional(),
+  })
+  .superRefine((a, ctx) => {
+    if (a.type === "placeholder" && !a.word) {
+      ctx.addIssue({ code: "custom", path: ["word"], message: "a placeholder asset needs a word (confidential, unrealized or lost)" });
+    }
+    if (a.type !== "placeholder" && !a.src) {
+      ctx.addIssue({ code: "custom", path: ["src"], message: `a ${a.type} asset needs a src` });
+    }
+  });
 
 const pageSection = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("text"), body: z.string() }),

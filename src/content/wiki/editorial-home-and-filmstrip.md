@@ -40,16 +40,25 @@ Section kinds (schema enforced by Zod in `src/content.config.ts`):
 
 `src/components/Filmstrip.astro`:
 
-- Thumbnails row sits above the primary (a contents bar). Click a thumb to swap which asset is primary, in place — no modal, no carousel (vanilla JS scoped to `[data-filmstrip]`). Clicking the stage advances to the next asset.
+- A bar above the primary holds the ← → buttons and the caption (the active asset's `project_label`, linked to its `project_url`), both at `--fs-body`. The buttons step through the assets and wrap around (vanilla JS scoped to `[data-filmstrip]`). Each button has an invisible tap area of about 44px (`.filmstrip-control::after`), so it's easy to hit on a phone without changing the layout.
+- Clicking the media opens its project, the same rule as the Work/Practice cards: each slide is an `<a>` to its `project_url` (`tabindex="-1"`, since the caption is the keyboard stop for the same link). A slide without `project_url` is a plain `<div>` and isn't clickable.
+- ← → keys move the filmstrip with the largest visible area, the same meaning ← → have on Work/Practice. Ignored while typing or with a modifier.
 - Primary is full content-column width; height follows the asset's natural aspect ratio (no max-height cap).
-- Caption sits under the primary as a small link to `project_url`; `project_label` + target update on swap. `project_url` is per-asset.
-- Mobile: primary stays full-width; thumbs scroll horizontally.
+- Thumbnails are in the DOM but hidden (`hidden` on `.filmstrip-thumbs`); remove it to show them again.
 
-Three rendering paths, auto-picked per asset:
+Four rendering paths, picked per asset:
 
 - `type: image` → `<img>`; clicking navigates to `project_url`.
-- `type: video` with a Vimeo/YouTube URL → `<iframe>` (auto-detected). An invisible `<a>` overlay catches clicks and navigates; the iframe still plays, but its own play/pause chrome is unreachable in the strip (play the full video on the project page).
+- `type: video` with a Vimeo/YouTube URL → `<iframe>` (auto-detected). An invisible overlay inside the slide's link catches clicks and navigates; the iframe still plays, but its own play/pause chrome is unreachable in the strip (play the full video on the project page).
 - `type: video` with an HTML5 file (.mp4 etc.) → `<video muted autoplay loop>` with a sound toggle when primary.
+- `type: placeholder` → a 16:9 slot (so it doesn't make the stage taller than the videos) with a solid box centred in it, shaped by `ratio` (W:H, default 4:3) at the stage's full height, or full width for ratios wider than 16:9; `word` (confidential / unrealized / lost) sits in the box in the background colour and is added to the caption: "Google Retail (confidential)". No `src`. For a project with no images (see `placeholder:` in [Content model](/wiki/content-model)). Leave `project_url` out when the project has no page: the caption is then plain text.
+
+```yaml
+      - type: placeholder
+        word: confidential
+        ratio: 16:9
+        project_label: Google Retail
+```
 
 Video posters:
 

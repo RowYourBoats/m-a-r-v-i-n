@@ -521,14 +521,16 @@ if (videoBuilders.length) {
 }
 
 // Placeholder items: one per project flagged `placeholder:` (confidential,
-// unrealized, lost), a project with no images to show. The card is an outlined
-// 4:3 box with the word in it, labelled with the project name. Same curation
+// unrealized, lost), a project with no images to show. The card is a solid box
+// shaped by `placeholder_ratio` (default 4:3) with the word in it, captioned
+// "<project name> (<word>)". Same curation
 // rule as images: it publishes only with a description (own or Kept
 // `fallback`) or at least one project tag. A placeholder without a description
 // gets `no_page` on its project record below: its card is not a link.
 const hasDescription = (proj) =>
   !!String(proj.description || "").trim() || (proj.records || []).some((r) => r.fallback);
 const placeholderSkipped = [];
+const placeholderPinned = [];
 let placeholderCount = 0;
 for (const [slug, proj] of Object.entries(registry)) {
   if (!proj.placeholder) continue;
@@ -541,6 +543,9 @@ for (const [slug, proj] of Object.entries(registry)) {
   const year = m ? parseInt(m[0], 10) : null;
   if (year) projectYears.set(slug, Math.max(projectYears.get(slug) || 0, year));
   const tier = (proj.image_folders?.[0] || "").split("/")[0];
+  // `placeholder_ratio: "16:9"` → width 16, height 9: the cards read the shape
+  // from width/height like any image. Default 4:3.
+  const [ratioW, ratioH] = (proj.placeholder_ratio || "4:3").split(":").map(Number);
   const item = {
     id: mkId(slugify(`${slug}-placeholder`)),
     type: "placeholder",
@@ -551,15 +556,17 @@ for (const [slug, proj] of Object.entries(registry)) {
     tags: [...new Set(projectTags)],
     project_tags: projectTags,
     project: slug,
-    width: 4,
-    height: 3,
+    width: ratioW,
+    height: ratioH,
   };
   if (proj.date_range) item.date_range = proj.date_range;
   if (year) item.year = year;
   if (proj.personal) item.personal = true;
   if (tier !== "work" && tier !== "practice") item.staging = true;
   if (proj.unlisted || proj.draft) item.hidden_from_feed = true;
-  if (proj.pinned) item.pinned = true;
+  // Never pinned: a solid block at the top of a feed pulls harder than any
+  // photograph next to it. `pinned:` on a placeholder project is ignored.
+  if (proj.pinned) placeholderPinned.push(slug);
   if (proj.selected) item.selected = true;
   items.push(item);
   placeholderCount++;
@@ -568,6 +575,9 @@ if (placeholderCount || placeholderSkipped.length) {
   console.log(`placeholders: ${placeholderCount} published`);
   if (placeholderSkipped.length) {
     console.log(`  hidden (no description and no project tags): ${placeholderSkipped.sort().join(", ")}`);
+  }
+  if (placeholderPinned.length) {
+    console.log(`  pinned: ignored (placeholders aren't pinned): ${placeholderPinned.sort().join(", ")}`);
   }
 }
 

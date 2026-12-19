@@ -52,10 +52,9 @@
   --diagram-node-active: #000000;
   --diagram-edge-active: var(--color-accent);
 
-  /* Quiet tone — placeholder boxes (projects with no images). The line can be
-     faint; the word inside stays readable (#707070 on white ≈ 4.9:1). */
-  --color-quiet-line: #c0c0c0;
-  --color-quiet: #707070;
+  /* Placeholder boxes (projects with no images): a solid, silent block in the
+     text colour. Soften it here if it pulls too hard next to photographs. */
+  --color-placeholder: var(--color-fg);
 }
 
 [data-theme="dark"] {
@@ -77,9 +76,6 @@
   --diagram-node-mid: #BCBCBE;
   --diagram-node-active: #ffffff;
   --diagram-edge-active: var(--color-accent);
-
-  --color-quiet-line: #404043;
-  --color-quiet: #bcbcbe;
 }
 
 /* ---- Base ---- */
@@ -237,29 +233,26 @@ video {
   display: flex;
 }
 
-/* ---- Grid (masonry via measured CSS grid row spans) ---- */
+/* ---- Grid ----
+   One column everywhere (Work, Practice, umbrella pages): a plain vertical
+   stack in DOM order, every card the full content width at its own ratio.
+   (It used to be a two-column masonry; removed 2026-12.) */
 .grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-auto-rows: 8px;
-  column-gap: var(--pad);
-  row-gap: 0;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
 }
 
 .grid-item {
   display: flex;
   flex-direction: column;
   gap: var(--pad-sm);
-  margin-bottom: var(--pad-bottom);
-  /* Prevent grid blowout: without this, a child wider than its 1fr column
-     (e.g. an unbroken writing-card title) expands the cell past the track
-     and pushes the grid past the page's right padding. */
+  /* --pad-bottom can dip just below zero at some widths (it's derived from
+     the caption's line height); floored so a caption never touches the next
+     card. */
+  margin-bottom: max(var(--pad-bottom), 0px);
+  /* An unbroken word (e.g. a writing-card title) can't push the card past
+     the page's right padding. */
   min-width: 0;
-}
-
-.grid-item--full {
-  grid-column: 1 / -1;
 }
 
 .grid-item a {
@@ -278,19 +271,6 @@ video {
   height: auto;
 }
 
-/* Equal padding belongs to the frame, not the iframe: its native ratio stays
-   intact. Opted in only by portrait videos on Practice. */
-.media-frame--portrait {
-  --media-max-height: 110svh;
-  width: min(100%, calc((var(--media-max-height) - 2 * var(--pad)) * var(--media-ratio) + 2 * var(--pad)));
-  padding: var(--pad);
-  align-self: center;
-  background: var(--color-bg);
-}
-
-.media-frame--portrait iframe {
-  display: block;
-}
 
 /* ---- Project detail ---- */
 .project-header {
@@ -406,20 +386,22 @@ video {
 }
 
 /* ---- Placeholder box ----
-   A project with no images (confidential / unrealized / lost): an outline in
-   the quiet tone with the word centred inside. 4:3 by default; the filmstrip
-   thumb overrides the ratio to match its row. See PlaceholderBox.astro. */
+   A project with no images (confidential / unrealized / lost): a solid block
+   with the word centred in it, in the page background colour (white on black,
+   dark on white in dark mode), always lowercase. Shaped like the missing work
+   (`placeholder_ratio`, set inline); 4:3 when none is given. See
+   PlaceholderBox.astro. */
 .placeholder-box {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  box-sizing: border-box;
-  border: 1px solid var(--color-quiet-line);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-quiet);
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: var(--color-placeholder);
+  color: var(--color-bg);
   font-size: var(--fs-secondary);
   font-weight: 400;
+  text-transform: lowercase;
 }
 
 /* ---- Video thumb ---- */
@@ -805,7 +787,9 @@ video {
   .cv-section-row td { padding: var(--pad) 0 var(--pad-sm); }
 }
 
-/* ---- Writing card (essay thumbs on Practice) ---- */
+/* ---- Writing card (essay thumbs on Practice) ----
+   Above 680px it's a landscape row (see .grid .writing-card below):
+   title on the left, cover on the right, half each. Below, they stack. */
 .writing-card {
   padding: var(--pad);
   cursor: pointer;
@@ -833,6 +817,28 @@ video {
   width: 100%;
   height: auto;
   margin-top: var(--pad-sm);
+}
+
+/* One-column feed: essay card as a row, title left and cover right, half
+   each. The cover keeps its own shape, uncropped, so a portrait cover makes a
+   tall card. The title is sized to its half: "Architectural" (~6.6em) at
+   6.5cqi is ~43cqi, inside the 50cqi column. */
+@media (min-width: 681px) {
+  .grid .writing-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--pad);
+    align-items: start;
+    padding: 0;
+  }
+
+  .grid .writing-card-title {
+    font-size: clamp(30px, 6.5cqi, 120px);
+  }
+
+  .grid .writing-card-cover {
+    margin-top: 0;
+  }
 }
 
 /* ---- Profile (Marvin) ---- */
@@ -883,10 +889,6 @@ video {
 
 /* ---- Responsive ---- */
 @media (max-width: 680px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-
   .writing-card {
     padding: 0;
   }
@@ -1032,15 +1034,13 @@ video {
      content's intrinsic min-width (which can happen because the grid track
      is auto when columns aren't declared). No height cap — aspect-ratio is
      honored at whatever width and the assets are full-bleed by intent.
-     Stage is the click-to-advance surface (no <button> wrapper because it
-     contains arbitrary block content; the JS handler does the work, and
-     keyboard users advance via the thumbs). */
+     Each slide is its own <a> to the project, so the pointer cursor comes
+     from the link; a slide without a project isn't clickable. */
   display: grid;
   grid-template-areas: "primary";
   grid-template-columns: minmax(0, 1fr);
   position: relative;
   width: 100%;
-  cursor: pointer;
 }
 
 .filmstrip-slot {
@@ -1095,11 +1095,34 @@ video {
   cursor: pointer;
 }
 
+/* Placeholder slot (a project with no images): a 16:9 stage like an embed, so
+   it doesn't make the strip taller than the videos around it, with a smaller
+   box centred in it. The box's width/height (percent of the slot) are set
+   inline from its ratio by Filmstrip.astro. */
+.filmstrip-slot.is-placeholder {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The word matches the filmstrip's own UI text (caption, ← → controls), not
+   the card-caption size the feeds use. */
+.filmstrip-slot.is-placeholder .placeholder-box {
+  aspect-ratio: auto;
+  font-size: var(--fs-body);
+}
+
 .filmstrip-thumb-fill {
   display: block;
   width: 100%;
   height: 100%;
   background: color-mix(in oklab, var(--color-fg) 15%, transparent);
+}
+
+.filmstrip-thumb-fill--placeholder {
+  background: var(--color-placeholder);
 }
 
 .filmstrip-sound {
@@ -1140,6 +1163,17 @@ video {
   padding: 0;
   cursor: pointer;
   line-height: 1;
+  /* Anchor for the enlarged hit area below. */
+  position: relative;
+}
+
+/* Invisible tap target around each arrow: about 44px at the mobile type
+   size, without changing how the arrow looks or the bar's layout. The --pad
+   gap between the two arrows (≥32px) keeps the areas from overlapping. */
+.filmstrip-control::after {
+  content: "";
+  position: absolute;
+  inset: -14px;
 }
 
 .filmstrip-control:hover {

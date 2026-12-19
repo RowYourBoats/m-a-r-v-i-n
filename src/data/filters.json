@@ -122,21 +122,9 @@
   "practice_filters": {
     "pinned": [
       {
-        "label": "letter-form",
-        "matches": [
-          "letter-form"
-        ]
-      },
-      {
         "label": "moving-image",
         "matches": [
           "moving-image"
-        ]
-      },
-      {
-        "label": "study",
-        "matches": [
-          "study"
         ]
       },
       {
@@ -146,12 +134,17 @@
         ]
       },
       {
-        "label": "editorial",
+        "label": "letter-form",
         "matches": [
-          "editorial",
-          "publication-design",
-          "essay"
+          "letter-form"
         ]
+      },
+      {
+        "label": "writing",
+        "matches": [
+          "essay"
+        ],
+        "min": 1
       },
       {
         "label": "tools",
@@ -162,6 +155,20 @@
       }
     ],
     "expanded": [
+      {
+        "label": "study",
+        "matches": [
+          "study"
+        ]
+      },
+      {
+        "label": "editorial",
+        "matches": [
+          "editorial",
+          "publication-design",
+          "essay"
+        ]
+      },
       {
         "label": "3d",
         "matches": [
@@ -217,14 +224,9 @@
           "exhibition",
           "spatial"
         ]
-      },
-      {
-        "label": "essay",
-        "matches": [
-          "essay"
-        ]
       }
-    ]
+    ],
+    "ordered": true
   },
   "mediums": [
     "moving-image",

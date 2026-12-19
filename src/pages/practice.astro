@@ -4,6 +4,7 @@ import Base from "@/layouts/Base.astro";
 import PortfolioPageScript from "@/components/PortfolioPageScript.astro";
 import FilterBar from "@/components/FilterBar.astro";
 import PlaceholderBox from "@/components/PlaceholderBox.astro";
+import { placeholderLabel } from "@/lib/placeholder";
 import manifest from "@/data/manifest.json";
 import filters from "@/data/filters.json";
 import { pinnedFirst } from "@/lib/feed-sort";
@@ -96,23 +97,7 @@ const { pinned: pinnedFilters, expanded: expandedFilters } = visibleFilters(
 // src/lib/filter-counts.ts.
 const selectedDefault = selectedIsDefault(feed.filter((f) => f.selected).length);
 const tagsOf = (f: Feed) => cardTags(f.kind === "writing" ? f.entry.data.tags : f.item.tags, f.selected).join(",");
-const styleOf = (f: Feed, span: number | undefined) =>
-  [span && `grid-row-end: span ${span}`, selectedDefault && !f.selected && "display: none"]
-    .filter(Boolean)
-    .join("; ") || undefined;
-
-// SSR-seed `grid-row: span N` so masonry is roughly distributed before the
-// JS layout pass in Base.astro runs. Without it, every grid item starts as
-// an 8px-tall cell and native loading="lazy" effectively fires for everything
-// at once. JS refines the spans on DOMContentLoaded.
-const ROW_H = 8;
-const COL_W_REF = 600;
-const LABEL_H = 32;
-function seedSpan(item: { width?: number; height?: number }) {
-  if (!item.width || !item.height) return undefined;
-  const imgH = (COL_W_REF * item.height) / item.width;
-  return Math.ceil((imgH + LABEL_H) / ROW_H);
-}
+const styleOf = (f: Feed) => (selectedDefault && !f.selected ? "display: none" : undefined);
 ---
 
 <Base title="Practice — Marvin de Jong">
@@ -127,8 +112,9 @@ function seedSpan(item: { width?: number; height?: number }) {
       <a
         class="grid-item grid-item--writing"
         href={`/writing/${f.entry.id}`}
+        data-project={`writing:${f.entry.id}`}
         data-tags={tagsOf(f)}
-        style={styleOf(f, essayCover.get(f.entry.id)?.width ? seedSpan(essayCover.get(f.entry.id)) : undefined)}
+        style={styleOf(f)}
       >
         <div class="writing-card">
           <p class="writing-card-title">{f.entry.data.title}</p>
@@ -137,7 +123,7 @@ function seedSpan(item: { width?: number; height?: number }) {
               src={essayCover.get(f.entry.id).src}
               width={essayCover.get(f.entry.id).width}
               height={essayCover.get(f.entry.id).height}
-              widths={[480, 768, 1200]}
+              widths={[480, 768, 1200, 1800]}
               sizes="(max-width: 680px) 100vw, 50vw"
               alt={f.entry.data.title}
               loading="lazy"
@@ -154,33 +140,16 @@ function seedSpan(item: { width?: number; height?: number }) {
       const proj = (manifest.projects as any)[f.item.project];
       const linked = proj && !proj.snapshot_only && !proj.no_page;
       const Element: any = linked ? "a" : "div";
-      const isPortraitVideo = f.item.type === "video" && f.item.width > 0 && f.item.height > f.item.width;
       return (
       <Element
         class="grid-item"
         href={linked ? `/projects/${f.item.project}` : undefined}
+        data-project={f.item.project}
         data-tags={tagsOf(f)}
-        style={styleOf(f, seedSpan(f.item))}
+        style={styleOf(f)}
       >
         {f.item.type === "placeholder" ? (
-          <PlaceholderBox word={f.item.placeholder} />
-        ) : isPortraitVideo ? (
-          <div
-            class="media-frame--portrait"
-            style={`--media-ratio: ${f.item.width / f.item.height}`}
-          >
-            <div
-              class="thumb-video"
-              style={f.item.width && f.item.height ? `aspect-ratio: ${f.item.width} / ${f.item.height}` : undefined}
-            >
-              <iframe
-                src={f.item.video}
-                loading="lazy"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowfullscreen
-              ></iframe>
-            </div>
-          </div>
+          <PlaceholderBox word={f.item.placeholder} width={f.item.width} height={f.item.height} />
         ) : f.item.type === "video" ? (
           <div
             class="thumb-video"
@@ -198,8 +167,8 @@ function seedSpan(item: { width?: number; height?: number }) {
             src={f.item.src}
             width={f.item.width}
             height={f.item.height}
-            widths={[480, 768, 1200, 1800]}
-            sizes="(max-width: 680px) 100vw, 50vw"
+            widths={[480, 768, 1200, 1800, 2400]}
+            sizes="100vw"
             alt={f.item.description || f.item.title}
             loading="lazy"
             decoding="async"
@@ -214,7 +183,7 @@ function seedSpan(item: { width?: number; height?: number }) {
             class="thumb thumb--portrait"
           />
         )}
-        <p class="label">{f.item.title}</p>
+        <p class="label">{f.item.type === "placeholder" ? placeholderLabel(f.item.title, f.item.placeholder) : f.item.title}</p>
       </Element>
       );
     })())}
