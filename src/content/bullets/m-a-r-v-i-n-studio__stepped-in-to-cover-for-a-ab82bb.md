@@ -30,12 +30,12 @@ views:
 
 ## Medium
 
-- Provided interim creative leadership for a proposed XR experience space demonstrating hands-free photography, Gemini assistance and connected apps through smart glasses.
-- Worked with Google’s internal design team and DEPT to structure proposals and develop the experience narrative, using Blender visualizations, AI-generated imagery and presentations for stakeholder review.
+- - Provided interim creative direction for a proposed smart glasses experience at Google’s New York flagship.
+- Worked with Google’s design team and DEPT to develop the experience narrative, spatial concepts and visualizations.
 
 
 ## Large
 
-During a creative director’s leave, I provided collaborative creative leadership for an XR experience space in Google’s New York flagship. The proposed space demonstrated how smart glasses could bring photography, Gemini assistance and connected apps into everyday, hands-free interactions.
+I provided interim creative direction for a proposed XR experience at Google’s New York flagship. Working with Google’s design team and DEPT, I helped shape how visitors would encounter and explore smart glasses.
 
-Working with Google’s internal design team and DEPT, I helped structure the creative process, connect proposals across the team and develop the experience narrative through stakeholder reviews and approvals. I developed spatial proposals, Blender visualizations, AI-generated imagery and presentation materials to make the proposed experiences tangible.
+My contribution included developing the experience narrative, spatial concepts and visualizations.

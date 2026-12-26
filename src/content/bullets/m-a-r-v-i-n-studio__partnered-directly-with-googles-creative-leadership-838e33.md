@@ -30,8 +30,8 @@ views:
 
 ## Medium
 
-- Reconsidered the brief for a boutique-scale Google retail space through its relationship to the neighborhood, its event programming and the place of technology in the customer journey.
-- Developed spatial concepts, journey maps, references, 3D renders and motion studies as a foundation for the wider team.
+- Worked directly with Google’s creative leadership to explore a smaller retail format and its relationship to the surrounding neighborhood.
+- Developed spatial concepts, customer journeys and motion studies to inform the store’s programming and use of technology.
 
 
 ## Large

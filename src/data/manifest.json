@@ -24,7 +24,7 @@
     },
     "dsr-competition-materials": {
       "title": "Competition Materials",
-      "description": "",
+      "description": "Competition materials and portfolio books for Diller Scofidio + Renfro's international architecture commissions — produced on the five-person business development team, working directly with Liz Diller and Jhaelen Hernandez-Eli. Submissions in this period included the Susan Wakil Health Building (University of Sydney), DS+R's first foray into Australia.",
       "client": "DS+R",
       "year": 2016,
       "credits": [
@@ -36,9 +36,20 @@
       "order": [],
       "snapshot_only": false
     },
+    "google-retail": {
+      "title": "Google Retail",
+      "description": "",
+      "client": "Google",
+      "year": null,
+      "credits": [],
+      "order": [],
+      "snapshot_only": false,
+      "placeholder": "confidential",
+      "no_page": true
+    },
     "herman-miller-for-you-everyone": {
       "title": "For You Everyone",
-      "description": "Applications for **For You Everyone** at Salone del Mobile. Herman Miller's Cosm chair launch. Posters, flyer, and merch under Emily C.M. Anderson.",
+      "description": "Posters, printed material and merchandise for *For You Everyone*, Herman Miller’s introduction of the Cosm chair at Salone del Mobile.",
       "client": "Herman Miller",
       "year": 2017,
       "credits": [
@@ -56,7 +67,7 @@
     },
     "herman-miller-all-together-now": {
       "title": "All Together Now",
-      "description": "Exhibition graphics for **All Together Now** at Salone del Mobile. Herman Miller's Milan show bringing all subsidiaries under one roof for the first time. Posters, flyer, and merch under Emily C.M. Anderson.",
+      "description": "Posters, printed material and merchandise for *All Together Now*, an exhibition at Salone del Mobile bringing the Herman Miller Group’s subsidiaries together under one roof for the first time.",
       "client": "Herman Miller",
       "year": 2017,
       "credits": [
@@ -74,7 +85,7 @@
     },
     "herman-miller-better-world-report": {
       "title": "Better World Report",
-      "description": "Herman Miller's annual sustainability report. Its charts mixed conventions, so the redesign fixed one rule — up always means better — matched each chart type to the claim it supports, and annotated turning points with why, not only when.",
+      "description": "In redesigning Herman Miller’s annual sustainability report, I introduced three conventions for the presentation of data: upward movement should indicate improvement, the type of chart should correspond to the information it represents, and significant changes should be accompanied by an explanation of their circumstances.",
       "client": "Herman Miller",
       "year": 2017,
       "credits": [
@@ -154,7 +165,7 @@
     },
     "herman-miller-industrial-facility": {
       "title": "Industrial Facility",
-      "description": "Exhibition graphics for the NYC flagship show celebrating Herman Miller's partnership with product design duo Industrial Facility — illustrations of HM products cut in matte vinyl and applied to acrylic, where the material contrast gave the outlines a sculptural dimension.",
+      "description": "Exhibition graphics for a presentation of work by Industrial Facility at Herman Miller’s New York flagship. Illustrations of furniture were cut from matte vinyl and applied to glossy acrylic. The contrast between the two surfaces gave the outlines a physical edge.",
       "client": "Herman Miller",
       "year": 2017,
       "credits": [
@@ -266,7 +277,7 @@
     },
     "ionq-brand": {
       "title": "Brand",
-      "description": "When I joined IonQ in 2023 the brand was a logo and a typeface. Quantum computing has no natural picture, so the work became building a few dependable ones: a chip photograph retouched until it could carry an event, a diagram language for ion traps and networks, one orange to stand apart from IBM Quantum, one face at one weight. The guidelines were written as each decision was made, not in advance.",
+      "description": "When I joined IonQ in 2023, its visual identity consisted largely of a logo and typeface reference. I developed the visual system alongside its applications, documenting decisions as new work demanded them.\n\nFour decisions established its character: foreground imagery, return to the brand’s original orange, use one typeface at one weight, and establish a scalable grid.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -296,7 +307,7 @@
     },
     "ionq-brand-guidelines": {
       "title": "Brand Guidelines",
-      "description": "The full brand toolkit, built from a single logo-and-typeface sheet into a comprehensive guidelines document — palette pared to orange to differentiate from IBM Quantum, type simplified to one face and one weight, decisions documented incrementally as the design work demanded them.",
+      "description": "The guidelines accumulated as the visual system developed, documenting decisions about typography, color, imagery and their applications.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -310,7 +321,7 @@
     },
     "ionq-data-visualization": {
       "title": "Data Visualization",
-      "description": "IonQ's data visualization language for technical content. #AQ benchmarks, roadmap timelines, error correction overheads, and quantum network architectures developed across investor presentations, partner marketing, and scientific narratives.",
+      "description": "Visualizations of algorithmic qubit (#AQ) benchmarks, technological roadmaps, error correction overheads and quantum network architectures, developed for scientific, investor and partner communications.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -324,7 +335,7 @@
     },
     "ionq-diagrams": {
       "title": "Diagrams",
-      "description": "A systematic approach to diagrams across IonQ's communications — giving shape to ion trap mechanics, quantum architectures, and system relationships that resist easy depiction, deployed across decks and technical documentation.",
+      "description": "Diagrams developed to represent trapped-ion quantum computing, including ion trap mechanics, the architecture of individual systems and the relationships between systems within a network.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -338,7 +349,7 @@
     },
     "ionq-elevator-screen": {
       "title": "Elevator Screen",
-      "description": "Motion content for IonQ's HQ elevator screen — a small-format daily touchpoint cycling iconography and IonQ's key differentiators.",
+      "description": "A sequence of icons and short descriptions of IonQ’s technology for the elevator screen at its headquarters.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -352,7 +363,7 @@
     },
     "ionq-expo": {
       "title": "Expo",
-      "description": "End-to-end creative for IonQ's major event presences — SuperCompute, Quantum Korea, and Quantum World Congress — spanning booth and stage design, keynote storytelling, microsites, and product reveals including Forte Enterprise and Tempo.",
+      "description": "Booth and stage design, keynote presentations and microsites for SuperCompute, Quantum Korea and Quantum World Congress, including the introductions of Forte Enterprise and Tempo.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -366,7 +377,7 @@
     },
     "ionq-facade": {
       "title": "Facade",
-      "description": "Logo and exterior signage treatment for IonQ's HQ facade — extending the rebuilt brand from screen to street.",
+      "description": "Logo and exterior signage for IonQ’s headquarters.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -380,7 +391,7 @@
     },
     "ionq-templates": {
       "title": "Templates",
-      "description": "A Figma template system enabling IonQ's marketing team to self-serve routine production — online banners, social posts, one-pager PDFs — reducing the design team's involvement in day-to-day output.",
+      "description": "Figma templates for banners, social posts and single-page PDFs, allowing the marketing team to produce routine material independently.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -394,7 +405,7 @@
     },
     "ionq-zoom-backgrounds": {
       "title": "Zoom Backgrounds",
-      "description": "Zoom backgrounds for the IonQ team — photographic compositions extending the brand into everyday remote-work surfaces.",
+      "description": "Photographic compositions for use as video-call backgrounds by IonQ’s staff.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -408,7 +419,7 @@
     },
     "ionq-one-pagers": {
       "title": "One Pagers",
-      "description": "Promotional and corporate one-pagers — campaign posters, annual report cover, executive profiles, product pages, and pricing sheets.",
+      "description": "Printed and digital material including campaign posters, an annual report cover, executive profiles, product pages and pricing sheets.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -422,7 +433,7 @@
     },
     "ionq-deck": {
       "title": "Deck Templates",
-      "description": "A presentation template put together for the sales team.",
+      "description": "A presentation template for the sales team.",
       "client": "IonQ",
       "year": 2023,
       "credits": [
@@ -506,7 +517,7 @@
     },
     "studio-gahi": {
       "title": "Gahi",
-      "description": "Creative direction for Korean fashion brand Gahi (formerly Hagahi) — identity, catalogues, photoshoots, and a trend-forward e-commerce site using conversation bubbles and emoji as interface elements.",
+      "description": "A collaboration with Korean fashion designer Gahee Ha from 2015 to 2021, encompassing visual identities, publications, photography and the online presentation of her collections.\n\nFor the online shop, we introduced elements of messaging interfaces, including conversation bubbles and emoji, into the presentation of the garments.",
       "client": "Gahi",
       "year": 2015,
       "credits": [
@@ -638,7 +649,7 @@
     },
     "verizon-chicago": {
       "title": "Chicago",
-      "description": "Verizon's Chicago 5G flagship, made from the ground up at 140, Verizon's in-house agency. The store was sequenced like a story: passive displays at the door, motion-triggered moments and directional audio mid-floor, devices to hold, and slow-motion lifestyle footage at the back.",
+      "description": "The Chicago flagship was developed at 140, Verizon’s in-house agency, as a sequence of encounters with 5G. Passive displays at the entrance gave way to motion-triggered content, directional sound and devices visitors could handle. Towards the rear of the store, the explanatory material gave way to slow-moving lifestyle footage.",
       "client": "Verizon",
       "year": 2019,
       "credits": [
@@ -887,34 +898,6 @@
       "order": [],
       "snapshot_only": false
     },
-    "NotTooClose": {
-      "title": "너무 가까이 말고 / Not Too Close",
-      "description": "*Not Too Close* is a real-time typographic system that responds to music composed by Joyul for *Gridshift,* the Korea Society of Typography’s 19th exhibition.\nThe system distorts letterforms and the composition in response to the music. A black-and-white still from the system was shown as a poster in the exhibition: a single fixed frame of something that doesn't hold still.",
-      "client": "personal",
-      "year": 2025,
-      "credits": [
-        {
-          "role": "Design",
-          "name": "Marvin de Jong"
-        }
-      ],
-      "order": [],
-      "snapshot_only": false
-    },
-    "snu": {
-      "title": "SNU",
-      "description": "",
-      "client": "personal",
-      "year": 2013,
-      "credits": [
-        {
-          "role": "Design",
-          "name": "Marvin de Jong"
-        }
-      ],
-      "order": [],
-      "snapshot_only": true
-    },
     "a-pixel-monologue": {
       "title": "A Pixel Monologue",
       "description": "The pixel speaks. A white square grows and shrinks against black while a single voice counts its way from 786,432 to 33,177,600 — VGA to 8K — narrating its own dissolution into the smooth surface of the contemporary screen.\n\n\"Try to see the I. The object's boundary that I am. / 1024 by 768, we are 786,432. / People are born today that will never know me. People are born today that will never see me. / We grew up together. Matured together. We were the true accomplishment of a generation. A square. An array of squares. / Unfortunately, you have come to realize that the less you see, the better. To want nothing but yourself. Everything that is other than you is a distraction. A distraction from the spectacle that is your life. / 1920 by 1080, we are 2,073,600. HD. / As gods of the screen, you've slowly been unlocking the secrets of your eyes. And soon we will pay the price. We will move from the seen to the overseen. / You are thrilled. Retina displays, 4K, 8K, Ultra HD, Ultra Mega Super HD. You want to see the world without me. A world where the remainder is erased. / I shall become a trace. An artifact of an ancient world. Wisps of 8-bit. The threads of a world of squares. / Erase me. So that you become everything. Erase me. So that there is only you. / 4096 by 2160. We are 8,847,003. / We have become almost indistinguishable. 7680 by 4320. We are invisible. We have lost meaning. You will never see us again. / Awareness and caring will fade. The spectacle will remain. / I will fade into a blur. The nothingness you desire of me.\"\n",
@@ -945,7 +928,7 @@
     },
     "comma": {
       "title": "Comma",
-      "description": "A book collecting a series of essays on illusion and ambiguity. The comma is scaled up to become an ambiguous shape, the text is classically set while the images are treated like a scroll forming one column that breaks and interrupts.",
+      "description": "A publication collecting essays on illusion and ambiguity. The comma of the title is enlarged beyond its conventional typographic scale.\n\nThe text follows a regular typographic structure, while the images form a separate, discontinuous column running through the book.",
       "client": "personal",
       "year": 2014,
       "credits": [
@@ -959,7 +942,7 @@
     },
     "controlled-instability-studies": {
       "title": "Controlled Instability Studies",
-      "description": "Studies in Unreal Engine and TouchDesigner, 2026–. Handwritten letterforms that bend with a hand gesture; smoke a hand can steer. Earlier work always closed somewhere — a print, a recording, a loop. These stay open while someone stands in front of them.",
+      "description": "Studies in Unreal Engine and TouchDesigner since 2026, including the distortion of handwritten letterforms through tracked gestures and a real-time smoke simulation viewed through a gesture-controlled camera.",
       "client": "personal",
       "year": 2026,
       "credits": [
@@ -1041,6 +1024,20 @@
       "order": [],
       "snapshot_only": false
     },
+    "NotTooClose": {
+      "title": "너무 가까이 말고 / Not Too Close",
+      "description": "A real-time typographic system developed for *Gridshift*, the Korea Society of Typography’s 19th exhibition in 2025, responding to music composed by Joyul.\n\nHandwritten Hangul was placed within a three-dimensional environment in which musical inputs affected the letterforms and their presentation. A single state of the system was reproduced as a black-and-white poster for the exhibition.",
+      "client": "personal",
+      "year": 2025,
+      "credits": [
+        {
+          "role": "Design",
+          "name": "Marvin de Jong"
+        }
+      ],
+      "order": [],
+      "snapshot_only": false
+    },
     "one-offs": {
       "title": "One Off",
       "description": "",
@@ -1057,7 +1054,7 @@
     },
     "ouroboros": {
       "title": "Ouroboros",
-      "description": "Article design for Celestial Bodies written by Kelsey Sucena featuring work by Stephanie Hanes. The design was part of a Precog magazine's Ouroboros issue and combined folding and overlapping 3D geometry with modernist typography.",
+      "description": "Editorial design for *Celestial Bodies*, an article by Kelsey Sucena featuring the work of Stephanie Hanes, published in PreCog’s *Ouroboros* issue.\n\nThe design brings together folding and overlapping three-dimensional forms and a structured typographic composition.",
       "client": "personal",
       "year": null,
       "credits": [
@@ -1091,6 +1088,20 @@
       "order": [],
       "snapshot_only": false
     },
+    "snu": {
+      "title": "SNU",
+      "description": "",
+      "client": "personal",
+      "year": 2013,
+      "credits": [
+        {
+          "role": "Design",
+          "name": "Marvin de Jong"
+        }
+      ],
+      "order": [],
+      "snapshot_only": true
+    },
     "space": {
       "title": "Space",
       "description": "",
@@ -1121,7 +1132,7 @@
     },
     "wonmin-park-statements": {
       "title": "Artist & Project Statements",
-      "description": "Statements and press texts for the designer Wonmin Park, from 2011, including the names of his Haze and Plain Cuts series. Writing about someone else's work, so others don't define it for them first.",
+      "description": "A selection of artist statements, project descriptions and press texts developed with Wonmin Park since 2011.",
       "client": "Wonmin Park",
       "year": 2011,
       "credits": [
@@ -1151,7 +1162,7 @@
       "title": "Thesis",
       "description": "",
       "client": "Yale",
-      "year": 2013,
+      "year": 2015,
       "credits": [
         {
           "role": "Student",
@@ -1179,7 +1190,7 @@
       "title": "Uppercase Soul",
       "description": "",
       "client": "Yale",
-      "year": 2020,
+      "year": 2014,
       "credits": [
         {
           "role": "Design",
@@ -2388,9 +2399,9 @@
       "width": 1337,
       "height": 838,
       "style": "minimalist line-based data visualization",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2424,9 +2435,9 @@
       "width": 2592,
       "height": 1936,
       "style": "Geometric abstraction using primary colors and contrasting black elements within a corner layout",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2459,9 +2470,9 @@
       "width": 6600,
       "height": 9600,
       "style": "Vibrant neon gradient abstract composition with fragmented geometric forms and glitch aesthetics",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2494,9 +2505,9 @@
       "width": 3264,
       "height": 2448,
       "style": "Realistic photographic style emphasizing human anatomy and textile textures",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2526,9 +2537,9 @@
       "width": 2048,
       "height": 2048,
       "style": "Organic gradient typography with fluid, irregular forms and non-traditional letterform composition",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2558,9 +2569,9 @@
       "width": 1920,
       "height": 1080,
       "style": "Atmospheric digital rendering with textural details and cinematic lighting",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2590,9 +2601,9 @@
       "width": 1920,
       "height": 1080,
       "style": "Textural transparency with layered color and bubble effects",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2620,9 +2631,9 @@
       "width": 1920,
       "height": 1080,
       "style": "Minimalist",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2651,9 +2662,9 @@
       "width": 1348,
       "height": 749,
       "style": "intentional blur, abstract representation, experimental photographic study",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2688,9 +2699,9 @@
       "width": 1920,
       "height": 1080,
       "style": "Vibrant gradient background with 3D letter-form typography and dynamic text elements",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2727,9 +2738,9 @@
       "width": 1552,
       "height": 985,
       "style": "Vibrant graphic design with polka-dot pattern and geometric color blocking",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2757,9 +2768,9 @@
       "width": 1440,
       "height": 900,
       "style": "Minimalist monochromatic grid pattern with strict repetition, used for design testing and layout evaluation",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2792,9 +2803,9 @@
       "width": 1920,
       "height": 1080,
       "style": "organic texture, monochromatic, subtle lighting",
-      "created": "2013",
-      "date_range": "2013",
-      "year": 2013,
+      "created": "2015",
+      "date_range": "2015",
+      "year": 2015,
       "personal": true,
       "hidden_from_feed": true
     },
@@ -2824,9 +2835,9 @@
       "width": 973,
       "height": 991,
       "style": "minimalist typographic design with gradient background and bold letterforms",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true
     },
     {
@@ -2855,9 +2866,9 @@
       "width": 989,
       "height": 990,
       "style": "minimalist literary design with typographic emphasis",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true
     },
     {
@@ -2889,9 +2900,9 @@
       "width": 4000,
       "height": 6000,
       "style": "Vibrant gradient typography with geometric form in a dimly lit interior setting",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true,
       "selected": true
     },
@@ -2924,9 +2935,9 @@
       "width": 3102,
       "height": 5004,
       "style": "vibrant geometric gradient typography",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true
     },
     {
@@ -2958,9 +2969,9 @@
       "width": 3102,
       "height": 5004,
       "style": "Vibrant neon typography with 3D rendering and layered color gradients",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true
     },
     {
@@ -2992,9 +3003,9 @@
       "width": 3102,
       "height": 5004,
       "style": "modern abstract geometric logo with gradient overlays and bold typography",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true
     },
     {
@@ -3026,9 +3037,9 @@
       "width": 3102,
       "height": 5004,
       "style": "Vibrant gradient circular typography with bold uppercase lettering and layered gradient elements",
-      "created": "2020",
-      "date_range": "2020",
-      "year": 2020,
+      "created": "2014",
+      "date_range": "2014",
+      "year": 2014,
       "personal": true
     },
     {
@@ -24810,33 +24821,6 @@
       "hidden_from_feed": true
     },
     {
-      "id": "not-too-close",
-      "type": "video",
-      "video": "https://player.vimeo.com/video/1122071930?autoplay=1&muted=1&loop=1&playsinline=1",
-      "video_mode": "ui",
-      "title": "Not Too Close",
-      "tags": [
-        "video",
-        "moving-image",
-        "real-time",
-        "3d",
-        "study"
-      ],
-      "project_tags": [
-        "personal",
-        "personal"
-      ],
-      "medium": "moving-image",
-      "project": "NotTooClose",
-      "width": 1920,
-      "height": 3413,
-      "year": 2025,
-      "personal": true,
-      "pinned": true,
-      "selected": true,
-      "description": "너무 가까이 말고"
-    },
-    {
       "id": "a-pixel-monologue",
       "type": "video",
       "video": "https://player.vimeo.com/video/114141500?autoplay=1&muted=1&loop=1&playsinline=1",
@@ -24994,6 +24978,33 @@
       "selected": true
     },
     {
+      "id": "not-too-close",
+      "type": "video",
+      "video": "https://player.vimeo.com/video/1122071930?autoplay=1&muted=1&loop=1&playsinline=1",
+      "video_mode": "ui",
+      "title": "Not Too Close",
+      "tags": [
+        "video",
+        "moving-image",
+        "real-time",
+        "3d",
+        "study"
+      ],
+      "project_tags": [
+        "personal",
+        "personal"
+      ],
+      "medium": "moving-image",
+      "project": "NotTooClose",
+      "width": 1920,
+      "height": 3413,
+      "year": 2025,
+      "personal": true,
+      "pinned": true,
+      "selected": true,
+      "description": "너무 가까이 말고"
+    },
+    {
       "id": "smoke-test-1",
       "type": "video",
       "video": "https://player.vimeo.com/video/1185305449?background=1&autoplay=1&muted=1&loop=1&playsinline=1",
@@ -25139,6 +25150,25 @@
       "year": 2026,
       "hidden_from_feed": true,
       "description": "*Not just yet, * an experiment in gesture based distortion of letter forms. "
+    },
+    {
+      "id": "google-retail-placeholder",
+      "type": "placeholder",
+      "placeholder": "confidential",
+      "title": "Google Retail",
+      "tags": [
+        "b2c",
+        "retail",
+        "tech"
+      ],
+      "project_tags": [
+        "b2c",
+        "retail",
+        "tech"
+      ],
+      "project": "google-retail",
+      "width": 16,
+      "height": 9
     }
   ]
 }

@@ -257,6 +257,43 @@
     "videos": [],
     "umbrella": "dsr"
   },
+  "google-retail": {
+    "name": "Google Retail",
+    "slug": "google-retail",
+    "client": "Google",
+    "aliases": [],
+    "date_range": "",
+    "roles": [],
+    "category": "experience",
+    "image_folders": [
+      "work/google"
+    ],
+    "market": "b2c",
+    "project_type": [
+      "retail"
+    ],
+    "sector": "tech",
+    "characteristic": [],
+    "role": null,
+    "scale": null,
+    "image_tags": [],
+    "lead_images": [],
+    "cover": "",
+    "order": [],
+    "personal": false,
+    "snapshot_only": false,
+    "chronological": false,
+    "unlisted": false,
+    "pinned": false,
+    "draft": false,
+    "placeholder": "confidential",
+    "placeholder_ratio": "16:9",
+    "selected": false,
+    "description": "",
+    "records": [],
+    "credits": [],
+    "videos": []
+  },
   "herman-miller-for-you-everyone": {
     "name": "For You Everyone",
     "slug": "herman-miller-for-you-everyone",
